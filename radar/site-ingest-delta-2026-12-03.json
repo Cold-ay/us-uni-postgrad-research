@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-03",
+  "quiet": false,
+  "scan_type": "delta",
+  "not_legal_advice": true,
+  "items": [
+    {
+      "id": "dos-fixed-admission-enjoined",
+      "title": "Senate rejects CRA bid (S.J.Res. 213) to overturn the fixed-admission rule; court vacatur still controls",
+      "summary": "On 2 Dec 2026 the Senate rejected the motion to proceed to S.J.Res. 213 (Durbin), 46–52 (roll call vote 285). The resolution would have disapproved the DHS/ICE fixed-admission / end-of-duration-of-status final rule, 91 Fed. Reg. 44976 (July 17, 2026). This vote changes nothing for students. The rule stays vacated by D. Mass. (Presidents' Alliance v. DHS, No. 1:26-cv-13799, ECF 73/74, 16 Nov 2026), it never took effect, and duration of status remains. ICE's SEVIS What's New and SEVIS home pages now announce the 16 Nov vacatur in a sitewide alert; this is an agency-page update, not a new court order or SEVP broadcast, and Study in the States still shows the stale July 17 banner (as of radar's 26 Nov scan). No stay or appeal of the vacatur found as of this scan. CA1 PI appeal 26-2112 is still in its 13 Nov 30-day abeyance. Not legal advice.",
+      "sources": [
+        "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+        "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213/all-actions",
+        "https://www.courtlistener.com/docket/74661796/presidents-alliance-on-higher-education-and-immigration-v-united-states/",
+        "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant",
+        "https://www.ice.gov/sevis/whats-new"
+      ],
+      "affected": [
+        "applicants",
+        "current F-1",
+        "OPT"
+      ],
+      "slate_impact": "Low. No change for Fall 2027 CS/MBA/MSF applicants. D/S stays while the vacatur holds. The legislative backstop is closed, so the D/S outlook now depends on whether the government appeals or seeks a stay. MSF: same as CS/MBA.",
+      "school_specific": false,
+      "confidence": "confirmed"
+    }
+  ]
+}

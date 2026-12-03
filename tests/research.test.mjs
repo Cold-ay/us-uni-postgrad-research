@@ -70,7 +70,7 @@ test('program sources, funding and original notebook files resolve', async () =>
 });
 test('policy radar brief merges baseline and delta items by id on Fall 2027 context', () => {
   assert.equal(policy.scanType, 'initial_baseline+delta');
-  assert.equal(policy.asOf, '2026-11-23');
+  assert.equal(policy.asOf, '2026-12-03');
   assert.equal(policy.items.length, 11);
   assert.equal(new Set(policy.items.map(i => i.id)).size, 11);
   for (const item of policy.items) {
@@ -91,10 +91,15 @@ test('policy radar brief merges baseline and delta items by id on Fall 2027 cont
   const dos = byId.get('dos-fixed-admission-enjoined');
   assert.equal(dos.confidence, 'confirmed');
   assert.equal(dos.school_specific, false);
+  assert.equal(typeof dos.school_specific, 'boolean');
+  assert.match(`${dos.title}\n${dos.summary}`, /S\.J\.Res\. 213/);
+  assert.match(dos.summary, /46–52/);
   assert.match(dos.title, /vacat/i);
   assert.match(dos.summary, /vacat/i);
   assert.match(dos.summary, /abeyance/i);
+  assert.match(dos.summary, /sitewide alert/);
   assert.match(dos.summary, /Not legal advice\./);
+  assert.ok(dos.sources.includes('https://www.ice.gov/sevis/whats-new'));
   assert.doesNotMatch(`${dos.title}\n${dos.summary}`, /enjoined|postponed/i);
   const cpt = byId.get('sevp-cpt-broadcasts-stayed');
   assert.equal(cpt.confidence, 'confirmed');
