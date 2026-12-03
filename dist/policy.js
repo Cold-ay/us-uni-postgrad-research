@@ -1,4 +1,4 @@
-export const asOf = '2026-11-23';
+export const asOf = '2026-12-03';
 export const scanType = 'initial_baseline+delta';
 export const items = [
   {
@@ -144,22 +144,6 @@ export const items = [
     confidence: 'developing'
   },
   {
-    id: 'dos-fixed-admission-enjoined',
-    title: 'D. Mass. vacates DHS fixed-admission / end-of-duration-of-status final rule',
-    summary: 'On 16 November 2026, Judge F. Dennis Saylor IV (D. Mass.) granted plaintiffs’ motion for summary judgment and denied defendants’ in Presidents’ Alliance v. DHS, No. 1:26-cv-13799 (ECF 73). The court VACATED the 17 July 2026 Final Rule (91 Fed. Reg. 44976, FR Doc. 2026-14439) under APA § 706 and directed entry of final judgment; ECF 74 dismisses the case (terminated 16 November 2026). Duration of status remains the governing framework unless a higher court stays or reverses the judgment or DHS issues a new rule. 18 November 2026 scan update: no new district-court filing and no stay of the vacatur (CL last known filing still 16 November 2026; last updated 17 November 2026, 11:21 a.m. ET). The First Circuit appeal of the September 14 PI (No. 26-2112) is now confirmed, on CourtListener, to have been placed in abeyance on 13 November 2026: Appellate Judge Lara E. Montecalvo granted the government’s assented-to motion, vacated the briefing schedule, and directed a status report at the end of thirty days (CL last known filing 13 November 2026; last updated 17 November 2026, 6:25 a.m. ET). No separate appeal or stay of the final judgment was visible. ICE SEVIS / Study in the States pages still showed the July 17 final-rule banner. Not legal advice.',
-    sources: [
-      'https://www.courtlistener.com/docket/74661796/presidents-alliance-on-higher-education-and-immigration-v-united-states/',
-      'https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscourts.mad.305059.73.0.pdf',
-      'https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscourts.mad.305059.74.0.pdf',
-      'https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant',
-      'https://www.courtlistener.com/docket/74908049/presidents-alliance-on-higher-educ-and-immigr-v-dhs/',
-    ],
-    affected: ['applicants', 'current F-1', 'OPT'],
-    slate_impact: 'Unchanged merits posture versus the 17 November ship: a final vacatur, with duration of status remaining the framework unless stayed or reversed. The new fact is only that the pending First Circuit PI appeal (26-2112) is in a 30-day abeyance as of 13 November 2026, with a status report due at the end of that period. MSF and same- or lower-level / joint-degree pathways remain in scope of the district court’s academic-mobility holding. Not school-specific.',
-    school_specific: false,
-    confidence: 'confirmed'
-  },
-  {
     id: 'sevp-cpt-broadcasts-stayed',
     title: 'SEVP issues BCM 2611-03 on the November 17 CPT stay and injunction',
     summary: 'On 20 November 2026 SEVP issued Broadcast Message 2611-03, ‘Preliminary Injunction and Stay Issued on Curricular Practical Training Broadcast Messages Disseminated on August 12, 2026, and August 24, 2026,’ to all SEVIS users. The message reports the 17 November 2026 D. Mass. preliminary injunction and stay in Association of American Universities v. DHS, No. 1:26-cv-14520, and quotes the party-specific Rule 65 injunction from ECF 36 p. 24 (defendants enjoined from carrying out the August 12 and August 24 interpretation of 8 C.F.R. § 214.2(f)(10)(i) as to the plaintiffs and each of their members, including employees and students, prospectively and as to pre-broadcast conduct and approvals). ICE has also added banner text on the SEVIS What\'s New and SEVIS home pages that the August 12 (BCM 2608-01) and August 24 (BCM 2608-02) broadcasts ‘are enjoined and stayed and should not be relied on or followed at this time.’ The underlying court posture is unchanged: ECF 36 remains operative, including the nationwide APA § 705 stay (broadcasts may not be enforced or applied pending judicial review) that BCM 2611-03 does not quote. No notice of appeal or stay pending appeal was found (last known filing still 17 November 2026; CourtListener last updated 22 November 2026, 6:08 a.m.). Study in the States is not yet updated. Already-denied CPT is not automatically restored; the BCM adds no rescission instruction. DSO authorization still applies. This remains preliminary relief, not a final judgment. Not legal advice.',
@@ -173,6 +157,22 @@ export const items = [
     ],
     affected: ['applicants', 'current F-1', 'OPT'],
     slate_impact: 'Material for the entire Fall 2027 CS/MBA/MSF international slate, especially internship-heavy paths. Official SEVP guidance to all SEVIS users now reflects the 17 November stay and injunction; the August broadcasts had treated elective for-credit internships, co-ops, and practicums as ineligible for CPT. Call out MSF separately: many MSF/MFE/quant internships are elective or for-credit rather than required of every student in the degree. This is agency notice of existing preliminary relief, not a new substantive CPT rule and not automatic restoration of already-denied CPT. DSO authorization still applies. Subject to appeal. Study in the States is not yet updated. Not school-specific as a new ISSS policy.',
+    school_specific: false,
+    confidence: 'confirmed'
+  },
+  {
+    id: 'dos-fixed-admission-enjoined',
+    title: 'Senate rejects CRA bid (S.J.Res. 213) to overturn the fixed-admission rule; court vacatur still controls',
+    summary: 'On 2 Dec 2026 the Senate rejected the motion to proceed to S.J.Res. 213 (Durbin), 46–52 (roll call vote 285). The resolution would have disapproved the DHS/ICE fixed-admission / end-of-duration-of-status final rule, 91 Fed. Reg. 44976 (July 17, 2026). This vote changes nothing for students. The rule stays vacated by D. Mass. (Presidents\' Alliance v. DHS, No. 1:26-cv-13799, ECF 73/74, 16 Nov 2026), it never took effect, and duration of status remains. ICE\'s SEVIS What\'s New and SEVIS home pages now announce the 16 Nov vacatur in a sitewide alert; this is an agency-page update, not a new court order or SEVP broadcast, and Study in the States still shows the stale July 17 banner (as of radar\'s 26 Nov scan). No stay or appeal of the vacatur found as of this scan. CA1 PI appeal 26-2112 is still in its 13 Nov 30-day abeyance. Not legal advice.',
+    sources: [
+      'https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm',
+      'https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213/all-actions',
+      'https://www.courtlistener.com/docket/74661796/presidents-alliance-on-higher-education-and-immigration-v-united-states/',
+      'https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant',
+      'https://www.ice.gov/sevis/whats-new',
+    ],
+    affected: ['applicants', 'current F-1', 'OPT'],
+    slate_impact: 'Low. No change for Fall 2027 CS/MBA/MSF applicants. D/S stays while the vacatur holds. The legislative backstop is closed, so the D/S outlook now depends on whether the government appeals or seeks a stay. MSF: same as CS/MBA.',
     school_specific: false,
     confidence: 'confirmed'
   },
