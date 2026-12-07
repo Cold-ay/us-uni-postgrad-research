@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { programs, scholarships, policy, filterPrograms } from '../dist/data.js';
 import { notes } from '../dist/notes.js';
+import { awardIsClosed } from '../dist/award-filters.js';
 import { formatTuition, paginate } from '../dist/rankings.js';
 import { awardTypeBadgeLabel } from '../dist/i18n.js';
 test('top-30 cutoff retains all ties and separates ranking categories', () => {
@@ -202,4 +203,50 @@ test('HK/TW scholarship batch rev2 + PRC batch1 + MSF batch1–4 + quant-mfe SCH
   assert.ok(scholarships.some(s => s.id === 'SCH-084' && s.prcEligible === 'yes'));
   assert.ok(!scholarships.some(s => s.id === 'SCH-071'));
   assert.ok(programs.find(p => p.id === 'harvard-mba').scholarships.includes('SCH-075'));
+});
+test('SCH-070 CSC outstanding self-financed window is CLOSED as of 2026-12-07 with amounts unchanged', async () => {
+  const sch = scholarships.find(s => s.id === 'SCH-070');
+  const amount = 'Class A USD 6,000 (exceptional USD 10,000); Class B USD 10,000 — one-time';
+  const state = 'CLOSED · 2026–27 national online window ended 2026-12-04 23:59 Beijing time; no extension found';
+  const deadline = 'Online 2026-11-23 00:00 – 2026-12-04 23:59 Beijing time (system https://yxzfs.csc.edu.cn/) — window closed as of 2026-12-07; no extension published. Embassy/consulate first-round recommendations still due 2027-01-25.';
+  assert.equal(sch.state, state);
+  assert.equal(sch.tone, 'red');
+  assert.equal(sch.asOf, '2026-12-07');
+  assert.equal(sch.amount, amount);
+  assert.equal(sch.deadline, deadline);
+  assert.equal(awardIsClosed(sch), true);
+  assert.equal(sch.note, '04-scholarships/opportunities/csc-outstanding-self-financed.md');
+
+  const prc = JSON.parse(await readFile(new URL('../path/aid/prc-batch1/prc-awards.json', import.meta.url), 'utf8'));
+  const raw = prc.awards.find(a => a.id === 'SCH-070');
+  assert.equal(raw.state, state);
+  assert.equal(raw.tone, 'red');
+  assert.equal(raw.asOf, '2026-12-07');
+  assert.equal(raw.amount, amount);
+  assert.equal(raw.deadline, deadline);
+  assert.match(raw.note, /Calendar close after the published Dec 4 23:59 Beijing deadline/);
+  assert.match(raw.note, /portal liveness was not independently confirmed/);
+  assert.match(raw.note, /Iceland embassy reminder dated 2026-11-30 \/ posted 2026-12-01/);
+  assert.match(raw.note, /not an extension/);
+  assert.deepEqual(raw.sources.map(s => s.url), [
+    'https://se.china-embassy.gov.cn/sgxw/202610/t20261020_12043262.htm',
+    'https://chicago.china-consulate.gov.cn/lxfw/lxmg/202610/t20261020_12043297.htm',
+    'https://vancouver.china-consulate.gov.cn/tztg/202610/t20261017_12042187.htm',
+    'https://montreal.china-consulate.gov.cn/jy/202610/t20261027_12047321.htm',
+    'https://is.china-embassy.gov.cn/zjsg/sgtz/202612/t20261202_12071204.htm',
+    'https://origin-bg.csc.edu.cn/article/4307',
+  ]);
+
+  const scan = JSON.parse(await readFile(new URL('../path/aid/aid-scan-2026-12-07/CHANGE-HANDOFF.json', import.meta.url), 'utf8'));
+  assert.equal(scan.asOf, '2026-12-07');
+  assert.deepEqual(scan.changedScholarshipIds, ['SCH-070']);
+  assert.deepEqual(scan.changedProgramIds, []);
+  assert.equal(scan.counts.costsChanged, 0);
+  assert.equal(scan.counts.costsUnchanged, 18);
+
+  const note = notes.find(n => n.path === sch.note);
+  assert.match(note.body, /portal liveness was not independently confirmed/);
+  assert.match(note.body, /not an extension/);
+  assert.match(note.body, /first-round recommendations still due 2027-01-25/);
+  assert.match(note.body, new RegExp(amount.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
 });

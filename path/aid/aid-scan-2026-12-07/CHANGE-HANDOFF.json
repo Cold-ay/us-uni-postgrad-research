@@ -1,0 +1,89 @@
+{
+  "asOf": "2026-12-07",
+  "scan": "tuition-award-change-scan",
+  "material": true,
+  "changedProgramIds": [],
+  "changedScholarshipIds": [
+    "SCH-070"
+  ],
+  "costs": {},
+  "awards": {
+    "SCH-070": {
+      "id": "SCH-070",
+      "name": "CSC National Outstanding Self-Financed Students Scholarship (国家优秀自费留学生奖学金)",
+      "scope": "national",
+      "state": "CLOSED · 2026–27 national online window ended 2026-12-04 23:59 Beijing time; no extension found",
+      "tone": "red",
+      "type": "Government",
+      "awardType": "scholarship",
+      "category": "Merit-Based",
+      "description": "One-time merit award for outstanding PRC citizens already studying abroad on self-financed status. 2026–27 cycle: Class A for current PhD year-2+ graduating after 2027-06-30 ($6,000; exceptional $10,000); Class B for returning PhD graduates/postdocs in a defined window ($10,000).",
+      "eligibility": "PRC passport, no foreign permanent residency; PhD-focused (not new master's applicants). Prior recipients or current/past CSC-funded students ineligible. Apply via CSC system + local Chinese embassy/consulate education office.",
+      "amount": "Class A USD 6,000 (exceptional USD 10,000); Class B USD 10,000 — one-time (unchanged)",
+      "deadline": "Online 2026-11-23 00:00 – 2026-12-04 23:59 Beijing time (system https://yxzfs.csc.edu.cn/) — window closed as of 2026-12-07; no extension published. Embassy/consulate first-round recommendations still due 2027-01-25.",
+      "note": "aid-cn/opportunities/csc-outstanding-self-financed.md — Useful mid-PhD / return bonus — not funding to start Fall 2027 MS/MBA. Included for PRC CS PhD pipeline completeness. Calendar close after the published Dec 4 23:59 Beijing deadline; national portal still HTTP 412 from the scan box so portal liveness was not independently confirmed. A late Iceland embassy reminder dated 2026-11-30 / posted 2026-12-01 still restated the same Dec 4 close — not an extension.",
+      "url": "https://se.china-embassy.gov.cn/sgxw/202610/t20261020_12043262.htm",
+      "programIds": [],
+      "intlEligible": "yes",
+      "hkEligible": "no",
+      "twEligible": "no",
+      "prcEligible": "yes",
+      "sources": [
+        [
+          "Embassy of China in Sweden — 2026–27 notice (amounts/dates)",
+          "https://se.china-embassy.gov.cn/sgxw/202610/t20261020_12043262.htm"
+        ],
+        [
+          "Chicago consulate notice (local Dec 2 buffer; system closes Dec 4)",
+          "https://chicago.china-consulate.gov.cn/lxfw/lxmg/202610/t20261020_12043297.htm"
+        ],
+        [
+          "Vancouver consulate notice",
+          "https://vancouver.china-consulate.gov.cn/tztg/202610/t20261017_12042187.htm"
+        ],
+        [
+          "Montreal consulate notice",
+          "https://montreal.china-consulate.gov.cn/jy/202610/t20261027_12047321.htm"
+        ],
+        [
+          "Iceland embassy late reminder (2026-11-30 / posted 2026-12-01; restates Dec 4 23:59 close)",
+          "https://is.china-embassy.gov.cn/zjsg/sgtz/202612/t20261202_12071204.htm"
+        ],
+        [
+          "CSC 2026–27 implementation guideline (origin-bg mirror; www.csc.edu.cn/article/4307 HTTP 412)",
+          "https://origin-bg.csc.edu.cn/article/4307"
+        ]
+      ],
+      "asOf": "2026-12-07",
+      "before": {
+        "state": "open-annual",
+        "deadline": "Online 2026-11-23 00:00 – 2026-12-04 23:59 Beijing time (system https://yxzfs.csc.edu.cn/). US-district local notices for 2026–27 may lag; watch embassy education pages.",
+        "asOf": "2026-11-30"
+      }
+    }
+  },
+  "counts": {
+    "costsChecked": 18,
+    "costsUnchanged": 18,
+    "costsChanged": 0,
+    "awardsChecked": 17,
+    "awardsUnchanged": 15,
+    "awardsUnresolved": 1,
+    "awardsChanged": 1
+  },
+  "unresolvedNotes": [
+    {
+      "id": "SCH-066",
+      "note": "Haas CRB Fellowship: official Haas pages still do not publish $20k (or any dollar amount); third-party only. Automatic with FTMBA admit; 2026–2028 Fellow Jacqueline Tran listed. Supplemental portal R1 Nov 6, 2026 already past / R2 Feb 26, 2027 / R3 Apr 9, 2027 is for other Haas supplemental awards (CRB not listed). A $10,000 figure on the entering-students page is the Berkeley MBA Need-Based Grant, not CRB. No amount patch."
+    }
+  ],
+  "quietWatches": [
+    "18/18 batch1 CS/MBA costs unchanged; no 2027–28 / Class-of-2029 / Fall 2027 entry schedules published",
+    "Gatech bursar index now curl 404 (was 403 on 2026-11-30); figures recovered from official fa26/sp27/su27 PDFs and Fall_2026 / Spring_2027 HTML — fetch-path only; Fall 2027 still unpublished",
+    "SCH-063 SWE Collegiate/Graduate now says 'Now accepting applications' / deadline Feb 1, 2027 — opened on the already-published Dec 1 date; calendar progression, not material",
+    "Jane Street SCH-080 already CLOSED (student app); official page still says accepting applications; rec letters Dec 1, 2026 AoE now past — do not re-flag",
+    "Already-closed, not re-flagged: SCH-038 Soros, SCH-043 NVIDIA, SCH-045 QIF, SCH-072 Knight-Hennessy, SCH-016 Croucher",
+    "Still open: HKSES Dec 31 6pm HKT; PEO Dec 15 (closes this week); MMEG Jan 15 11:59pm ET; Toigo Mar 15, 2027; SWE now in window through Feb 1, 2027"
+  ],
+  "workspace": "/workspace/aid-scan-2026-12-07/"
+}
