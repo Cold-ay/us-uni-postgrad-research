@@ -1,0 +1,1928 @@
+[
+  {
+    "school": "mit",
+    "rank": 1,
+    "basis": "EE",
+    "tied": true,
+    "degree": "EECS MEng · MIT undergraduate pathway",
+    "mode": "internal",
+    "plan": "The MEng continues undergraduate EECS study with advanced subjects and a thesis. External applicants enter through doctoral admission.",
+    "url": "https://www.eecs.mit.edu/academics/graduate-programs/degree-programs/",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Analog circuits"
+    ],
+    "courseSources": [
+      "https://student.mit.edu/catalog/m6b.html"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://www.eecs.mit.edu/academics/graduate-programs/degree-programs/"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://www.eecs.mit.edu/academics/graduate-programs/degree-programs/"
+    },
+    "faculty": {
+      "name": "Luca Daniel",
+      "area": "computational modeling of electronic systems",
+      "url": "https://www.rle.mit.edu/people/luca-daniel/"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://capd.mit.edu/channels/find-a-job-or-internship/"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://sfs.mit.edu/graduate-students/funding-and-aid/graduate-funding-and-aid/",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "6.9870",
+        "topic": "Graduate industry experience",
+        "url": "https://www.eecs.mit.edu/home/eecs-alliance-2/6a/6a-students/graduate-meng/"
+      }
+    ]
+  },
+  {
+    "school": "stanford",
+    "rank": 1,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical Engineering",
+    "mode": "deadline",
+    "plan": "Build a 45-unit plan around a technical depth area and graduate engineering electives.",
+    "url": "https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Power electronics"
+    ],
+    "courseSources": [
+      "https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Three recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Deadline: 1 December 2026"
+      ],
+      "sources": [
+        "https://ee.stanford.edu/admissions/required-materials",
+        "https://ee.stanford.edu/admissions/ms"
+      ]
+    },
+    "tuition": {
+      "amount": 23239,
+      "basis": "Engineering tuition per quarter, 11–18 units",
+      "year": "2026–27",
+      "url": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+    },
+    "faculty": {
+      "name": "Subhasish Mitra",
+      "area": "reliable computing and integrated circuits",
+      "url": "https://systemx.stanford.edu/sites/default/files/Subhasish%20Mitra_Bio.pdf#page=1"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careered.stanford.edu/new-students-how-connect-careered"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://ee.stanford.edu/admissions/ms",
+      "awards": [
+        "SCH-002"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EE 214A",
+        "topic": "Integrated circuits",
+        "url": "https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science"
+      },
+      {
+        "code": "EE 214B",
+        "topic": "Integrated circuits",
+        "url": "https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science"
+      }
+    ]
+  },
+  {
+    "school": "berkeley",
+    "rank": 1,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MEng in Electrical Engineering and Computer Sciences",
+    "mode": "campus",
+    "plan": "Combine graduate EECS technical study with leadership and a team capstone in a 25-unit professional degree.",
+    "url": "https://graduate.catalog.berkeley.edu/programs/16290MENGG/requirements-ZFjjs",
+    "topics": [
+      "Signal processing",
+      "Power electronics",
+      "Digital communications"
+    ],
+    "courseSources": [
+      "https://graduate.catalog.berkeley.edu/programs/16290MENGG/requirements-ZFjjs"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/apply/",
+        "https://grad.berkeley.edu/admissions/application-process/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 37002.25,
+      "basis": "New nonresident student total per semester, including health insurance",
+      "year": "2026–27",
+      "url": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/"
+    },
+    "faculty": {
+      "name": "Clark Nguyen",
+      "area": "microelectromechanical devices",
+      "url": "https://vcresearch.berkeley.edu/faculty/clark-nguyen"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.career.berkeley.edu/grad-students-postdocs/grad-student-services/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.berkeley.edu/financial/options-for-financial-support/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EE 221A",
+        "topic": "Linear systems",
+        "url": "https://eecs.berkeley.edu/book/meng-guide/requirements/spc/"
+      },
+      {
+        "code": "EE 240A",
+        "topic": "Analog circuits",
+        "url": "https://eecs.berkeley.edu/book/meng-guide/requirements/spc/"
+      }
+    ]
+  },
+  {
+    "school": "caltech",
+    "rank": 4,
+    "basis": "EE",
+    "tied": false,
+    "degree": "MS in Electrical Engineering",
+    "mode": "campus",
+    "plan": "The one-year plan requires 135 units, including at least 54 letter-graded units in advanced EE.",
+    "url": "https://catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/electrical-engineering-ee/",
+    "topics": [
+      "Signal processing",
+      "Embedded systems",
+      "Analog circuits"
+    ],
+    "courseSources": [
+      "https://www.ee.caltech.edu/academics/courses?departments=20&level=graduate"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://gradoffice.caltech.edu/admissions/checklist"
+      ]
+    },
+    "tuition": {
+      "amount": 68574,
+      "basis": "Full-time tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.caltech.edu/accounts/gradaccounts"
+    },
+    "faculty": {
+      "name": "Azita Emami",
+      "area": "integrated circuits and sensing",
+      "url": "https://www.mics.caltech.edu/people/emami.php"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://career.caltech.edu/who-we-serve/grad-students"
+    },
+    "funding": {
+      "note": "Caltech lists external graduate fellowships with eligibility rules for each sponsor.",
+      "url": "https://gradoffice.caltech.edu/financialsupport/external",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EE 112",
+        "topic": "Signal processing",
+        "url": "https://www.ee.caltech.edu/academics/courses?departments=20&level=graduate"
+      }
+    ]
+  },
+  {
+    "school": "illinois",
+    "rank": 5,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MEng in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "The on-campus curriculum includes at least 18 ECE hours and four hours of professional development.",
+    "url": "https://ece.illinois.edu/academics/grad/meng-campus/curriculum",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Control systems"
+    ],
+    "courseSources": [
+      "https://ece.illinois.edu/academics/grad/meng-campus/curriculum"
+    ],
+    "admission": {
+      "items": [
+        "ECE or related bachelor’s degree",
+        "Minimum GPA of 3.0",
+        "Transcript",
+        "Three recommendations",
+        "Statement of purpose",
+        "Résumé or CV",
+        "GRE recommended and optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://ece.illinois.edu/admissions/graduate/meng-degree"
+      ]
+    },
+    "tuition": {
+      "amount": 40444,
+      "basis": "Grainger nonresident annual tuition at full load",
+      "year": "2026–27",
+      "url": "https://www.registrar.illinois.edu/g-tuition-rates-2627/"
+    },
+    "faculty": {
+      "name": "Can Bayram",
+      "area": "semiconductor devices and photonics",
+      "url": "https://ece.illinois.edu/about/directory/faculty/cbayram"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ecs.grainger.illinois.edu/student-resources/job-search/job-board"
+    },
+    "funding": {
+      "note": "Grainger lists research and teaching assistantships. Eligibility and tuition waivers depend on the appointment.",
+      "url": "https://grainger.illinois.edu/academics/graduate/funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 551",
+        "topic": "Signal processing",
+        "url": "https://ece.illinois.edu/academics/grad/meng-campus/curriculum"
+      }
+    ]
+  },
+  {
+    "school": "michigan",
+    "rank": 5,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS or MSE in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Choose a technical area such as embedded systems, circuits or power. A faculty-supervised thesis is optional.",
+    "url": "https://bulletin.engin.umich.edu/wp-content/uploads/sites/306/2026/01/CoEBulletinPDF_2025-2026.pdf#page=411",
+    "topics": [
+      "Integrated circuits",
+      "Control systems",
+      "Electromagnetics"
+    ],
+    "courseSources": [
+      "https://bulletin.engin.umich.edu/wp-content/uploads/sites/306/2026/01/CoEBulletinPDF_2025-2026.pdf#page=411"
+    ],
+    "admission": {
+      "items": [
+        "Bachelor’s degree or equivalent",
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Three recommendations",
+        "GRE required with a non-US bachelor’s degree, optional with a US bachelor’s degree",
+        "English proficiency and exemptions",
+        "Apply by January 15, 2027"
+      ],
+      "sources": [
+        "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply/",
+        "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/"
+      ]
+    },
+    "tuition": {
+      "amount": 34019,
+      "basis": "Engineering graduate nonresident tuition per full term",
+      "year": "2026–27",
+      "url": "https://ro.umich.edu/tuition-residency/tuition-fees/2026-2027/graduate/full-term/college-engineering-graduate-full-term"
+    },
+    "faculty": {
+      "name": "Di Liang",
+      "area": "integrated photonics",
+      "url": "https://eecs.engin.umich.edu/people/liang-di/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://career.engin.umich.edu/graduate-school/"
+    },
+    "funding": {
+      "note": "Michigan Engineering has limited master’s funding. Ask the admitting department about fellowships and graduate student appointments.",
+      "url": "https://scholarships.engin.umich.edu/masters-students/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EECS 413",
+        "topic": "Integrated circuits",
+        "url": "https://ece.engin.umich.edu/academics/course-information/graduate-course-list/"
+      }
+    ]
+  },
+  {
+    "school": "gatech",
+    "rank": 7,
+    "basis": "EE",
+    "tied": false,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Plan 30 credits across technical and related subjects, with coursework and thesis options.",
+    "url": "https://catalog.gatech.edu/programs/electrical-computer-engineering-ms/",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Electromagnetics"
+    ],
+    "courseSources": [
+      "https://catalog.gatech.edu/programs/electrical-computer-engineering-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://ece.gatech.edu/future-students/graduate-admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 19377,
+      "basis": "Out-of-country tuition per semester, 12+ credits",
+      "year": "Fall 2026",
+      "url": "https://bursar.gatech.edu/Fall_2026"
+    },
+    "faculty": {
+      "name": "Jane Gu",
+      "area": "radio-frequency and mixed-signal circuits",
+      "url": "https://ece.gatech.edu/directory/jane-gu"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://grad.gatech.edu/sites/default/files/documents/Career_Roadmap_MS.pdf#page=1"
+    },
+    "funding": {
+      "note": "Georgia Tech lists Institute fellowships and external awards. Each sponsor sets its own field and eligibility criteria.",
+      "url": "https://grad.gatech.edu/graduate-student-fellowships-and-funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 6320",
+        "topic": "Power systems",
+        "url": "https://ece.gatech.edu/academics/graduate/graduate-student-handbook/master-of-science-degree"
+      }
+    ]
+  },
+  {
+    "school": "cmu",
+    "rank": 8,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "The standard ECE plan distributes work across ECE core, college technical courses and electives.",
+    "url": "https://www.ece.cmu.edu/academics/ms-ece/standard-program.html",
+    "topics": [
+      "Embedded systems",
+      "Wireless communication",
+      "Integrated circuits"
+    ],
+    "courseSources": [
+      "https://www.ece.cmu.edu/academics/ms-ece/concentrations.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Three recommendations",
+        "Statement of purpose",
+        "Résumé or CV",
+        "GRE optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.ece.cmu.edu/admissions/graduate-faq.html",
+        "https://www.ece.cmu.edu/admissions/graduate-application-guidelines.html"
+      ]
+    },
+    "tuition": {
+      "amount": 61510,
+      "basis": "Full-time tuition per academic year",
+      "year": "2026–27",
+      "url": "https://www.cmu.edu/sfs/tuition/graduate/cit.html"
+    },
+    "faculty": {
+      "name": "Qing Li",
+      "area": "integrated photonics",
+      "url": "https://engineering.cmu.edu/directory/bios/li-qing.html"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.cmu.edu/career/students-and-alumni/resource-library/handshake/for-students/index.html"
+    },
+    "funding": {
+      "note": "CMU Engineering lists possible paid research or teaching appointments for master’s students. Departmental availability varies.",
+      "url": "https://engineering.cmu.edu/education/graduate-studies/admissions/financial-support/fellowship-assistantships.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "18-613",
+        "topic": "Computer systems",
+        "url": "https://courses.ece.cmu.edu/"
+      }
+    ]
+  },
+  {
+    "school": "cornell",
+    "rank": 8,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MEng in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "The Ithaca professional degree requires 30 credits including a design project and the ECE graduate seminar.",
+    "url": "https://www.duffield.cornell.edu/ece/degree/electrical-computer-engineering-meng-ithaca-campus-requirements/",
+    "topics": [
+      "Power systems",
+      "Integrated circuits",
+      "Analog circuits"
+    ],
+    "courseSources": [
+      "https://www.duffield.cornell.edu/ece/degree/electrical-computer-engineering-meng-ithaca-campus-requirements/",
+      "https://courses.cornell.edu/courses/ece/"
+    ],
+    "admission": {
+      "items": [
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "Mathematics preparation",
+        "Programming preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      ]
+    },
+    "tuition": {
+      "amount": 73946,
+      "basis": "Ithaca MEng tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+    },
+    "faculty": {
+      "name": "Alyssa Apsel",
+      "area": "integrated circuits",
+      "url": "https://www.duffield.cornell.edu/people/alyssa-b-apsel/"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.cornell.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Duffield lists merit funding for MEng students. Awards depend on the department and availability.",
+      "url": "https://www.duffield.cornell.edu/meng/paying-for-your-meng-degree/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 5995",
+        "topic": "Engineering design project",
+        "url": "https://catalog.cornell.edu/programs/electrical-computer-engineering-meng/"
+      }
+    ]
+  },
+  {
+    "school": "purdue",
+    "rank": 8,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Build an approved 30-credit plan. The department describes thesis, project and coursework pathways.",
+    "url": "https://engineering.purdue.edu/ECE/Academics/Graduates/MASTERS/handbook",
+    "topics": [
+      "Integrated circuits",
+      "Semiconductor devices",
+      "Control systems"
+    ],
+    "courseSources": [
+      "https://engineering.purdue.edu/ECE/Academics/Graduates/MASTERS/handbook"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/electrical-and-computer-engineering/"
+      ]
+    },
+    "tuition": {
+      "amount": 29918,
+      "basis": "Nonresident graduate tuition and fees, two full-time semesters",
+      "year": "2026–27",
+      "url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+    },
+    "faculty": {
+      "name": "Dan Jiao",
+      "area": "computational electromagnetics",
+      "url": "https://engineering.purdue.edu/~djiao/jiao.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/career-success/purdue-engineering-virtual-graduate-career-fair"
+    },
+    "funding": {
+      "note": "Purdue Engineering reports that funding is less common for thesis master’s students than for doctoral students and rare for non-thesis master’s students.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/GraduateSchools/CurrentGraduateStudents/funding-overview",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 60400",
+        "topic": "Electromagnetic fields",
+        "url": "https://engineering.purdue.edu/ECE/Academics/Graduates/MASTERS/handbook"
+      },
+      {
+        "code": "ECE 60600",
+        "topic": "Solid-state devices",
+        "url": "https://engineering.purdue.edu/ECE/Academics/Graduates/MASTERS/handbook"
+      }
+    ]
+  },
+  {
+    "school": "princeton",
+    "rank": 11,
+    "basis": "EE",
+    "tied": false,
+    "degree": "MEng in Electrical and Computer Engineering",
+    "mode": "sponsored",
+    "plan": "Complete eight courses and document external financial support. The application asks for eight proposed subjects.",
+    "url": "https://ece.princeton.edu/academics/graduate/apply",
+    "topics": [
+      "Integrated circuits",
+      "Power electronics",
+      "Digital communications"
+    ],
+    "courseSources": [
+      "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/electrical-and-computer-engineering"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "Statement of purpose",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent",
+        "Evidence of external funding and eight proposed courses"
+      ],
+      "sources": [
+        "https://ece.princeton.edu/academics/graduate/apply",
+        "https://gradschool.princeton.edu/admission-onboarding/prepare"
+      ]
+    },
+    "tuition": {
+      "amount": 65210,
+      "basis": "Graduate school tuition per academic year",
+      "year": "2026–27",
+      "url": "https://gradschool.princeton.edu/financial-support/financial-support-model/funding-calendar-university-rates-costs"
+    },
+    "faculty": {
+      "name": "Jason Fleischer",
+      "area": "optics and imaging",
+      "url": "https://engineering.princeton.edu/faculty/jason-fleischer"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careerdevelopment.princeton.edu/graduate-students/meet-employers"
+    },
+    "funding": {
+      "note": "The ECE MEng requires applicants to document external financial support with the application.",
+      "url": "https://gradschool.princeton.edu/financial-support/financial-support-model/master%E2%80%99s-degree-funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 546",
+        "topic": "Photonics",
+        "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/electrical-and-computer-engineering"
+      },
+      {
+        "code": "ECE 558",
+        "topic": "Photonics",
+        "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/electrical-and-computer-engineering"
+      }
+    ]
+  },
+  {
+    "school": "texas",
+    "rank": 12,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Engineering · Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Choose a thesis, a report or coursework. The choice changes how many formal course hours you need.",
+    "url": "https://catalog.utexas.edu/graduate/areas-of-study/engineering/electrical-computer-engineering/degree-requirements/degree-requirements.pdf#page=1",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Digital communications"
+    ],
+    "courseSources": [
+      "https://users.ece.utexas.edu/~bevans/suggested_courses.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://ece.utexas.edu/academics/graduate/admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 9660,
+      "basis": "Nonresident engineering tuition per semester, nine credits",
+      "year": "2026–27",
+      "url": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tables-tuition-for-fall-and-spring/"
+    },
+    "faculty": {
+      "name": "Daniel Wasserman",
+      "area": "semiconductor optics",
+      "url": "https://ece.utexas.edu/people/faculty/daniel-wasserman"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://graduate.utexas.edu/grad-life/career"
+    },
+    "funding": {
+      "note": "Cockrell lists paid teaching and research appointments. The department determines availability and the conditions of an offer.",
+      "url": "https://cockrell.utexas.edu/admissions/financial-support/graduate-funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 698A",
+        "topic": "Master’s thesis",
+        "url": "https://cloud.wikis.utexas.edu/wiki/spaces/ECEHandbook/pages/73368644"
+      }
+    ]
+  },
+  {
+    "school": "ucla",
+    "rank": 12,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Choose major and minor fields. The capstone route uses eight formal graduate courses and the thesis route uses seven.",
+    "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-electrical-engineering-7-2-2-2-2-2-2/",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Digital communications"
+    ],
+    "courseSources": [
+      "https://www.ee.ucla.edu/m-s-student-information/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.ee.ucla.edu/graduate-application-requirements/",
+        "https://grad.ucla.edu/admissions/research-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 38232.76,
+      "basis": "Nonresident academic master’s tuition and fees, continuing student annual reference",
+      "year": "2026–27",
+      "url": "https://sa.ucla.edu/RO/Fees/Public/public-fees"
+    },
+    "faculty": {
+      "name": "Mona Jarrahi",
+      "area": "terahertz photonics",
+      "url": "https://www.seas.ucla.edu/~mjarrahi/mjarrahi.html"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.ucla.edu/resources/category/finding-opportunities-masters/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.ucla.edu/asis/stusup/gradsupport.pdf#page=4",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 215A",
+        "topic": "Integrated circuits",
+        "url": "https://www.ee.ucla.edu/m-s-student-information/"
+      },
+      {
+        "code": "ECE 216B",
+        "topic": "Signal processing",
+        "url": "https://www.ee.ucla.edu/m-s-student-information/"
+      }
+    ]
+  },
+  {
+    "school": "ucsd",
+    "rank": 14,
+    "basis": "EE",
+    "tied": false,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Plan I combines a thesis and defense with 52 units. Plan II requires 48 units and a comprehensive examination.",
+    "url": "https://www.ece.ucsd.edu/graduate/ms-degree-requirements",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Semiconductor devices"
+    ],
+    "courseSources": [
+      "https://catalog.ucsd.edu/archive/2026-27/courses/ECE.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://ece.ucsd.edu/graduate/graduate-admissions",
+        "https://grad.ucsd.edu/admissions/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 38087.17,
+      "basis": "Nonresident annual graduate registration charges",
+      "year": "2026–27",
+      "url": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+    },
+    "faculty": {
+      "name": "Shayan Mookherjea",
+      "area": "integrated photonics",
+      "url": "https://jacobs.ucsd.edu/people/profile/shayan-mookherjea"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://gradcareers.ucsd.edu/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://ece.ucsd.edu/graduate/admission-faq/faq-financial-support",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 264B",
+        "topic": "Integrated circuits",
+        "url": "https://catalog.ucsd.edu/archive/2026-27/courses/ECE.html"
+      },
+      {
+        "code": "ECE 264C",
+        "topic": "Integrated circuits",
+        "url": "https://catalog.ucsd.edu/archive/2026-27/courses/ECE.html"
+      }
+    ]
+  },
+  {
+    "school": "columbia",
+    "rank": 15,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical Engineering",
+    "mode": "campus",
+    "plan": "Complete 30 graduate credits, including at least 15 in EE or joint EE courses. Electives include signal processing and control.",
+    "url": "https://www.ee.columbia.edu/about-ms-ee-program",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Control systems"
+    ],
+    "courseSources": [
+      "https://www.ee.columbia.edu/about-ms-ee-program",
+      "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/electrical-engineering/graduate-programs/electrical-engineering-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Bachelor’s degree or equivalent",
+        "Three recommendations",
+        "Personal statement",
+        "Résumé or CV",
+        "GRE optional",
+        "Application fee of $85",
+        "English proficiency and exemptions",
+        "Interview may be requested"
+      ],
+      "sources": [
+        "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      ]
+    },
+    "tuition": {
+      "amount": 2822,
+      "basis": "Engineering graduate tuition per point, fees extra",
+      "year": "2026–27",
+      "url": "https://sfs.columbia.edu/content/graduate-engineering-cost-attendance"
+    },
+    "faculty": {
+      "name": "Keren Bergman",
+      "area": "optical communications and computing",
+      "url": "https://www.ee.columbia.edu/keren-bergman"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.engineering.columbia.edu/graduate-careers/students/handshake-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ELEN E6873",
+        "topic": "Statistical signal processing",
+        "url": "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/electrical-engineering/graduate-programs/electrical-engineering-ms/"
+      }
+    ]
+  },
+  {
+    "school": "duke",
+    "rank": 15,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "The graduate curriculum has thesis, project and coursework paths and includes the ECE master's seminar.",
+    "url": "https://graduateschool.bulletins.duke.edu/pages/WBjMG70v3eO1lysJgGUu",
+    "topics": [
+      "Electromagnetics",
+      "Integrated circuits",
+      "Semiconductor devices"
+    ],
+    "courseSources": [
+      "https://graduateschool.bulletins.duke.edu/pages/WBjMG70v3eO1lysJgGUu",
+      "https://ece.duke.edu/academics/masters/semiconductor-technology/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Programming preparation"
+      ],
+      "sources": [
+        "https://gradschool.duke.edu/academics/programs-degrees/electrical-and-computer-engineering-ms/"
+      ]
+    },
+    "tuition": {
+      "amount": 34940,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipends/"
+    },
+    "faculty": {
+      "name": "Michael Gehm",
+      "area": "computational imaging",
+      "url": "https://ece.duke.edu/people/michael-gehm/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://sites.duke.edu/prattgsps/career-communications-team/handshake/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://pratt.duke.edu/admissions/financial-support/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 581",
+        "topic": "Random signals and noise",
+        "url": "https://sites.duke.edu/siilgroup/courses-taught/"
+      }
+    ]
+  },
+  {
+    "school": "jhu",
+    "rank": 15,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MSE in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Eight approved advanced courses form the common base. Choose additional courses or a research option.",
+    "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/electrical-computer-engineering/electrical-computer-master-science-engineering/",
+    "topics": [
+      "Signal processing",
+      "Control systems",
+      "Optimization"
+    ],
+    "courseSources": [
+      "https://www.cis.jhu.edu/education/graduate-curriculum/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://engineering.jhu.edu/ece/ece-admissions/graduate-admission-info/"
+      ]
+    },
+    "tuition": {
+      "amount": 68670,
+      "basis": "Residential engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+    },
+    "faculty": {
+      "name": "Jin U. Kang",
+      "area": "optical imaging",
+      "url": "https://engineering.jhu.edu/ece/faculty/jin-u-kang/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cdn.imagine.jhu.edu/wp-content/uploads/sites/113/2022/03/Graduate-Students.pdf#page=1"
+    },
+    "funding": {
+      "note": "Whiting departments award research and teaching assistantships individually. Eligibility and amounts vary by program.",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 520.614",
+        "topic": "Linear systems",
+        "url": "https://www.cis.jhu.edu/education/graduate-curriculum/"
+      }
+    ]
+  },
+  {
+    "school": "maryland",
+    "rank": 15,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Both plans require 30 credits. Choose three ENEE core courses and complete a thesis or scholarly paper.",
+    "url": "https://academiccatalog.umd.edu/graduate/programs/electrical-computer-engineering-enee/electrical-computer-engineering-ms/",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Power electronics"
+    ],
+    "courseSources": [
+      "https://ece.umd.edu/node/1953"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://academiccatalog.umd.edu/graduate/programs/electrical-computer-engineering-enee/"
+      ]
+    },
+    "tuition": {
+      "amount": 1916,
+      "basis": "Nonresident tuition per credit",
+      "year": "2026–27",
+      "url": "https://billpay.umd.edu/GraduateTuition"
+    },
+    "faculty": {
+      "name": "Alireza Khaligh",
+      "area": "power electronics",
+      "url": "https://ece.umd.edu/clark/faculty/417"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.umd.edu/who-we-help/students/masters-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://careers.umd.edu/explore-careers/pursuing-graduate-degree/affording-graduate-school",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ENEE 630",
+        "topic": "Signal processing",
+        "url": "https://ece.umd.edu/node/1953"
+      },
+      {
+        "code": "ENEE 611",
+        "topic": "Integrated circuits",
+        "url": "https://ece.umd.edu/node/1953"
+      }
+    ]
+  },
+  {
+    "school": "penn",
+    "rank": 15,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MSE in Electrical Engineering",
+    "mode": "campus",
+    "plan": "Build a plan around circuits, sensors or photonics. An optional thesis counts for two course units.",
+    "url": "https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/",
+    "topics": [
+      "Electromagnetics and optics",
+      "Digital signal processing",
+      "Smart devices",
+      "Computer organization and design"
+    ],
+    "courseSources": [
+      "https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Two recommendations",
+        "GRE optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 8825,
+      "basis": "Tuition per course unit",
+      "year": "2026–27",
+      "url": "https://srfs.upenn.edu/costs-budgeting/seas"
+    },
+    "faculty": {
+      "name": "Nader Engheta",
+      "area": "optics and metamaterials",
+      "url": "https://amcs.upenn.edu/faculty/"
+    },
+    "internship": {
+      "note": "Penn has a dedicated career office for engineering master’s students. A program-level internship placement rate has not been verified.",
+      "url": "https://careerservices.upenn.edu/channels/masters/"
+    },
+    "funding": {
+      "note": "The Penn Engineering Graduate Scholarship considers US citizens and permanent residents automatically. Departmental teaching or lab positions may also be available.",
+      "url": "https://gradadm.engineering.upenn.edu/funding-your-education/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-156"
+      ]
+    },
+    "dossier": "penn-ee",
+    "courses": [
+      {
+        "code": "ESE 5100",
+        "topic": "Electromagnetics and optics",
+        "url": "https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/"
+      },
+      {
+        "code": "ESE 5310",
+        "topic": "Digital signal processing",
+        "url": "https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/"
+      },
+      {
+        "code": "ESE 5190",
+        "topic": "Smart devices",
+        "url": "https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/"
+      }
+    ]
+  },
+  {
+    "school": "usc",
+    "rank": 15,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "The current Viterbi MS in Electrical and Computer Engineering requires 28 units of coursework. The admissions page lists a recommendation letter as optional.",
+    "url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-electrical-and-computer-engineering/",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Control systems"
+    ],
+    "courseSources": [
+      "https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-electrical-and-computer-engineering/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Résumé or CV",
+        "Bachelor’s degree or equivalent",
+        "Statement of purpose",
+        "English proficiency and exemptions",
+        "Recommendation letter optional"
+      ],
+      "sources": [
+        "https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-electrical-and-computer-engineering/",
+        "https://gradadm.usc.edu/prospective-international-students/how-to-apply-as-an-international-student/"
+      ]
+    },
+    "tuition": {
+      "amount": 2742,
+      "basis": "Engineering graduate tuition per unit",
+      "year": "2026–27",
+      "url": "https://arr.usc.edu/tuition-and-fees/"
+    },
+    "faculty": {
+      "name": "Alan Willner",
+      "area": "optical communications",
+      "url": "https://today.usc.edu/profile/alan-eli-willner/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.usc.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Viterbi lists competitive Dean’s Scholarships for master’s applicants. Use the scholarship consideration deadline on the degree page.",
+      "url": "https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EE 521",
+        "topic": "Power systems",
+        "url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-electrical-and-computer-engineering/"
+      }
+    ]
+  },
+  {
+    "school": "wisconsin",
+    "rank": 15,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering · Professional",
+    "mode": "campus",
+    "plan": "Professional development can be completed through a project, an internship or co-op, or approved professional coursework.",
+    "url": "https://guide.wisc.edu/graduate/electrical-computer-engineering/electrical-computer-engineering-ms/electrical-computer-engineering-professional-ms/",
+    "topics": [
+      "Electromagnetics",
+      "Power systems",
+      "Photonics"
+    ],
+    "courseSources": [
+      "https://guide.wisc.edu/graduate/electrical-computer-engineering/electrical-computer-engineering-ms/electrical-computer-engineering-professional-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://guide.wisc.edu/graduate/electrical-computer-engineering/electrical-computer-engineering-ms/electrical-computer-engineering-professional-ms/electrical-computer-engineering-professional-ms_admissionstext.pdf#page=1"
+      ]
+    },
+    "tuition": {
+      "amount": 1200,
+      "basis": "Tuition per credit",
+      "year": "Published program rate",
+      "url": "https://pdc.wisc.edu/degrees/electrical-and-computer-eng-professional-ms/"
+    },
+    "faculty": {
+      "name": "Hongrui Jiang",
+      "area": "microsystems and optics",
+      "url": "https://energy.wisc.edu/about/energy-experts/hongrui-jiang"
+    },
+    "internship": {
+      "note": "An internship or co-op can satisfy professional development. A project or approved course is also possible.",
+      "url": "https://guide.wisc.edu/graduate/electrical-computer-engineering/electrical-computer-engineering-ms/electrical-computer-engineering-professional-ms/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.wisc.edu/funding/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 742",
+        "topic": "Computational electromagnetics",
+        "url": "https://engineering.wisc.edu/wp-content/uploads/2024/08/ECE-Graduate-Handbook-2024-2025-V6-updated.pdf#page=39"
+      }
+    ]
+  },
+  {
+    "school": "rice",
+    "rank": 22,
+    "basis": "EE",
+    "tied": true,
+    "degree": "Master of Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Choose a specialization and complete 30–32 credits including an engineering communication course.",
+    "url": "https://www.ece.rice.edu/academics/graduate-programs/master-electrical-and-computer-engineering",
+    "topics": [
+      "Integrated circuits",
+      "Computer architecture",
+      "Wireless communication"
+    ],
+    "courseSources": [
+      "https://www.ece.rice.edu/academics/graduate-programs/master-electrical-and-computer-engineering"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://eceweb.rice.edu/academics/graduate-programs/graduate-admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 61440,
+      "basis": "Professional engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+    },
+    "faculty": {
+      "name": "Yuji Zhao",
+      "area": "semiconductor photonics",
+      "url": "https://profiles.rice.edu/faculty/yuji-zhao"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://ccd.rice.edu/students/career-opportunities/internships-jobs"
+    },
+    "funding": {
+      "note": "The Owens Fellowship is restricted to current Rice engineering juniors or seniors entering a professional master’s.",
+      "url": "https://engineering.rice.edu/academics/student-awards-scholarships",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ELEC 521",
+        "topic": "Integrated circuits",
+        "url": "https://www.ece.rice.edu/academics/graduate-programs/master-electrical-and-computer-engineering"
+      }
+    ]
+  },
+  {
+    "school": "washington",
+    "rank": 22,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "The Seattle program requires 42 credits. Students may select graded graduate coursework or the thesis and oral examination.",
+    "url": "https://www.ee.washington.edu/academics/grad/requirements-msece/",
+    "topics": [
+      "Signal processing",
+      "Control systems",
+      "Power systems"
+    ],
+    "courseSources": [
+      "https://www.tacoma.washington.edu/set/programs/graduate/msece",
+      "https://www.tacoma.washington.edu/sites/default/files/2026-08/2026-27-uw-tacoma-general-catalog_updated.pdf#page=165"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.ee.washington.edu/academics/grad/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 40524,
+      "basis": "Seattle nonresident annual tuition and mandatory fees, including U-PASS",
+      "year": "2026–27",
+      "url": "https://finance.uw.edu/tuition-fees/files/docs/annual-tuition-and-fees/2026-2027tricampusannualtuitionandfees.pdf#page=2",
+      "scopeUrl": "https://finance.uw.edu/tuition-fees/files/docs/annual-tuition-and-fees/2026-2027programsineachgraduatetierbycampus.pdf#page=6"
+    },
+    "faculty": {
+      "name": "Mo Li",
+      "area": "nanophotonics",
+      "url": "https://phys.washington.edu/people/mo-li"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.engr.washington.edu/current/student-programs-support/career-center"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.ee.washington.edu/academics/grad/tuition-fees/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EE 518",
+        "topic": "Digital signal processing",
+        "url": "https://ee.washington.edu/academics/grad/graduate-data-science-option/"
+      }
+    ]
+  },
+  {
+    "school": "vt",
+    "rank": 22,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MEng in Electrical Engineering",
+    "mode": "campus",
+    "plan": "The professional plan combines graduate technical study and a project. Virginia Tech publishes a separate MEng application for the greater Washington, DC campus.",
+    "url": "https://ece.vt.edu/grad/degrees/meng/meng-ee.html",
+    "topics": [
+      "Integrated circuits",
+      "Power electronics",
+      "Semiconductor devices"
+    ],
+    "courseSources": [
+      "https://www.mics.ece.vt.edu/ICDesign/course/index.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://ece.vt.edu/content/ece_vt_edu/en/grad/degrees/meng/apply.html"
+      ]
+    },
+    "tuition": {
+      "amount": 33582,
+      "basis": "Blacksburg nonresident graduate base tuition per academic year",
+      "year": "2026–27",
+      "url": "https://www.bursar.vt.edu/content/dam/bursar_vt_edu/tuition/ay-2627/2026-2027%20Tuition%20%20Fee%20Rates%20with%20COA.pdf#page=13"
+    },
+    "faculty": {
+      "name": "Luke Lester",
+      "area": "semiconductor lasers and optoelectronics",
+      "url": "https://www.mics.ece.vt.edu/People/Faculty/Lester.html"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.vt.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://graduateschool.vt.edu/funding/funding-sponsored-by-the-graduate-school.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 5204",
+        "topic": "Semiconductor devices",
+        "url": "https://www.mics.ece.vt.edu/ICDesign/course/index.html"
+      },
+      {
+        "code": "ECE 5754",
+        "topic": "Control systems",
+        "url": "https://www.mics.ece.vt.edu/ICDesign/course/index.html"
+      }
+    ]
+  },
+  {
+    "school": "harvard",
+    "rank": 25,
+    "basis": "EE",
+    "tied": true,
+    "degree": "Electrical Engineering · doctoral department",
+    "mode": "none",
+    "plan": "Harvard SEAS directs external EE applicants to doctoral study. Its separately admitted engineering master's degrees have different subjects.",
+    "url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate",
+    "topics": [
+      "Integrated circuits",
+      "Signal processing",
+      "Photonics"
+    ],
+    "courseSources": [
+      "https://gsas.harvard.edu/program/electrical-engineering"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate"
+    },
+    "faculty": {
+      "name": "Evelyn Hu",
+      "area": "nanophotonics",
+      "url": "https://seas.harvard.edu/person/evelyn-hu"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://extension.harvard.edu/student-experience/career-services/"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://gsas.harvard.edu/financial-support/funding-and-aid/masters-degree-funding",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "ENG-SCI 273",
+        "topic": "Optics and photonics",
+        "url": "https://www.physics.harvard.edu/grad/requirements"
+      }
+    ]
+  },
+  {
+    "school": "northwestern",
+    "rank": 25,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical Engineering",
+    "mode": "campus",
+    "plan": "Choose a 12-unit thesis, project or course-only plan. Six units come from EE, computer engineering or CS.",
+    "url": "https://catalogs.northwestern.edu/tgs/electrical-engineering/electrical-engineering-ms/",
+    "topics": [
+      "Signal processing",
+      "Digital communications",
+      "Semiconductor devices"
+    ],
+    "courseSources": [
+      "https://www.northwestern.edu/tgs/admission/academic-programs/explore-programs/electrical-engineering.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 23662,
+      "basis": "Full-time graduate school tuition per quarter",
+      "year": "2026–27",
+      "url": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html"
+    },
+    "faculty": {
+      "name": "Seng-Tiong Ho",
+      "area": "photonic devices",
+      "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/ho-tiong-seng.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://www.northwestern.edu/careers/jobs-internships/career-planning/career-planning-for-graduate-students.html"
+    },
+    "funding": {
+      "note": "Northwestern TGS provides no central funding for MS students. Some programs may have limited scholarship funds.",
+      "url": "https://www.tgs.northwestern.edu/funding/about-graduate-funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ELEC_ENG 401-0",
+        "topic": "Electronic devices",
+        "url": "https://www.tgs.northwestern.edu/admission/academic-programs/explore-programs/electrical-engineering.html"
+      }
+    ]
+  },
+  {
+    "school": "osu",
+    "rank": 25,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "The research track culminates in a thesis. The project track includes project management and a final project.",
+    "url": "https://ece.osu.edu/master-science-ms-degree-requirements",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Photonics"
+    ],
+    "courseSources": [
+      "https://ece.osu.edu/courses-curricula-information"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://ece.osu.edu/graduate-admissions/required-application-materials"
+      ]
+    },
+    "tuition": {
+      "amount": 45938,
+      "basis": "University nonresident graduate tuition and fees for two semesters, before program supplements",
+      "year": "2026–27",
+      "url": "https://gpadmissions.osu.edu/costs/graduate.html"
+    },
+    "faculty": {
+      "name": "Betty Lise Anderson",
+      "area": "optical signal processing",
+      "url": "https://ece.osu.edu/people/anderson.67"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.ecs.osu.edu/students/meet-career-advisor"
+    },
+    "funding": {
+      "note": "The Ohio State Graduate School describes competitive fellowship awards. Check the program’s nomination process and award terms.",
+      "url": "https://gradsch.osu.edu/graduate-school-handbook-gsh/gsh-section-10-graduate-fellowships",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 5206",
+        "topic": "Medical imaging",
+        "url": "https://ece.osu.edu/media/document/2025-09-02/course-maps_courses-area-draft_-sept-2025_accessibility-applied_0.pdf#page=17"
+      }
+    ]
+  },
+  {
+    "school": "tamu",
+    "rank": 25,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MEng in Electrical Engineering",
+    "mode": "campus",
+    "plan": "The catalog sets a 30-semester-credit minimum for this non-thesis professional plan.",
+    "url": "https://catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/electrical-computer/electrical-meng/",
+    "topics": [
+      "Integrated circuits",
+      "Semiconductor devices",
+      "Control systems"
+    ],
+    "courseSources": [
+      "https://engineering.tamu.edu/electrical/_files/_documents/_content-documents/ECEN-Grad-Handbook.pdf#page=26"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://engineering.tamu.edu/electrical/admissions-and-aid/graduate-admissions/index.html",
+        "https://admissions.tamu.edu/apply/international/international-graduate.html"
+      ]
+    },
+    "tuition": {
+      "amount": 836.4,
+      "year": "2026–27",
+      "basis": "Nonresident graduate base tuition per credit, college and program fees extra",
+      "url": "https://sbs.tamu.edu/documents/2026-2027-NonResident-GR-DoD.pdf"
+    },
+    "faculty": {
+      "name": "Sam Palermo",
+      "area": "high-speed integrated circuits",
+      "url": "https://people.engr.tamu.edu/spalermo/index.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://careercenter.tamu.edu/events-and-programs/Career-Fairs/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://engineering.tamu.edu/admissions-and-aid/graduate-funding/index.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECEN 607",
+        "topic": "Integrated circuits",
+        "url": "https://engineering.tamu.edu/electrical/_files/_documents/_content-documents/ECEN-Grad-Handbook.pdf#page=26"
+      },
+      {
+        "code": "ECEN 704",
+        "topic": "Integrated circuits",
+        "url": "https://engineering.tamu.edu/electrical/_files/_documents/_content-documents/ECEN-Grad-Handbook.pdf#page=26"
+      }
+    ]
+  },
+  {
+    "school": "ucsb",
+    "rank": 25,
+    "basis": "EE",
+    "tied": true,
+    "degree": "MS in Electrical and Computer Engineering",
+    "mode": "campus",
+    "plan": "Select a technical area and complete either a master's thesis or a comprehensive examination.",
+    "url": "https://www.ece.ucsb.edu/grad/ms",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Control systems"
+    ],
+    "courseSources": [
+      "https://www.ece.ucsb.edu/grad/ms"
+    ],
+    "admission": {
+      "items": [
+        "Statement of purpose",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.ece.ucsb.edu/grad/apply"
+      ]
+    },
+    "tuition": {
+      "amount": 40984.68,
+      "basis": "Nonresident annual tuition and mandatory fees",
+      "year": "2026–27",
+      "url": "https://www.graddiv.ucsb.edu/fees-costs/26-27-quarterly"
+    },
+    "faculty": {
+      "name": "John Bowers",
+      "area": "silicon photonics",
+      "url": "https://www.materials.ucsb.edu/people/emeritus-and-research-faculty/john-bowers"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.ucsb.edu/gain-experience/internships/search-for-internships"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.graddiv.ucsb.edu/funding-options",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 283",
+        "topic": "Statistical signal processing",
+        "url": "https://www.ece.ucsb.edu/sites/default/files/2026-02/graduate-survival-manual-2025-26-2.11.26.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "school": "asu",
+    "rank": 30,
+    "basis": "EE",
+    "tied": false,
+    "degree": "MS in Electrical Engineering",
+    "mode": "campus",
+    "plan": "Choose a technical area such as control, signal processing or power. Consult the Tempe listing for the final assessment.",
+    "url": "https://degrees.asu.edu/masters-phd/major/ASU00/ESEEMS/electrical-engineering-ms",
+    "topics": [
+      "Signal processing",
+      "Integrated circuits",
+      "Power electronics"
+    ],
+    "courseSources": [
+      "https://degrees.asu.edu/masters-phd/major/ASU00/ESEEMS/electrical-engineering-ms"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://degrees.asu.edu/masters-phd/major/ASU00/ESEEMS/electrical-engineering-ms",
+        "https://admission.asu.edu/apply/international/graduate"
+      ]
+    },
+    "tuition": {
+      "amount": 29196,
+      "basis": "Nonresident graduate base tuition per academic year, fees extra",
+      "year": "2026–27",
+      "url": "https://admission.asu.edu/cost-aid/graduate"
+    },
+    "faculty": {
+      "name": "Houqiang Fu",
+      "area": "semiconductor devices",
+      "url": "https://search.asu.edu/profile/2451946"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://students.engineering.asu.edu/wp-content/uploads/2026/03/NewStudentExperience-Handbook-2026-v3.pdf#page=12"
+    },
+    "funding": {
+      "note": "Fulton Engineering lists fellowships through Scholarship Universe. Incoming students need admission before applying.",
+      "url": "https://students.engineering.asu.edu/graduate/fellowships-funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EEE 505",
+        "topic": "Time-frequency signal processing",
+        "url": "https://ecee.engineering.asu.edu/students/graduate/course-prerequisites-and-topics/"
+      }
+    ]
+  }
+]

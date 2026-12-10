@@ -1,0 +1,1939 @@
+[
+  {
+    "school": "mit",
+    "rank": 1,
+    "basis": "ME",
+    "tied": false,
+    "degree": "SM in Mechanical Engineering",
+    "mode": "deadline",
+    "plan": "Combine at least three graduate mechanical engineering subjects with graduate mathematics and a research thesis.",
+    "url": "https://mechegrad.mit.edu/master-of-science-sm-degrees/",
+    "topics": [
+      "Fluid mechanics",
+      "Robotics",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://meche.mit.edu/featured-classes/introduction-graduate-study-mechanical-engineering"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Deadline: 1 December 2026"
+      ],
+      "sources": [
+        "https://meche.mit.edu/education/prospective-students/graduate/apply",
+        "https://oge.mit.edu/programs/mechanical-engineering/"
+      ]
+    },
+    "tuition": {
+      "amount": 33360,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate"
+    },
+    "faculty": {
+      "name": "Gang Chen",
+      "area": "heat transport",
+      "url": "https://meche.mit.edu/people/faculty/gchen2%40mit.edu"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://capd.mit.edu/channels/find-a-job-or-internship/"
+    },
+    "funding": {
+      "note": "MIT lists departmental assistantships and fellowships. Funding for a research master’s depends on the department and appointment.",
+      "url": "https://sfs.mit.edu/graduate-students/funding-and-aid/graduate-funding-and-aid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "2.25",
+        "topic": "Fluid mechanics",
+        "url": "https://meche.mit.edu/featured-classes/introduction-graduate-study-mechanical-engineering"
+      }
+    ]
+  },
+  {
+    "school": "stanford",
+    "rank": 2,
+    "basis": "ME",
+    "tied": false,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "deadline",
+    "plan": "The general MSME allows a depth area and supporting study. Biomechanical engineering has a separate degree plan.",
+    "url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Finite element analysis"
+    ],
+    "courseSources": [
+      "https://bulletin.stanford.edu/programs/graduate/mechanical-engineering/master-of-science"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Deadline: 1 December 2026"
+      ],
+      "sources": [
+        "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 23239,
+      "basis": "Engineering tuition per quarter, 11–18 units",
+      "year": "2026–27",
+      "url": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+    },
+    "faculty": {
+      "name": "Allison Okamura",
+      "area": "haptics and robotics",
+      "url": "https://biox.stanford.edu/people/allison-okamura"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careered.stanford.edu/new-students-how-connect-careered"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://financialaid.stanford.edu/grad/aid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-002",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 351A",
+        "topic": "Fluid mechanics",
+        "url": "https://bulletin.stanford.edu/programs/graduate/mechanical-engineering/master-of-science"
+      }
+    ]
+  },
+  {
+    "school": "caltech",
+    "rank": 3,
+    "basis": "ME",
+    "tied": true,
+    "degree": "Mechanical Engineering MS · normally within doctoral study",
+    "mode": "restricted",
+    "plan": "The department normally admits doctoral students. Its catalog describes the MS as a milestone for students pursuing that doctorate.",
+    "url": "https://www.catalog.caltech.edu/archive/2025-26/information-for-graduate-students/special-regulations-for-graduate-options/mechanical-engineering-me/",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Solid mechanics"
+    ],
+    "courseSources": [
+      "https://fasa.caltech.edu/documents/20339/Ecole_Poly_rev_Presentation.pdf#page=18"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://www.catalog.caltech.edu/archive/2025-26/information-for-graduate-students/special-regulations-for-graduate-options/mechanical-engineering-me/"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://www.catalog.caltech.edu/archive/2025-26/information-for-graduate-students/special-regulations-for-graduate-options/mechanical-engineering-me/"
+    },
+    "faculty": {
+      "name": "Kaushik Bhattacharya",
+      "area": "solid mechanics and materials",
+      "url": "https://www.aphms.caltech.edu/people/bhatta"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://career.caltech.edu/who-we-serve/grad-students"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://gradoffice.caltech.edu/financialsupport/external",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "Ae/APh/CE/ME 101 abc",
+        "topic": "Fluid mechanics",
+        "url": "https://www.catalog.caltech.edu/current/2026-27/department/ME/"
+      }
+    ]
+  },
+  {
+    "school": "gatech",
+    "rank": 3,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The thesis plan includes 12 course hours in a coherent technical area and nine hours of thesis work within the major.",
+    "url": "https://catalog.gatech.edu/programs/mechanical-engineering-ms/",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Solid mechanics"
+    ],
+    "courseSources": [
+      "https://me.gatech.edu/hb/apB"
+    ],
+    "admission": {
+      "items": [
+        "English proficiency and exemptions",
+        "Transcript",
+        "Recommendations"
+      ],
+      "sources": [
+        "https://www.me.gatech.edu/graduate-program",
+        "https://catalog.gatech.edu/admissions/grad/english-language-proficiency/english-language-proficiency.pdf#page=1",
+        "https://grad.gatech.edu/admissions/application-instructions"
+      ]
+    },
+    "tuition": {
+      "amount": 16540,
+      "basis": "Standard out-of-country graduate tuition per semester, 12+ credits",
+      "year": "Fall 2026",
+      "url": "https://bursar.gatech.edu/student/tuition/su27/su27_totals.pdf"
+    },
+    "faculty": {
+      "name": "Zhuomin Zhang",
+      "area": "thermal radiation and heat transfer",
+      "url": "https://me.gatech.edu/faculty/zhang"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://grad.gatech.edu/sites/default/files/documents/Career_Roadmap_MS.pdf#page=1"
+    },
+    "funding": {
+      "note": "Georgia Tech lists Institute fellowships and external awards. Each sponsor sets its own field and eligibility criteria.",
+      "url": "https://grad.gatech.edu/graduate-student-fellowships-and-funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 6244",
+        "topic": "Rotor dynamics",
+        "url": "https://me.gatech.edu/graduate-course-offerings-course-number-and-frequency"
+      }
+    ]
+  },
+  {
+    "school": "berkeley",
+    "rank": 3,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MEng in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The professional MEng combines technical concentration courses with leadership and a capstone project.",
+    "url": "https://me.berkeley.edu/graduate/meng/",
+    "topics": [
+      "Solid mechanics",
+      "Biomechanics",
+      "Fluid mechanics"
+    ],
+    "courseSources": [
+      "https://me.berkeley.edu/graduate/meng/",
+      "https://me.berkeley.edu/graduate/graduate-course-syllabi/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Personal statement",
+        "Bachelor’s degree or equivalent",
+        "Apply by January 6, 2027 at 8:59 p.m. Pacific"
+      ],
+      "sources": [
+        "https://me.berkeley.edu/graduate/admissions/",
+        "https://me.berkeley.edu/graduate/meng-admissions/",
+        "https://grad.berkeley.edu/admissions/application-process/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 37002.25,
+      "basis": "New nonresident student total per semester, including health insurance",
+      "year": "2026–27",
+      "url": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/"
+    },
+    "faculty": {
+      "name": "Ken Kamrin",
+      "area": "mechanics of granular materials",
+      "url": "https://me.berkeley.edu/people/ken-kamrin/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.career.berkeley.edu/grad-students-postdocs/grad-student-services/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.berkeley.edu/financial/options-for-financial-support/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 259",
+        "topic": "Heat transfer",
+        "url": "https://me.berkeley.edu/graduate/graduate-course-syllabi/"
+      },
+      {
+        "code": "ME 280A",
+        "topic": "Finite element analysis",
+        "url": "https://me.berkeley.edu/graduate/graduate-course-syllabi/"
+      }
+    ]
+  },
+  {
+    "school": "illinois",
+    "rank": 6,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The thesis option combines a supervised project with 24–28 hours of graded graduate study, including advanced ME or theoretical mechanics.",
+    "url": "https://mechse.illinois.edu/graduate/ms-programs/ms-mechanical-engineering",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://mechse.illinois.edu/graduate/MEngME/tracks/fluid-thermal"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://mechse.illinois.edu/graduate/applying-mechse-graduate-programs/graduate-application-checklist"
+      ]
+    },
+    "tuition": {
+      "amount": 40444,
+      "basis": "Grainger nonresident annual tuition at full load",
+      "year": "2026–27",
+      "url": "https://www.registrar.illinois.edu/g-tuition-rates-2627/"
+    },
+    "faculty": {
+      "name": "Sameh Tawfick",
+      "area": "mechanics and manufacturing",
+      "url": "https://grainger.illinois.edu/about/directory/faculty/tawfick"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ecs.grainger.illinois.edu/student-resources/job-search/job-board"
+    },
+    "funding": {
+      "note": "Grainger lists research and teaching assistantships. Eligibility and tuition waivers depend on the appointment.",
+      "url": "https://grainger.illinois.edu/academics/graduate/funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 525",
+        "topic": "Heat transfer",
+        "url": "https://mechse.illinois.edu/graduate/MEngME/tracks/fluid-thermal"
+      },
+      {
+        "code": "ME 521",
+        "topic": "Heat transfer",
+        "url": "https://mechse.illinois.edu/graduate/MEngME/tracks/fluid-thermal"
+      }
+    ]
+  },
+  {
+    "school": "michigan",
+    "rank": 6,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MSE in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The master's curriculum offers coursework and supervised research options. Thesis students defend their work.",
+    "url": "https://www.me.engin.umich.edu/academics/graduate/handbook/masters/",
+    "topics": [
+      "Robotics",
+      "Mechanical design",
+      "Manufacturing"
+    ],
+    "courseSources": [
+      "https://www.me.engin.umich.edu/academics/graduate/handbook/masters/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.me.engin.umich.edu/admissions/graduate/application-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 34019,
+      "basis": "Engineering graduate nonresident tuition per full term",
+      "year": "2026–27",
+      "url": "https://ro.umich.edu/tuition-residency/tuition-fees/2026-2027/graduate/full-term/college-engineering-graduate-full-term"
+    },
+    "faculty": {
+      "name": "Matthew Hughes",
+      "area": "heat and mass transfer",
+      "url": "https://www.me.engin.umich.edu/news-events/news/new-faculty-member-matthew-hughes-focuses-on-heat-and-mass-transfer-processes-for-efficient-affordable-energy-tech/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://career.engin.umich.edu/graduate-school/"
+    },
+    "funding": {
+      "note": "Michigan Engineering has limited master’s funding. Ask the admitting department about fellowships and graduate student appointments.",
+      "url": "https://scholarships.engin.umich.edu/masters-students/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 505",
+        "topic": "Finite element analysis",
+        "url": "https://me.engin.umich.edu/academics/graduate/handbook/courses/"
+      },
+      {
+        "code": "ME 523",
+        "topic": "Computational fluid dynamics",
+        "url": "https://me.engin.umich.edu/academics/graduate/handbook/courses/"
+      }
+    ]
+  },
+  {
+    "school": "purdue",
+    "rank": 8,
+    "basis": "ME",
+    "tied": false,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The approved plan distinguishes thesis and non-thesis study. Technical electives must be graduate-level and quantitative.",
+    "url": "https://engineering.purdue.edu/ME/graduate/oncampus/planofstudy",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://engineering.purdue.edu/ME/graduate/oncampus/registration/courses"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://engineering.purdue.edu/ME/People/People/Research/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      ]
+    },
+    "tuition": {
+      "amount": 29918,
+      "basis": "Nonresident graduate tuition and fees, two full-time semesters",
+      "year": "2026–27",
+      "url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+    },
+    "faculty": {
+      "name": "Justin Weibel",
+      "area": "heat transfer and electronics cooling",
+      "url": "https://engineering.purdue.edu/ME/People/ptProfile?resource_id=78578"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/career-success/purdue-engineering-virtual-graduate-career-fair"
+    },
+    "funding": {
+      "note": "Purdue Engineering reports that funding is less common for thesis master’s students than for doctoral students and rare for non-thesis master’s students.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/GraduateSchools/CurrentGraduateStudents/funding-overview",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 50800",
+        "topic": "Heat transfer",
+        "url": "https://engineering.purdue.edu/ME/graduate/oncampus/registration/courses"
+      },
+      {
+        "code": "ME 61400",
+        "topic": "Fluid mechanics",
+        "url": "https://engineering.purdue.edu/ME/graduate/oncampus/registration/courses"
+      }
+    ]
+  },
+  {
+    "school": "cmu",
+    "rank": 9,
+    "basis": "ME",
+    "tied": false,
+    "degree": "MS in Mechanical Engineering · Research",
+    "mode": "campus",
+    "plan": "The research route combines technical electives and an extended project under a mechanical engineering faculty adviser.",
+    "url": "https://www.meche.engineering.cmu.edu/education/graduate-programs/masters/masters-research.html",
+    "topics": [
+      "Fluid mechanics",
+      "Solid mechanics",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://www.meche.engineering.cmu.edu/education/graduate-programs/graduate-courses.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.meche.engineering.cmu.edu/education/graduate-programs/admission/faq.html"
+      ]
+    },
+    "tuition": {
+      "amount": 61510,
+      "basis": "Full-time tuition per academic year",
+      "year": "2026–27",
+      "url": "https://www.cmu.edu/sfs/tuition/graduate/cit.html"
+    },
+    "faculty": {
+      "name": "Carmel Majidi",
+      "area": "soft robotics and materials",
+      "url": "https://engineering.cmu.edu/directory/bios/majidi-carmel.html"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.cmu.edu/career/students-and-alumni/resource-library/handshake/for-students/index.html"
+    },
+    "funding": {
+      "note": "CMU Engineering lists possible paid research or teaching appointments for master’s students. Departmental availability varies.",
+      "url": "https://engineering.cmu.edu/education/graduate-studies/admissions/financial-support/fellowship-assistantships.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "24-711",
+        "topic": "Fluid mechanics",
+        "url": "https://www.meche.engineering.cmu.edu/education/graduate-programs/graduate-courses.html"
+      },
+      {
+        "code": "24-755",
+        "topic": "Finite element analysis",
+        "url": "https://www.meche.engineering.cmu.edu/education/graduate-programs/graduate-courses.html"
+      }
+    ]
+  },
+  {
+    "school": "cornell",
+    "rank": 10,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The research MS includes the graduate colloquium, supervised research and a thesis in the second year.",
+    "url": "https://catalog.cornell.edu/programs/mechanical-engineering-ms/",
+    "topics": [
+      "Fluid mechanics",
+      "Solid mechanics",
+      "Heat transfer"
+    ],
+    "courseSources": [
+      "https://catalog.cornell.edu/programs/mechanical-engineering-ms/",
+      "https://catalog.cornell.edu/courses/mae/mae.pdf#page=32"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Three recommendations",
+        "GRE scores are not accepted",
+        "English proficiency and exemptions",
+        "Apply by January 18, 2027"
+      ],
+      "sources": [
+        "https://www.duffield.cornell.edu/mae/ms-mechanical-engineering/ms-admission-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 29500,
+      "basis": "Endowed research MS tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+    },
+    "faculty": {
+      "name": "Nikolaos Bouklas",
+      "area": "computational mechanics",
+      "url": "https://www.duffield.cornell.edu/people/nikolaos-bouklas/"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.cornell.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Consult the Graduate School’s policy for research degrees. Assistantships depend on the admitting field and appointment.",
+      "url": "https://gradschool.cornell.edu/financial-support/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MAE 5700",
+        "topic": "Finite element analysis",
+        "url": "https://catalog.cornell.edu/courses/mae/mae.pdf#page=32"
+      }
+    ]
+  },
+  {
+    "school": "princeton",
+    "rank": 10,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MSE in Mechanical and Aerospace Engineering",
+    "mode": "campus",
+    "plan": "MSE students choose at least eight courses with an adviser and complete a thesis. Master's admission is limited.",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/mechanical-and-aerospace-engineering",
+    "topics": [
+      "Robotics",
+      "Mechanical design",
+      "Numerical methods"
+    ],
+    "courseSources": [
+      "https://mae.princeton.edu/graduate/graduate-courses"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/mechanical-and-aerospace-engineering",
+        "https://gradschool.princeton.edu/admission-onboarding/prepare"
+      ]
+    },
+    "tuition": {
+      "amount": 65210,
+      "basis": "Graduate school tuition per academic year",
+      "year": "2026–27",
+      "url": "https://gradschool.princeton.edu/financial-support/financial-support-model/funding-calendar-university-rates-costs"
+    },
+    "faculty": {
+      "name": "Marcus Hultmark",
+      "area": "turbulence and fluid mechanics",
+      "url": "https://mae.princeton.edu/people/marcus-hultmark"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careerdevelopment.princeton.edu/graduate-students/meet-employers"
+    },
+    "funding": {
+      "note": "Princeton’s Graduate School lists departmental support for selected master’s programs. Central master’s funding is generally unavailable.",
+      "url": "https://gradschool.princeton.edu/financial-support/financial-support-model/master%E2%80%99s-degree-funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MAE 549",
+        "topic": "Robotics",
+        "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/mechanical-and-aerospace-engineering"
+      }
+    ]
+  },
+  {
+    "school": "jhu",
+    "rank": 12,
+    "basis": "ME",
+    "tied": false,
+    "degree": "MSE in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The essay option combines eight courses with graduate research. A separate route allows students to finish through coursework.",
+    "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/mechanical-engineering/mechanical-engineering-master-science/",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Finite element analysis"
+    ],
+    "courseSources": [
+      "https://me.jhu.edu/wp-content/uploads/2022/07/2022-23-MSE-Graduate-Advising-Manual-1.pdf#page=22"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://me.jhu.edu/education/graduate-studies/apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 68670,
+      "basis": "Residential engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+    },
+    "faculty": {
+      "name": "Rajat Mittal",
+      "area": "computational fluid dynamics",
+      "url": "https://engineering.jhu.edu/faculty/rajat-mittal/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cdn.imagine.jhu.edu/wp-content/uploads/sites/113/2022/03/Graduate-Students.pdf#page=1"
+    },
+    "funding": {
+      "note": "Whiting departments award research and teaching assistantships individually. Eligibility and amounts vary by program.",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EN.530.605",
+        "topic": "Solid mechanics",
+        "url": "https://me.jhu.edu/education/graduate-studies/course-schedules/"
+      }
+    ]
+  },
+  {
+    "school": "northwestern",
+    "rank": 13,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The general plan covers at least four technical areas. The 12-unit thesis plan includes three research units.",
+    "url": "https://catalogs.northwestern.edu/tgs/mechanical-engineering/mechanical-engineering-ms/?nojs=1",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Solid mechanics"
+    ],
+    "courseSources": [
+      "https://catalogs.northwestern.edu/tgs/mechanical-engineering/mechanical-engineering-ms/?nojs=1",
+      "https://catalogs.northwestern.edu/tgs/courses-az/mech_eng/"
+    ],
+    "admission": {
+      "items": [
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.mccormick.northwestern.edu/mechanical/academics/graduate/prospective-masters/how-to-apply.html"
+      ]
+    },
+    "tuition": {
+      "amount": 23662,
+      "basis": "Full-time graduate school tuition per quarter",
+      "year": "2026–27",
+      "url": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html"
+    },
+    "faculty": {
+      "name": "Kornel Ehmann",
+      "area": "manufacturing processes",
+      "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/ehmann-kornel.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://www.northwestern.edu/careers/jobs-internships/career-planning/career-planning-for-graduate-students.html"
+    },
+    "funding": {
+      "note": "Northwestern TGS provides no central funding for MS students. Some programs may have limited scholarship funds.",
+      "url": "https://www.tgs.northwestern.edu/funding/about-graduate-funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MECH_ENG 423-0",
+        "topic": "Computational fluid dynamics",
+        "url": "https://catalogs.northwestern.edu/tgs/courses-az/mech_eng/"
+      }
+    ]
+  },
+  {
+    "school": "tamu",
+    "rank": 13,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The thesis plan combines graduate mechanical engineering subjects with adviser-supervised research and a final examination.",
+    "url": "https://catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/mechanical/ms/",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://catalog.tamu.edu/graduate/course-descriptions/meen/meen.pdf#page=2"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Statement of purpose",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://engineering.tamu.edu/mechanical/admissions-and-aid/graduate-admissions/index.html",
+        "https://admissions.tamu.edu/apply/international/international-graduate.html"
+      ]
+    },
+    "tuition": {
+      "amount": 836.4,
+      "year": "2026–27",
+      "basis": "Nonresident graduate base tuition per credit, college and program fees extra",
+      "url": "https://sbs.tamu.edu/documents/2026-2027-NonResident-GR-DoD.pdf"
+    },
+    "faculty": {
+      "name": "Je-Chin Han",
+      "area": "heat transfer",
+      "url": "https://turbolab.tamu.edu/han/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://careercenter.tamu.edu/events-and-programs/Career-Fairs/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://engineering.tamu.edu/admissions-and-aid/graduate-funding/index.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MEEN 628",
+        "topic": "Heat transfer",
+        "url": "https://catalog.tamu.edu/graduate/course-descriptions/meen/meen.pdf#page=2"
+      },
+      {
+        "code": "MEEN 630",
+        "topic": "Heat transfer",
+        "url": "https://catalog.tamu.edu/graduate/course-descriptions/meen/meen.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "school": "ucla",
+    "rank": 13,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "deadline",
+    "plan": "Organize graduate subjects by field in the mechanical and aerospace department and select a thesis or capstone plan.",
+    "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-mechanical-and-aerospace-engineering-mechanical-eng-6-2-2-2-2-2-2-2-2-2/",
+    "topics": [
+      "Manufacturing",
+      "Materials science",
+      "Heat transfer"
+    ],
+    "courseSources": [
+      "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-mechanical-and-aerospace-engineering-mechanical-eng-6-2-2-2-2-2-2-2-2-2/",
+      "https://www.seasoasa.ucla.edu/curric-24-25/71-mechaero-cours-24.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Bachelor’s degree or equivalent",
+        "Deadline: 1 December 2026"
+      ],
+      "sources": [
+        "https://grad.ucla.edu/programs/school-of-engineering-and-applied-science/mechanical-aerospace-engineering-department/mechanical-engineering/",
+        "https://grad.ucla.edu/gasaa/deptinfo/deptinfo.asp?academicyear=20262027&code=00F2",
+        "https://grad.ucla.edu/admissions/research-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 38232.76,
+      "basis": "Nonresident academic master’s tuition and fees, continuing student annual reference",
+      "year": "2026–27",
+      "url": "https://sa.ucla.edu/RO/Fees/Public/public-fees"
+    },
+    "faculty": {
+      "name": "Timothy Fisher",
+      "area": "nanoscale heat transport",
+      "url": "https://samueli.ucla.edu/people/tim-fisher/"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.ucla.edu/resources/category/finding-opportunities-masters/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.ucla.edu/asis/stusup/gradsupport.pdf#page=4",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MAE 250A",
+        "topic": "Fluid mechanics",
+        "url": "https://seas.ucla.edu/sofia/jeff/index.php"
+      }
+    ]
+  },
+  {
+    "school": "psu",
+    "rank": 16,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering · University Park",
+    "mode": "campus",
+    "plan": "The thesis plan calls for at least 24 course credits plus six thesis credits, including 18 credits at graduate 500 level.",
+    "url": "https://bulletins.psu.edu/graduate/programs/majors/mechanical-engineering/mechanical-engineering.pdf#page=2",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Solid mechanics"
+    ],
+    "courseSources": [
+      "https://www.me.psu.edu/students/graduate/Mechanical.aspx"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.me.psu.edu/students/graduate/admissions.aspx"
+      ]
+    },
+    "tuition": {
+      "amount": 52632,
+      "year": "2027–28",
+      "basis": "University Park nonresident graduate tuition per academic year, science and engineering",
+      "url": "https://tuition.prod.fbweb.psu.edu/rates-effective-2027-fall-semester"
+    },
+    "faculty": {
+      "name": "Jacqueline O’Connor",
+      "area": "combustion and thermoacoustics",
+      "url": "https://iee.psu.edu/people/jacqueline-oconnor"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://career.engr.psu.edu/students/timelines/graduate.aspx"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://gradschool.psu.edu/funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 512",
+        "topic": "Heat transfer",
+        "url": "https://www.me.psu.edu/students/graduate/Mechanical.aspx"
+      },
+      {
+        "code": "ME 513",
+        "topic": "Heat transfer",
+        "url": "https://www.me.psu.edu/students/graduate/Mechanical.aspx"
+      }
+    ]
+  },
+  {
+    "school": "texas",
+    "rank": 16,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MSE in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The Walker department lists thesis, report and coursework routes. The coursework-only route requires 36 hours.",
+    "url": "https://me.utexas.edu/academics/graduate/graduate-programs/master-of-science-in-mechanical-engineering/",
+    "topics": [
+      "Robotics",
+      "Fluid mechanics",
+      "Heat transfer"
+    ],
+    "courseSources": [
+      "https://me.utexas.edu/academics/graduate/graduate-programs/master-of-science-in-mechanical-engineering/",
+      "https://me.utexas.edu/academics/graduate/areas-of-study/thermal-fluid-systems/?highlight=WyJtcyIsIm9mIiwic2NpZW5jZSJd"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://me.utexas.edu/academics/graduate/graduate-admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 9660,
+      "basis": "Nonresident engineering tuition per semester, nine credits",
+      "year": "2026–27",
+      "url": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tables-tuition-for-fall-and-spring/"
+    },
+    "faculty": {
+      "name": "Michael Cullinan",
+      "area": "precision manufacturing",
+      "url": "https://me.utexas.edu/person/michael-cullinan/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://graduate.utexas.edu/grad-life/career"
+    },
+    "funding": {
+      "note": "Cockrell lists paid teaching and research appointments. The department determines availability and the conditions of an offer.",
+      "url": "https://cockrell.utexas.edu/admissions/financial-support/graduate-funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "M E 384R",
+        "topic": "Robotics",
+        "url": "https://catalog.utexas.edu/pdf/2025-26-generalinformation.pdf#page=808"
+      }
+    ]
+  },
+  {
+    "school": "penn",
+    "rank": 16,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MSE in Mechanical Engineering and Applied Mechanics",
+    "mode": "campus",
+    "plan": "Choose among five concentrations spanning manufacturing, thermal and fluid systems, materials mechanics, robotics and microsystems.",
+    "url": "https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/",
+    "topics": [
+      "Numerical methods and modeling",
+      "Finite element analysis",
+      "Design for manufacturability",
+      "Materials and manufacturing for design"
+    ],
+    "courseSources": [
+      "https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/",
+      "https://www.me.upenn.edu/masters/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Two recommendations",
+        "GRE optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 8825,
+      "basis": "Tuition per course unit",
+      "year": "2026–27",
+      "url": "https://srfs.upenn.edu/costs-budgeting/seas"
+    },
+    "faculty": {
+      "name": "Mark Yim",
+      "area": "modular robotics",
+      "url": "https://healthtech.upenn.edu/bios/mark-yim"
+    },
+    "internship": {
+      "note": "Penn has a dedicated career office for engineering master’s students. A program-level internship placement rate has not been verified.",
+      "url": "https://careerservices.upenn.edu/channels/masters/"
+    },
+    "funding": {
+      "note": "The Penn Engineering Graduate Scholarship considers US citizens and permanent residents automatically. Departmental teaching or lab positions may also be available.",
+      "url": "https://gradadm.engineering.upenn.edu/funding-your-education/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-156"
+      ]
+    },
+    "dossier": "penn-me",
+    "courses": [
+      {
+        "code": "ENM 5020",
+        "topic": "Numerical methods and modeling",
+        "url": "https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/"
+      },
+      {
+        "code": "MEAM 5270",
+        "topic": "Finite element analysis",
+        "url": "https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/"
+      },
+      {
+        "code": "MEAM 5140",
+        "topic": "Design for manufacturability",
+        "url": "https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/"
+      }
+    ]
+  },
+  {
+    "school": "wisconsin",
+    "rank": 16,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering · Accelerated",
+    "mode": "campus",
+    "plan": "Choose one of six focus areas, including energy, advanced manufacturing or robotics. The accelerated degree is course-based.",
+    "url": "https://pdc.wisc.edu/degrees/mechanical-engineering-accelerated-program-ms/",
+    "topics": [
+      "Robotics",
+      "Manufacturing",
+      "Biomechanics"
+    ],
+    "courseSources": [
+      "https://pdc.wisc.edu/degrees/mechanical-engineering-accelerated-program-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://guide.wisc.edu/graduate/mechanical-engineering/mechanical-engineering-ms/mechanical-engineering-accelerated-program-ms/mechanical-engineering-accelerated-program-ms.pdf#page=1"
+      ]
+    },
+    "tuition": {
+      "amount": 1200,
+      "basis": "Tuition per credit",
+      "year": "Published program rate",
+      "url": "https://pdc.wisc.edu/degrees/mechanical-engineering-accelerated-program-ms/"
+    },
+    "faculty": {
+      "name": "Dan Negrut",
+      "area": "computational mechanics",
+      "url": "https://engineering.wisc.edu/directory/profile/dan-negrut/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.wisc.edu/find-jobs-internships/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.wisc.edu/funding/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 601",
+        "topic": "Feedback control",
+        "url": "https://engineering.wisc.edu/em-grad-handbook#page=83"
+      }
+    ]
+  },
+  {
+    "school": "brown",
+    "rank": 20,
+    "basis": "ME",
+    "tied": true,
+    "degree": "ScM in Mechanical Engineering and Applied Mechanics",
+    "mode": "campus",
+    "plan": "Explore mechanical or fluid and thermal systems. The non-thesis option spreads eight courses across three semesters.",
+    "url": "https://engineering.brown.edu/graduate/programs-and-deadlines/mechanical-engineering-and-applied-mechanics-masters-program",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Solid mechanics"
+    ],
+    "courseSources": [
+      "https://engineering.brown.edu/graduate/programs-and-deadlines/mechanical-engineering-and-applied-mechanics-masters-program"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://graduateprograms.brown.edu/graduate-program/mechanical-engineering-and-applied-mechanics-scm"
+      ]
+    },
+    "tuition": {
+      "amount": 10223,
+      "basis": "Engineering master’s tuition per course",
+      "year": "2026–27",
+      "url": "https://sfs.brown.edu/tuition-and-fees/graduate"
+    },
+    "faculty": {
+      "name": "Haneesh Kesari",
+      "area": "solid mechanics",
+      "url": "https://vivo.brown.edu/display/hkesari"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://masters.brown.edu/student-life/professional-development"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://engineering.brown.edu/graduate/programs-guide/financial-support",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "APMA 2580B",
+        "topic": "Computational fluid dynamics",
+        "url": "https://engineering.brown.edu/sites/default/files/2023-24%20Engineering%20Master%27s%20Student%20Handbook%203-7-24.pdf#page=19"
+      }
+    ]
+  },
+  {
+    "school": "columbia",
+    "rank": 20,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "Design a coherent 30-credit sequence of at least ten courses. The department invites a limited group onto the thesis track.",
+    "url": "https://www.me.columbia.edu/masters-program",
+    "topics": [
+      "Fluid mechanics",
+      "Solid mechanics",
+      "Finite element analysis"
+    ],
+    "courseSources": [
+      "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx_1.pdf#page=106"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Bachelor’s degree or equivalent",
+        "Three recommendations",
+        "Personal statement",
+        "Résumé or CV",
+        "GRE optional",
+        "Application fee of $85",
+        "English proficiency and exemptions",
+        "Interview may be requested"
+      ],
+      "sources": [
+        "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements",
+        "https://www.me.columbia.edu/academics/masters/apply"
+      ]
+    },
+    "tuition": {
+      "amount": 2822,
+      "basis": "Engineering graduate tuition per point, fees extra",
+      "year": "2026–27",
+      "url": "https://sfs.columbia.edu/content/graduate-engineering-cost-attendance"
+    },
+    "faculty": {
+      "name": "Matei Ciocarlie",
+      "area": "robotics and manipulation",
+      "url": "https://www.me.columbia.edu/faculty/matei-ciocarlie"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.engineering.columbia.edu/graduate-careers/students/handshake-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MECE E4302",
+        "topic": "Advanced thermodynamics",
+        "url": "https://www.engineering.columbia.edu/sites/default/files/2024-02/mece_ms.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "school": "duke",
+    "rank": 20,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering and Materials Science",
+    "mode": "campus",
+    "plan": "Take four graduate ME courses and one qualifying mathematics or statistics course, then add electives and a research project or thesis.",
+    "url": "https://graduateschool.bulletins.duke.edu/pages/lzrynbtVbRwhNw2cD8Wz",
+    "topics": [
+      "Biomechanics",
+      "Energy systems",
+      "Materials science"
+    ],
+    "courseSources": [
+      "https://graduateschool.bulletins.duke.edu/pages/lzrynbtVbRwhNw2cD8Wz"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://gradschool.duke.edu/academics/programs-degrees/mechanical-engineering-and-materials-science-ms/"
+      ]
+    },
+    "tuition": {
+      "amount": 34940,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipends/"
+    },
+    "faculty": {
+      "name": "John Dolbow",
+      "area": "computational mechanics",
+      "url": "https://cee.duke.edu/people/john-dolbow/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://sites.duke.edu/prattgsps/career-communications-team/handshake/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://pratt.duke.edu/admissions/financial-support/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 560S",
+        "topic": "Materials science seminar",
+        "url": "https://graduateschool.bulletins.duke.edu/pages/qV6MSBG4GkQApq7bqqA0"
+      }
+    ]
+  },
+  {
+    "school": "maryland",
+    "rank": 20,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "Choose a 30-credit thesis or scholarly-paper plan. The thesis route includes six research credits.",
+    "url": "https://academiccatalog.umd.edu/graduate/programs/mechanical-engineering-enme/mechanical-engineering-ms/",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Solid mechanics"
+    ],
+    "courseSources": [
+      "https://www.academiccatalog.umd.edu/graduate/programs/mechanical-engineering-pmme/mechanical-engineering-meng/mechanical-engineering-meng.pdf#page=1"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent",
+        "Three recommendations"
+      ],
+      "sources": [
+        "https://academiccatalog.umd.edu/graduate/programs/mechanical-engineering-enme/"
+      ]
+    },
+    "tuition": {
+      "amount": 1916,
+      "basis": "Nonresident tuition per credit",
+      "year": "2026–27",
+      "url": "https://billpay.umd.edu/GraduateTuition"
+    },
+    "faculty": {
+      "name": "Damena Agonafer",
+      "area": "thermal management",
+      "url": "https://me.umd.edu/clark/faculty/1724"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.umd.edu/who-we-help/students/masters-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://careers.umd.edu/explore-careers/pursuing-graduate-degree/affording-graduate-school",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ENME 600",
+        "topic": "Mechanical design",
+        "url": "https://www.academiccatalog.umd.edu/graduate/programs/mechanical-engineering-pmme/mechanical-engineering-meng/mechanical-engineering-meng.pdf#page=1"
+      },
+      {
+        "code": "ENME 631",
+        "topic": "Heat transfer",
+        "url": "https://www.academiccatalog.umd.edu/graduate/programs/mechanical-engineering-pmme/mechanical-engineering-meng/mechanical-engineering-meng.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "school": "minnesota",
+    "rank": 20,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "Develop an individual research plan with an adviser in the Twin Cities thesis MS. Plan A combines graduate coursework with thesis credits.",
+    "url": "https://cse.umn.edu/me/curriculum-msme-thesis-plan",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://cse.umn.edu/me/curriculum-msme-thesis-plan"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://cse.umn.edu/me/graduate-admission-faqs"
+      ]
+    },
+    "tuition": {
+      "amount": 17364,
+      "basis": "General nonresident graduate tuition per semester, 6–14 credits",
+      "year": "2026–27",
+      "url": "https://onestop.umn.edu/finances/costs/tuition"
+    },
+    "faculty": {
+      "name": "Traian Dumitrică",
+      "area": "computational materials mechanics",
+      "url": "https://cse.umn.edu/dsi/traian-dumitrica"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cse.umn.edu/college/career/job-search-resources"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://cse.umn.edu/me/academics/graduate/prospective/financialaid",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 8332",
+        "topic": "Advanced fluid dynamics",
+        "url": "https://catalogs.umn.edu/sites/catalogs.umn.edu/files/2020-09/UMNTC%20Graduate%20Programs%202020-22.pdf#page=1536"
+      }
+    ]
+  },
+  {
+    "school": "vt",
+    "rank": 20,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The Blacksburg thesis MS requires at least 21 credits of technical courses and nine credits of ME research.",
+    "url": "https://me.vt.edu/for-students/graduate/mechanical-engineering.html",
+    "topics": [
+      "Fluid mechanics",
+      "Robotics",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://me.vt.edu/for-students/graduate/mechanical-engineering.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://me.vt.edu/for-students/graduate/admissions-funding.html"
+      ]
+    },
+    "tuition": {
+      "amount": 33582,
+      "basis": "Blacksburg nonresident graduate base tuition per academic year",
+      "year": "2026–27",
+      "url": "https://www.bursar.vt.edu/content/dam/bursar_vt_edu/tuition/ay-2627/2026-2027%20Tuition%20%20Fee%20Rates%20with%20COA.pdf#page=13"
+    },
+    "faculty": {
+      "name": "Jonathan Boreyko",
+      "area": "fluids and heat transfer",
+      "url": "https://me.vt.edu/people/faculty/boreyko-jonathan.html"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.vt.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://graduateschool.vt.edu/funding/funding-sponsored-by-the-graduate-school.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 5464",
+        "topic": "Thermal-fluid simulation",
+        "url": "https://me.vt.edu/for-students/graduate/mechanical-engineering.html"
+      }
+    ]
+  },
+  {
+    "school": "harvard",
+    "rank": 26,
+    "basis": "ME",
+    "tied": true,
+    "degree": "Mechanical Engineering · doctoral department",
+    "mode": "none",
+    "plan": "Harvard SEAS offers graduate mechanical engineering through its doctoral route. Its terminal engineering master's options have different subjects.",
+    "url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate",
+    "topics": [
+      "Mechanical design",
+      "Materials science",
+      "Heat transfer"
+    ],
+    "courseSources": [
+      "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate",
+      "https://seas.harvard.edu/materials-science-mechanical-engineering/courses"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate"
+    },
+    "faculty": {
+      "name": "Katia Bertoldi",
+      "area": "mechanical metamaterials",
+      "url": "https://seas.harvard.edu/person/katia-bertoldi"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://extension.harvard.edu/student-experience/career-services/"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://gsas.harvard.edu/financial-support/funding-and-aid/masters-degree-funding",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "ES 220",
+        "topic": "Fluid mechanics",
+        "url": "https://seas.harvard.edu/sites/default/files/2026-09/ME_SB_Plan_of_Study_2026.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "school": "osu",
+    "rank": 26,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "Graduate mechanical engineering students choose a research or non-thesis path and plan advanced work with their adviser.",
+    "url": "https://mae.osu.edu/ms-research-track-program",
+    "topics": [
+      "Fluid mechanics",
+      "Heat transfer",
+      "Thermodynamics"
+    ],
+    "courseSources": [
+      "https://mae.osu.edu/graduate/me-course-offerings"
+    ],
+    "admission": {
+      "items": [
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "Transcript"
+      ],
+      "sources": [
+        "https://mae.osu.edu/graduate/admissions/criteria",
+        "https://gpadmissions.osu.edu/grad/prepare-required-materials.html"
+      ]
+    },
+    "tuition": {
+      "amount": 45938,
+      "basis": "University nonresident graduate tuition and fees for two semesters, before program supplements",
+      "year": "2026–27",
+      "url": "https://gpadmissions.osu.edu/costs/graduate.html"
+    },
+    "faculty": {
+      "name": "David Hoelzle",
+      "area": "manufacturing and control",
+      "url": "https://engineering.osu.edu/people/hoelzle.1"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.ecs.osu.edu/students/meet-career-advisor"
+    },
+    "funding": {
+      "note": "The Ohio State Graduate School describes competitive fellowship awards. Check the program’s nomination process and award terms.",
+      "url": "https://gradsch.osu.edu/graduate-school-handbook-gsh/gsh-section-10-graduate-fellowships",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ME 6526",
+        "topic": "Combustion",
+        "url": "https://mae.osu.edu/sites/default/files/uploads/GradForms/graduate_programs_handbook_web.pdf#page=39"
+      }
+    ]
+  },
+  {
+    "school": "ucsd",
+    "rank": 26,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical and Aerospace Engineering · Mechanical",
+    "mode": "campus",
+    "plan": "The Core MS lets students build a technical plan across engineering fundamentals. The department publishes separate thesis and examination checklists.",
+    "url": "https://www.mae.ucsd.edu/grad/mae-master-science-program",
+    "topics": [
+      "Solid mechanics",
+      "Robotics",
+      "Biomechanics"
+    ],
+    "courseSources": [
+      "https://www.mae.ucsd.edu/grad/mae-master-science-program"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.mae.ucsd.edu/grad/graduate-admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 38087.17,
+      "basis": "Nonresident annual graduate registration charges",
+      "year": "2026–27",
+      "url": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+    },
+    "faculty": {
+      "name": "Renkun Chen",
+      "area": "energy and heat transport",
+      "url": "https://matsci.ucsd.edu/faculty/renkun-chen"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://gradcareers.ucsd.edu/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.mae.ucsd.edu/grad/graduate-student-financial-support",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MAE 203",
+        "topic": "Solid mechanics",
+        "url": "https://www.mae.ucsd.edu/grad/mae-master-science-program"
+      },
+      {
+        "code": "MAE 204",
+        "topic": "Robotics",
+        "url": "https://www.mae.ucsd.edu/grad/mae-master-science-program"
+      }
+    ]
+  },
+  {
+    "school": "colorado",
+    "rank": 26,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The thesis plan requires at least 30 graduate credits. Possible research areas include energy, materials, mechanics and design.",
+    "url": "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/mechanical-engineering-master-science-ms/",
+    "topics": [
+      "Solid mechanics",
+      "Robotics",
+      "Materials science"
+    ],
+    "courseSources": [
+      "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/mechanical-engineering/mechanical-engineering-master-science-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.colorado.edu/engineering/academics/graduate-programs/mechanical-engineering-masters-program"
+      ]
+    },
+    "tuition": {
+      "amount": 14136,
+      "basis": "Nonresident engineering tuition per semester at six credits",
+      "year": "2026–27",
+      "url": "https://www.colorado.edu/bursar/costs/graduate-costs/graduate-costs-engineering"
+    },
+    "faculty": {
+      "name": "Rong Long",
+      "area": "soft materials mechanics",
+      "url": "https://experts.colorado.edu/individual?uri=https%3A%2F%2Fexperts.colorado.edu%2Findividual%2Ffisid_151301"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.colorado.edu/career/job-searching/finding-job"
+    },
+    "funding": {
+      "note": "Colorado lists merit-based graduate awards and assistantships through the Graduate School and academic departments.",
+      "url": "https://www.colorado.edu/financialaid/types-aid/grantsassistantships-graduate-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MCEN 5111",
+        "topic": "Microfluidics",
+        "url": "https://www.colorado.edu/mechanical/academics/ms-programs/courses"
+      }
+    ]
+  },
+  {
+    "school": "usc",
+    "rank": 26,
+    "basis": "ME",
+    "tied": true,
+    "degree": "MS in Mechanical Engineering",
+    "mode": "campus",
+    "plan": "The degree has a 27-unit coursework plan. Students may request thesis or directed research after the first semester.",
+    "url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/aerospace-mechanical-engineering/ms-mechanical-engineering/",
+    "topics": [
+      "Manufacturing",
+      "Fluid mechanics",
+      "Heat transfer"
+    ],
+    "courseSources": [
+      "https://viterbigradadmission.usc.edu/programs/masters/msprograms/aerospace-mechanical-engineering/ms-mechanical-engineering/",
+      "https://academicprograms.usc.edu/wp-content/uploads/2025/07/VITERBI-AME-Computational-Fluid-Solid-Mechanics-7.25.pdf#page=1"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "Bachelor’s degree or equivalent",
+        "Statement of purpose",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://viterbigradadmission.usc.edu/programs/masters/msprograms/aerospace-mechanical-engineering/ms-mechanical-engineering/",
+        "https://gradadm.usc.edu/prospective-international-students/how-to-apply-as-an-international-student/"
+      ]
+    },
+    "tuition": {
+      "amount": 2742,
+      "basis": "Engineering graduate tuition per unit",
+      "year": "2026–27",
+      "url": "https://arr.usc.edu/tuition-and-fees/"
+    },
+    "faculty": {
+      "name": "Yong Chen",
+      "area": "additive manufacturing",
+      "url": "https://ise.usc.edu/directory/faculty/profile/?fname=Yong&lname=Chen"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.usc.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Viterbi lists competitive Dean’s Scholarships for master’s applicants. Use the scholarship consideration deadline on the degree page.",
+      "url": "https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "AME 506",
+        "topic": "Thermodynamics",
+        "url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/aerospace-mechanical-engineering/ms-mechanical-engineering/"
+      },
+      {
+        "code": "AME 503",
+        "topic": "Mechanical design",
+        "url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/aerospace-mechanical-engineering/ms-mechanical-engineering/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,206 @@
+{
+  "asu": [
+    "Arizona State University-Tempe",
+    "Arizona State"
+  ],
+  "berkeley": [
+    "University of California-Berkeley",
+    "UC Berkeley"
+  ],
+  "brown": [
+    "Brown University",
+    "Brown"
+  ],
+  "bu": [
+    "Boston University",
+    "Boston University"
+  ],
+  "caltech": [
+    "California Institute of Technology",
+    "Caltech"
+  ],
+  "case": [
+    "Case Western Reserve University",
+    "Case Western Reserve"
+  ],
+  "chicago": [
+    "University of Chicago",
+    "UChicago"
+  ],
+  "cmu": [
+    "Carnegie Mellon University",
+    "Carnegie Mellon"
+  ],
+  "colorado": [
+    "University of Colorado Boulder",
+    "Colorado Boulder"
+  ],
+  "columbia": [
+    "Columbia University in the City of New York",
+    "Columbia"
+  ],
+  "cornell": [
+    "Cornell University",
+    "Cornell"
+  ],
+  "duke": [
+    "Duke University",
+    "Duke"
+  ],
+  "florida": [
+    "University of Florida",
+    "Florida"
+  ],
+  "gatech": [
+    "Georgia Institute of Technology-Main Campus",
+    "Georgia Tech"
+  ],
+  "harvard": [
+    "Harvard University",
+    "Harvard"
+  ],
+  "illinois": [
+    "University of Illinois at Urbana-Champaign",
+    "Illinois Urbana-Champaign"
+  ],
+  "iowa": [
+    "Iowa State University",
+    "Iowa State"
+  ],
+  "jhu": [
+    "Johns Hopkins University",
+    "Johns Hopkins"
+  ],
+  "maryland": [
+    "University of Maryland-College Park",
+    "Maryland"
+  ],
+  "michigan": [
+    "University of Michigan-Ann Arbor",
+    "Michigan"
+  ],
+  "minnesota": [
+    "University of Minnesota-Twin Cities",
+    "Minnesota"
+  ],
+  "mit": [
+    "Massachusetts Institute of Technology",
+    "MIT"
+  ],
+  "ncstate": [
+    "North Carolina State University at Raleigh",
+    "NC State"
+  ],
+  "northwestern": [
+    "Northwestern University",
+    "Northwestern"
+  ],
+  "nyu": [
+    "New York University",
+    "NYU"
+  ],
+  "osu": [
+    "Ohio State University-Main Campus",
+    "Ohio State"
+  ],
+  "penn": [
+    "University of Pennsylvania",
+    "Penn"
+  ],
+  "pitt": [
+    "University of Pittsburgh-Pittsburgh Campus",
+    "Pittsburgh"
+  ],
+  "princeton": [
+    "Princeton University",
+    "Princeton"
+  ],
+  "psu": [
+    "The Pennsylvania State University",
+    "Penn State"
+  ],
+  "purdue": [
+    "Purdue University-Main Campus",
+    "Purdue"
+  ],
+  "rice": [
+    "Rice University",
+    "Rice"
+  ],
+  "rutgers": [
+    "Rutgers University-New Brunswick",
+    "Rutgers–New Brunswick"
+  ],
+  "stanford": [
+    "Stanford University",
+    "Stanford"
+  ],
+  "tamu": [
+    "Texas A & M University-College Station",
+    "Texas A&M"
+  ],
+  "texas": [
+    "The University of Texas at Austin",
+    "UT Austin"
+  ],
+  "ucd": [
+    "University of California-Davis",
+    "UC Davis"
+  ],
+  "uci": [
+    "University of California-Irvine",
+    "UC Irvine"
+  ],
+  "ucla": [
+    "University of California-Los Angeles",
+    "UCLA"
+  ],
+  "ucsb": [
+    "University of California-Santa Barbara",
+    "UC Santa Barbara"
+  ],
+  "ucsd": [
+    "University of California-San Diego",
+    "UC San Diego"
+  ],
+  "umass": [
+    "University of Massachusetts-Amherst",
+    "UMass Amherst"
+  ],
+  "unc": [
+    "University of North Carolina at Chapel Hill",
+    "UNC Chapel Hill"
+  ],
+  "usc": [
+    "University of Southern California",
+    "USC"
+  ],
+  "vanderbilt": [
+    "Vanderbilt University",
+    "Vanderbilt"
+  ],
+  "virginia": [
+    "University of Virginia-Main Campus",
+    "Virginia"
+  ],
+  "vt": [
+    "Virginia Polytechnic Institute and State University",
+    "Virginia Tech"
+  ],
+  "washington": [
+    "University of Washington-Seattle Campus",
+    "Washington"
+  ],
+  "washu": [
+    "Washington University in St Louis",
+    "WashU"
+  ],
+  "wisconsin": [
+    "University of Wisconsin-Madison",
+    "Wisconsin–Madison"
+  ],
+  "yale": [
+    "Yale University",
+    "Yale"
+  ]
+}

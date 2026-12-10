@@ -1,0 +1,1984 @@
+[
+  {
+    "school": "gatech",
+    "rank": 1,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The Georgia Tech and Emory department offers graduate BMED coursework and a thesis option with research credit.",
+    "url": "https://catalog.gatech.edu/programs/biomedical-engineering-ms/",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Biomaterials"
+    ],
+    "courseSources": [
+      "https://catalog.gatech.edu/programs/biomedical-engineering-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Engineering, science or mathematics bachelor’s degree",
+        "Calculus-based physics and mathematics through differential equations",
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://bme.gatech.edu/bme/sites/default/files/graduate/BME-BMED-Masters-Program.pdf#page=4",
+        "https://bme.gatech.edu/apply-now"
+      ]
+    },
+    "tuition": {
+      "amount": 16540,
+      "basis": "Standard out-of-country graduate tuition per semester, 12+ credits",
+      "year": "Fall 2026",
+      "url": "https://bursar.gatech.edu/student/tuition/su27/su27_totals.pdf"
+    },
+    "faculty": {
+      "name": "Deqiang Qiu",
+      "area": "magnetic resonance imaging",
+      "url": "https://bme.gatech.edu/bio/deqiang-qiu"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://grad.gatech.edu/sites/default/files/documents/Career_Roadmap_MS.pdf#page=1"
+    },
+    "funding": {
+      "note": "Georgia Tech lists Institute fellowships and external awards. Each sponsor sets its own field and eligibility criteria.",
+      "url": "https://grad.gatech.edu/graduate-student-fellowships-and-funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BMED 7013",
+        "topic": "Computational modeling",
+        "url": "https://catalog.gatech.edu/courses-grad/bmed/"
+      }
+    ]
+  },
+  {
+    "school": "jhu",
+    "rank": 1,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MSE in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Complete focus-area coursework first. Students on the thesis route then devote a second year to research and a thesis.",
+    "url": "https://www.bme.jhu.edu/academics/graduate/masters-programs/masters-program/masters-degree-requirements/",
+    "topics": [
+      "Medical device design",
+      "Neuroengineering",
+      "Biomedical imaging"
+    ],
+    "courseSources": [
+      "https://www.bme.jhu.edu/academics/graduate/masters-programs/masters-program/masters-degree-requirements/",
+      "https://www.bme.jhu.edu/academics/graduate/masters-programs/masters-program/masters-focus-areas-courses/imaging-medical-devices-for-masters-students/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.bme.jhu.edu/academics/graduate/masters-programs/masters-program/apply-to-the-masters-program/"
+      ]
+    },
+    "tuition": {
+      "amount": 68670,
+      "basis": "Residential engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+    },
+    "faculty": {
+      "name": "Jeffrey Siewerdsen",
+      "area": "medical imaging",
+      "url": "https://istar.jhu.edu/people/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cdn.imagine.jhu.edu/wp-content/uploads/sites/113/2022/03/Graduate-Students.pdf#page=1"
+    },
+    "funding": {
+      "note": "Whiting departments award research and teaching assistantships individually. Eligibility and amounts vary by program.",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EN.580.627",
+        "topic": "Deep learning for imaging",
+        "url": "https://e-catalogue.jhu.edu/course-descriptions/biomedical_engineering/"
+      }
+    ]
+  },
+  {
+    "school": "stanford",
+    "rank": 3,
+    "basis": "BioE",
+    "tied": false,
+    "degree": "MS in Bioengineering",
+    "mode": "deadline",
+    "plan": "Build a graduate plan across engineering and the life sciences, with approved depth and breadth courses.",
+    "url": "https://bioengineering.stanford.edu/academics-admission/graduate-programs/masters-program",
+    "topics": [
+      "Biomedical imaging",
+      "Medical device design",
+      "Biomechanics"
+    ],
+    "courseSources": [
+      "https://bioengineering.stanford.edu/academics-admission/graduate-programs/masters-program",
+      "https://med.stanford.edu/bioeng/course.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent",
+        "Deadline: 1 December 2026"
+      ],
+      "sources": [
+        "https://bioengineering.stanford.edu/academics-admission/graduate-admission/how-apply"
+      ]
+    },
+    "tuition": {
+      "amount": 23239,
+      "basis": "Engineering tuition per quarter, 11–18 units",
+      "year": "2026–27",
+      "url": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+    },
+    "faculty": {
+      "name": "Scott Delp",
+      "area": "musculoskeletal biomechanics",
+      "url": "https://cap.stanford.edu/profiles/frdActionServlet/Scott_Delp.profile?choiceId=printerprofile&fid=6284&profileversion=full#page=2"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careered.stanford.edu/new-students-how-connect-careered"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://financialaid.stanford.edu/grad/aid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-002",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOE 210",
+        "topic": "Systems biology",
+        "url": "https://bulletin.stanford.edu/programs/graduate/bioengineering/master-of-science"
+      }
+    ]
+  },
+  {
+    "school": "mit",
+    "rank": 4,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MEng in Biomedical Engineering · MIT fifth-year pathway",
+    "mode": "internal",
+    "plan": "The fifth-year MEBE links an eligible MIT undergraduate degree with biomedical engineering coursework and thesis research.",
+    "url": "https://be.mit.edu/graduate-program/masters-degree/",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Physiology"
+    ],
+    "courseSources": [
+      "https://be.mit.edu/graduate-program/masters-degree/"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://be.mit.edu/graduate-program/masters-degree/"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://be.mit.edu/graduate-program/masters-degree/"
+    },
+    "faculty": {
+      "name": "C. Forbes Dewey Jr.",
+      "area": "biological fluid mechanics",
+      "url": "https://web.mit.edu/cfdewey/www/"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://capd.mit.edu/channels/find-a-job-or-internship/"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://sfs.mit.edu/graduate-students/funding-and-aid/graduate-funding-and-aid/",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "20.410",
+        "topic": "Tissue biomechanics",
+        "url": "https://catalog.mit.edu/schools/engineering/biological-engineering/"
+      }
+    ]
+  },
+  {
+    "school": "ucsd",
+    "rank": 4,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Bioengineering",
+    "mode": "campus",
+    "plan": "The research MS leads to a faculty-supervised thesis. The department also lists separate professional and medical specialization routes.",
+    "url": "https://be.ucsd.edu/grad/programs",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Medical device design"
+    ],
+    "courseSources": [
+      "https://bioengineering.ucsd.edu/grad/programs/meng/curriculum"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "English proficiency and exemptions",
+        "Statement of purpose",
+        "Recommendations",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://bioengineering.ucsd.edu/grad/prospective-students",
+        "https://grad.ucsd.edu/admissions/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 38087.17,
+      "basis": "Nonresident annual graduate registration charges",
+      "year": "2026–27",
+      "url": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+    },
+    "faculty": {
+      "name": "Samuel Ward",
+      "area": "musculoskeletal biomechanics",
+      "url": "https://matsci.ucsd.edu/faculty/samuel-ward"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://gradcareers.ucsd.edu/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://jacobs.ucsd.edu/admissions/graduate-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BENG 226",
+        "topic": "Biomechanics",
+        "url": "https://bioengineering.ucsd.edu/grad/programs/meng/curriculum"
+      },
+      {
+        "code": "BENG 227",
+        "topic": "Biomedical transport",
+        "url": "https://bioengineering.ucsd.edu/grad/programs/meng/curriculum"
+      }
+    ]
+  },
+  {
+    "school": "duke",
+    "rank": 6,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Graduate-level life science and engineering courses support a research or coursework plan with an adviser.",
+    "url": "https://graduateschool.bulletins.duke.edu/pages/VyFTCR5HFjQWSzI4CoIC",
+    "topics": [
+      "Physiology",
+      "Biomechanics",
+      "Biomedical imaging"
+    ],
+    "courseSources": [
+      "https://graduateschool.bulletins.duke.edu/pages/VyFTCR5HFjQWSzI4CoIC",
+      "https://bme.duke.edu/academics/masters/concentrations/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://bme.duke.edu/admissions/masters/faq/"
+      ]
+    },
+    "tuition": {
+      "amount": 34940,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipends/"
+    },
+    "faculty": {
+      "name": "Kathryn Nightingale",
+      "area": "ultrasound imaging",
+      "url": "https://medicalphysics.duke.edu/members/kathryn-nightingale-phd/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://sites.duke.edu/prattgsps/career-communications-team/handshake/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://pratt.duke.edu/admissions/financial-support/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BME 771",
+        "topic": "Biomaterials",
+        "url": "https://bme.duke.edu/academics/masters/concentrations/"
+      },
+      {
+        "code": "BME 790L",
+        "topic": "Biomedical imaging",
+        "url": "https://bme.duke.edu/academics/masters/concentrations/"
+      }
+    ]
+  },
+  {
+    "school": "michigan",
+    "rank": 6,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS or MSE in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Combine engineering, life science and quantitative work with a biomedical specialization. The department publishes separate thesis and non-thesis plans.",
+    "url": "https://bme.umich.edu/academics/graduate/masters/masters-ms-and-mse/graduate-curriculum-copy/",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Medical device design"
+    ],
+    "courseSources": [
+      "https://bme.umich.edu/academics/graduate/masters/masters-ms-and-mse/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Résumé or CV",
+        "Three recommendations",
+        "GRE scores are not accepted",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://bme.umich.edu/academics/graduate/graduate-admissions/",
+        "https://bme.umich.edu/academics/graduate/masters/masters-ms-and-mse/graduate-admissions-copy/"
+      ]
+    },
+    "tuition": {
+      "amount": 34019,
+      "basis": "Engineering graduate nonresident tuition per full term",
+      "year": "2026–27",
+      "url": "https://ro.umich.edu/tuition-residency/tuition-fees/2026-2027/graduate/full-term/college-engineering-graduate-full-term"
+    },
+    "faculty": {
+      "name": "Deanna Gates",
+      "area": "rehabilitation biomechanics",
+      "url": "https://bme.umich.edu/people/gates-deanna/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://career.engin.umich.edu/graduate-school/"
+    },
+    "funding": {
+      "note": "Michigan Engineering has limited master’s funding. Ask the admitting department about fellowships and graduate student appointments.",
+      "url": "https://scholarships.engin.umich.edu/masters-students/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOMEDE 517",
+        "topic": "Neural interfaces and machine learning",
+        "url": "https://robotics.umich.edu/academics/courses/complete-course-list/"
+      }
+    ]
+  },
+  {
+    "school": "berkeley",
+    "rank": 8,
+    "basis": "BioE",
+    "tied": false,
+    "degree": "MEng in Bioengineering",
+    "mode": "campus",
+    "plan": "The professional degree combines a technical concentration with engineering leadership and a team capstone.",
+    "url": "https://bioeng.berkeley.edu/meng/degree-requirements",
+    "topics": [
+      "Biomedical imaging",
+      "Biomedical optics",
+      "Ultrasound imaging"
+    ],
+    "courseSources": [
+      "https://graduate.catalog.berkeley.edu/courses/1610271"
+    ],
+    "admission": {
+      "items": [
+        "Bachelor’s degree or equivalent",
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://bioeng.berkeley.edu/meng/application-instructions",
+        "https://grad.berkeley.edu/admissions/application-process/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 37002.25,
+      "basis": "New nonresident student total per semester, including health insurance",
+      "year": "2026–27",
+      "url": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/"
+    },
+    "faculty": {
+      "name": "Sanjay Kumar",
+      "area": "cellular biomechanics",
+      "url": "https://bioeng.berkeley.edu/person/sanjay-kumar"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.career.berkeley.edu/grad-students-postdocs/grad-student-services/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.berkeley.edu/financial/options-for-financial-support/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIO ENG 253",
+        "topic": "Biotechnology entrepreneurship",
+        "url": "https://graduate.catalog.berkeley.edu/programs/16288MENGG/requirements-ZFjjs"
+      }
+    ]
+  },
+  {
+    "school": "columbia",
+    "rank": 9,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The graduate bulletin sets out quantitative and biomedical engineering requirements alongside approved electives.",
+    "url": "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/graduate-programs/biomedical-engineering-ms/",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Physiology"
+    ],
+    "courseSources": [
+      "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/graduate-programs/biomedical-engineering-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Bachelor’s degree or equivalent",
+        "Three recommendations",
+        "Personal statement",
+        "Résumé or CV",
+        "GRE optional",
+        "Application fee of $85",
+        "English proficiency and exemptions",
+        "Interview may be requested"
+      ],
+      "sources": [
+        "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      ]
+    },
+    "tuition": {
+      "amount": 2822,
+      "basis": "Engineering graduate tuition per point, fees extra",
+      "year": "2026–27",
+      "url": "https://sfs.columbia.edu/content/graduate-engineering-cost-attendance"
+    },
+    "faculty": {
+      "name": "Elisa Konofagou",
+      "area": "ultrasound imaging",
+      "url": "https://ueil.bme.columbia.edu/people/elisa-e-konofagou"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.engineering.columbia.edu/graduate-careers/students/handshake-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BMEN E4110",
+        "topic": "Biostatistics",
+        "url": "https://www.bme.columbia.edu/biomedical-engineering/academics/graduate/ms/ms-program-curriculum-requirements"
+      }
+    ]
+  },
+  {
+    "school": "cornell",
+    "rank": 9,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MEng in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The professional degree couples biomedical engineering graduate courses with a design project.",
+    "url": "https://catalog.cornell.edu/programs/biomedical-engineering-meng/biomedical-engineering-meng.pdf#page=1",
+    "topics": [
+      "Medical device design",
+      "Physiology",
+      "Biomaterials"
+    ],
+    "courseSources": [
+      "https://catalog.cornell.edu/programs/biomedical-engineering-meng/"
+    ],
+    "admission": {
+      "items": [
+        "Bachelor’s degree or equivalent",
+        "Recommendations"
+      ],
+      "sources": [
+        "https://courses.cornell.edu/programs/biomedical-engineering-meng/biomedical-engineering-meng.pdf#page=1",
+        "https://gradschool.cornell.edu/admissions/application-steps/recommendations/"
+      ]
+    },
+    "tuition": {
+      "amount": 73946,
+      "basis": "Ithaca MEng tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+    },
+    "faculty": {
+      "name": "Steven Adie",
+      "area": "biomedical optics",
+      "url": "https://www.duffield.cornell.edu/people/steven-graham-adie/"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.cornell.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Duffield lists merit funding for MEng students. Awards depend on the department and availability.",
+      "url": "https://www.duffield.cornell.edu/meng/paying-for-your-meng-degree/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BME 5510",
+        "topic": "Medical device design",
+        "url": "https://catalog.cornell.edu/programs/biomedical-engineering-meng/"
+      },
+      {
+        "code": "BME 5320",
+        "topic": "Physiology",
+        "url": "https://catalog.cornell.edu/programs/biomedical-engineering-meng/"
+      }
+    ]
+  },
+  {
+    "school": "penn",
+    "rank": 9,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MSE in Bioengineering",
+    "mode": "campus",
+    "plan": "Combine engineering mathematics with biomedical science across ten course units. Choose either electives or a supervised two-unit thesis.",
+    "url": "https://catalog.upenn.edu/graduate/programs/bioengineering-mse/",
+    "topics": [
+      "Biomechanics and biotransport",
+      "Biomedical image analysis",
+      "Brain–computer interfaces",
+      "Computational neuroscience"
+    ],
+    "courseSources": [
+      "https://catalog.upenn.edu/graduate/programs/bioengineering-mse/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Two recommendations",
+        "GRE optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 8825,
+      "basis": "Tuition per course unit",
+      "year": "2026–27",
+      "url": "https://srfs.upenn.edu/costs-budgeting/seas"
+    },
+    "faculty": {
+      "name": "Brian Litt",
+      "area": "medical devices for neurological care",
+      "url": "https://healthtech.upenn.edu/bios/brian-litt"
+    },
+    "internship": {
+      "note": "Penn has a dedicated career office for engineering master’s students. A program-level internship placement rate has not been verified.",
+      "url": "https://careerservices.upenn.edu/channels/masters/"
+    },
+    "funding": {
+      "note": "The Penn Engineering Graduate Scholarship considers US citizens and permanent residents automatically. Departmental teaching or lab positions may also be available.",
+      "url": "https://gradadm.engineering.upenn.edu/funding-your-education/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-156"
+      ]
+    },
+    "dossier": "penn-bioe",
+    "courses": [
+      {
+        "code": "BE 5100",
+        "topic": "Biomechanics and biotransport",
+        "url": "https://catalog.upenn.edu/graduate/programs/bioengineering-mse/"
+      },
+      {
+        "code": "BE 5370",
+        "topic": "Biomedical image analysis",
+        "url": "https://catalog.upenn.edu/graduate/programs/bioengineering-mse/"
+      },
+      {
+        "code": "BE 5210",
+        "topic": "Brain–computer interfaces",
+        "url": "https://catalog.upenn.edu/graduate/programs/bioengineering-mse/"
+      }
+    ]
+  },
+  {
+    "school": "caltech",
+    "rank": 12,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "Bioengineering MS · doctoral pathway only",
+    "mode": "none",
+    "plan": "The catalog describes an MS within graduate study but does not admit students to work toward the MS as their degree objective.",
+    "url": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/bioengineering-be/",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Medical device design"
+    ],
+    "courseSources": [
+      "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/bioengineering-be/"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/bioengineering-be/"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/bioengineering-be/"
+    },
+    "faculty": {
+      "name": "Lihong Wang",
+      "area": "photoacoustic imaging",
+      "url": "https://www.eas.caltech.edu/people/lvw"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://career.caltech.edu/who-we-serve/grad-students"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://gradoffice.caltech.edu/financialsupport/external",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "BE 201",
+        "topic": "Bioengineering literature",
+        "url": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/bioengineering-be/"
+      }
+    ]
+  },
+  {
+    "school": "northwestern",
+    "rank": 12,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Choose nine courses plus a thesis or a 12-course plan with an optional research project.",
+    "url": "https://www.mccormick.northwestern.edu/biomedical/academics/graduate/masters/",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Medical device design"
+    ],
+    "courseSources": [
+      "https://www.mccormick.northwestern.edu/biomedical/academics/graduate/masters/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.mccormick.northwestern.edu/biomedical/academics/graduate/masters/admissions.html"
+      ]
+    },
+    "tuition": {
+      "amount": 23662,
+      "basis": "Full-time graduate school tuition per quarter",
+      "year": "2026–27",
+      "url": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html"
+    },
+    "faculty": {
+      "name": "Vadim Backman",
+      "area": "biomedical optics",
+      "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/backman-vadim.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://www.northwestern.edu/careers/jobs-internships/career-planning/career-planning-for-graduate-students.html"
+    },
+    "funding": {
+      "note": "Northwestern TGS provides no central funding for MS students. Some programs may have limited scholarship funds.",
+      "url": "https://www.tgs.northwestern.edu/funding/about-graduate-funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ELEC_ENG 435-0",
+        "topic": "Deep learning",
+        "url": "https://www.northwestern.edu/tgs/admission/academic-programs/explore-programs/biomedical-engineering.html"
+      }
+    ]
+  },
+  {
+    "school": "rice",
+    "rank": 12,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "Master of Bioengineering · Applied Bioengineering",
+    "mode": "campus",
+    "plan": "The non-thesis professional degree includes medical technology design and technical electives within a 30-credit plan.",
+    "url": "https://bioengineering.rice.edu/academics/masters-programs/mbe-applied-bioengineering",
+    "topics": [
+      "Biomedical imaging",
+      "Biomaterials",
+      "Biomedical optics"
+    ],
+    "courseSources": [
+      "https://bioengineering.rice.edu/academics/masters-programs/mbe-applied-bioengineering",
+      "https://bioengineering.rice.edu/sites/g/files/bxs3501/files/inline-files/Bioengineering%202024-2025%20%20Graduate%20Student%20Handbook.pdf#page=17"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://bioengineering.rice.edu/academics/frequently-asked-questions"
+      ]
+    },
+    "tuition": {
+      "amount": 61440,
+      "basis": "Professional engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+    },
+    "faculty": {
+      "name": "Rebecca Richards-Kortum",
+      "area": "optical diagnostics",
+      "url": "https://profiles.rice.edu/faculty/rebecca-richards-kortum"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://ccd.rice.edu/students/career-opportunities/internships-jobs"
+    },
+    "funding": {
+      "note": "The Owens Fellowship is restricted to current Rice engineering juniors or seniors entering a professional master’s.",
+      "url": "https://engineering.rice.edu/academics/student-awards-scholarships",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOE 591",
+        "topic": "Biomedical imaging",
+        "url": "https://bioengineering.rice.edu/sites/g/files/bxs3501/files/inline-files/Bioengineering%202024-2025%20%20Graduate%20Student%20Handbook.pdf#page=17"
+      },
+      {
+        "code": "BIOE 512",
+        "topic": "Biomedical optics",
+        "url": "https://bioengineering.rice.edu/sites/g/files/bxs3501/files/inline-files/Bioengineering%202024-2025%20%20Graduate%20Student%20Handbook.pdf#page=17"
+      }
+    ]
+  },
+  {
+    "school": "washington",
+    "rank": 12,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "Master of Applied Bioengineering · Seattle",
+    "mode": "campus",
+    "plan": "The Seattle professional degree uses a design project to connect engineering coursework with an unmet clinical need.",
+    "url": "https://bioe.uw.edu/academic-programs/masters/applied-bioengineering/",
+    "topics": [
+      "Biomedical imaging",
+      "Physiology",
+      "Biomaterials"
+    ],
+    "courseSources": [
+      "https://bioe.uw.edu/academic-programs/masters/applied-bioengineering/"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://bioe.uw.edu/academic-programs/masters/applied-bioengineering/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 33555,
+      "year": "2026–27",
+      "basis": "Seattle nonresident graduate Tier I tuition and fees, academic year",
+      "url": "https://www.washington.edu/financialaid/cost-of-attendance/",
+      "scopeUrl": "https://bioe.uw.edu/academic-programs/tuition-financial/"
+    },
+    "faculty": {
+      "name": "Michael Regnier",
+      "area": "muscle mechanics",
+      "url": "https://www.engr.washington.edu/facultyfinder/michael-regnier"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.engr.washington.edu/current/student-programs-support/career-center"
+    },
+    "funding": {
+      "note": "UW Bioengineering expects MAB students to fund their degree and publishes financial aid resources.",
+      "url": "https://bioe.uw.edu/academic-programs/tuition-financial/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOEN 541",
+        "topic": "Clinical needs assessment",
+        "url": "https://bioe.uw.edu/academic-programs/masters/applied-bioengineering/"
+      }
+    ]
+  },
+  {
+    "school": "washu",
+    "rank": 12,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Complete 30 units including 15 from biomedical engineering, life science and mathematics or computing core lists.",
+    "url": "https://bulletin.wustl.edu/grad/engineering/degrees/bme-biomedical-engineering-ms/",
+    "topics": [
+      "Biomechanics",
+      "Medical device design",
+      "Physiology"
+    ],
+    "courseSources": [
+      "https://bulletin.wustl.edu/grad/engineering/degrees/bme-biomedical-engineering-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html"
+      ]
+    },
+    "tuition": {
+      "amount": 34595,
+      "basis": "Engineering tuition per semester, 9–21 units",
+      "year": "2026–27",
+      "url": "https://aprc.wustl.edu/academics/graduate-admissions/tuition-financial-assistance/funding_your_grad_degree.html"
+    },
+    "faculty": {
+      "name": "Joseph Klaesner",
+      "area": "rehabilitation engineering",
+      "url": "https://vip-rdc-dapshared-apa-prod.wustl.edu/faculty/Joseph-Klaesner.html"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.washu.edu/channels/internships-experiential-learning/"
+    },
+    "funding": {
+      "note": "McKelvey considers international and domestic applicants for its merit-based Master’s Excellence Scholarship without a separate application.",
+      "url": "https://wuit-shared-apa.wustl.edu/academics/graduate-admissions/tuition-financial-assistance/index.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BME 5590",
+        "topic": "Biomechanics",
+        "url": "https://bulletin.wustl.edu/grad/engineering/degrees/bme-biomedical-engineering-ms/"
+      },
+      {
+        "code": "BME 5790",
+        "topic": "Medical device design",
+        "url": "https://bulletin.wustl.edu/grad/engineering/degrees/bme-biomedical-engineering-ms/"
+      }
+    ]
+  },
+  {
+    "school": "illinois",
+    "rank": 17,
+    "basis": "BioE",
+    "tied": false,
+    "degree": "MEng in Bioengineering",
+    "mode": "campus",
+    "plan": "Combine technical and professional core courses with an applied concentration and approved electives.",
+    "url": "https://catalog.illinois.edu/graduate/engineering/bioengineering-meng/bioengineering-meng.pdf#page=1",
+    "topics": [
+      "Biomedical imaging",
+      "Biomedical instrumentation",
+      "Biomedical optics"
+    ],
+    "courseSources": [
+      "https://catalog.illinois.edu/graduate/engineering/bioengineering-meng/bioengineering-meng.pdf#page=1",
+      "https://bioengineering.illinois.edu/academics/graduate/meng/curriculum"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://bioengineering.illinois.edu/admissions/graduate/programs/meng/who-should-apply"
+      ]
+    },
+    "tuition": {
+      "amount": 41968,
+      "basis": "Nonresident Bioengineering MEng tuition per academic year",
+      "year": "2026–27",
+      "url": "https://www.registrar.illinois.edu/g-tuition-rates-2627/"
+    },
+    "faculty": {
+      "name": "Mariana Kersh",
+      "area": "musculoskeletal biomechanics",
+      "url": "https://grainger.illinois.edu/about/directory/faculty/mkersh"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ecs.grainger.illinois.edu/student-resources/job-search/job-board"
+    },
+    "funding": {
+      "note": "Grainger lists research and teaching assistantships. Eligibility and tuition waivers depend on the appointment.",
+      "url": "https://grainger.illinois.edu/academics/graduate/funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOE 575",
+        "topic": "Capstone project",
+        "url": "https://catalog.illinois.edu/graduate/engineering/bioengineering-meng/"
+      }
+    ]
+  },
+  {
+    "school": "bu",
+    "rank": 18,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Build foundations in physiology or molecular bioengineering, mathematics and engineering. Thesis students write and defend their research.",
+    "url": "https://www.bu.edu/academics/eng/programs/biomedical-engineering/ms/",
+    "topics": [
+      "Physiology",
+      "Biomedical imaging",
+      "Biomedical instrumentation"
+    ],
+    "courseSources": [
+      "https://www.bu.edu/academics/eng/programs/biomedical-engineering/ms/",
+      "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/department-resources/current-students/graduate-course-information/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/degrees/masters-programs/faqs-bme-master-of-science/"
+      ]
+    },
+    "tuition": {
+      "amount": 2282,
+      "basis": "Tuition per credit",
+      "year": "2026–27",
+      "url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/tuition-fees/"
+    },
+    "faculty": {
+      "name": "David Nordsletten",
+      "area": "computational biomechanics",
+      "url": "https://www.bu.edu/cell-met/profile/david-nordsletten/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.bu.edu/channels/job-searching/"
+    },
+    "funding": {
+      "note": "Admitted BU alumni receive a minimum 25% Engineering tuition scholarship. The college also lists other merit awards.",
+      "url": "https://www.bu.edu/eng/admissions/graduate/financing-your-education/scholarships-fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ENG BE 515",
+        "topic": "Biomedical imaging",
+        "url": "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/department-resources/current-students/graduate-course-information/"
+      },
+      {
+        "code": "ENG BE 511",
+        "topic": "Biomedical instrumentation",
+        "url": "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/department-resources/current-students/graduate-course-information/"
+      }
+    ]
+  },
+  {
+    "school": "cmu",
+    "rank": 18,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The department offers coursework and research-based MS options. Choose a route according to the desired research commitment.",
+    "url": "https://bme.engineering.cmu.edu/programs/graduate-programs/masters-programs.html",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Medical device design"
+    ],
+    "courseSources": [
+      "https://bme.engineering.cmu.edu/programs/graduate-programs/masters-programs.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://bme.engineering.cmu.edu/programs/graduate-programs/index.html"
+      ]
+    },
+    "tuition": {
+      "amount": 61510,
+      "basis": "Full-time tuition per academic year",
+      "year": "2026–27",
+      "url": "https://www.cmu.edu/sfs/tuition/graduate/cit.html"
+    },
+    "faculty": {
+      "name": "Bin He",
+      "area": "neuroengineering and biomedical imaging",
+      "url": "https://www.cmu.edu/bme/People/resources/faculty/cv_bin-he-2024.pdf#page=1"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.cmu.edu/career/students-and-alumni/resource-library/handshake/for-students/index.html"
+    },
+    "funding": {
+      "note": "CMU Engineering lists possible paid research or teaching appointments for master’s students. Departmental availability varies.",
+      "url": "https://engineering.cmu.edu/education/graduate-studies/admissions/financial-support/fellowship-assistantships.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "16-725",
+        "topic": "Medical image analysis",
+        "url": "https://www.bme.engineering.cmu.edu/programs/graduate-programs/course-listing.html"
+      }
+    ]
+  },
+  {
+    "school": "case",
+    "rank": 18,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The course-focused and thesis-focused tracks both require 30 credits. The course-focused plan includes an approved culminating experience.",
+    "url": "https://bulletin.case.edu/engineering/biomedical-engineering/biomedical-engineering-ms/biomedical-engineering-ms.pdf#page=1",
+    "topics": [
+      "Physiology",
+      "Biomechanics",
+      "Biomedical imaging"
+    ],
+    "courseSources": [
+      "https://bulletin.case.edu/engineering/biomedical-engineering/biomedical-engineering-ms/biomedical-engineering-ms.pdf#page=1",
+      "https://case.edu/bme/sites/default/files/2023-10/Graduate_Handbook_Sep%202023.pdf#page=46"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://case.edu/programs/biomedical-engineering-ms"
+      ]
+    },
+    "tuition": {
+      "amount": 2384,
+      "basis": "Graduate school tuition per fall or spring credit",
+      "year": "2026–27",
+      "url": "https://case.edu/studentaccounts/tuition-fees/graduateprofessional-tuition-fees/school-graduate-studies"
+    },
+    "faculty": {
+      "name": "David Wilson",
+      "area": "medical imaging",
+      "url": "https://case.edu/bme/people/david-l-wilson"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://case.edu/studentlife/careercenter/career-development/graduate-student-career-planning"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://case.edu/financialaid/graduate-students/types-financial-assistance-graduate-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EBME 651",
+        "topic": "Master’s thesis",
+        "url": "https://bulletin.case.edu/engineering/biomedical-engineering/biomedical-engineering-ms/"
+      }
+    ]
+  },
+  {
+    "school": "harvard",
+    "rank": 18,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "Bioengineering · doctoral department",
+    "mode": "none",
+    "plan": "SEAS lists bioengineering as a doctoral field. It does not admit external students to a terminal bioengineering master's.",
+    "url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate",
+    "topics": [
+      "Biomechanics",
+      "Biomaterials"
+    ],
+    "courseSources": [
+      "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/frequently-asked-questions-faqs-graduate"
+    },
+    "faculty": {
+      "name": "David Mooney",
+      "area": "biomaterials and mechanobiology",
+      "url": "https://seas.harvard.edu/person/david-mooney"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://extension.harvard.edu/student-experience/career-services/"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://gsas.harvard.edu/financial-support/funding-and-aid/masters-degree-funding",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "ENG-SCI 227",
+        "topic": "Medical device design",
+        "url": "https://seas.harvard.edu/bioengineering/courses"
+      }
+    ]
+  },
+  {
+    "school": "texas",
+    "rank": 18,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MSE in Biomedical Engineering",
+    "mode": "internal",
+    "plan": "UT Austin lists two master’s pathways for students already admitted to its BME bachelor’s or medical program. The undergraduate integrated degree offers coursework and thesis options.",
+    "url": "https://bme.utexas.edu/academics/graduate-program/ms-program/",
+    "topics": [
+      "Biomedical engineering coursework",
+      "Faculty-supervised thesis"
+    ],
+    "courseSources": [
+      "https://bme.utexas.edu/academics/graduate-program/ms-program/"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://bme.utexas.edu/academics/graduate-program/ms-program/"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://bme.utexas.edu/academics/graduate-program/ms-program/"
+    },
+    "faculty": {
+      "name": "Mia Markey",
+      "area": "biomedical image analysis",
+      "url": "https://bme.utexas.edu/person/mia-k-markey/"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://graduate.utexas.edu/grad-life/career"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://cockrell.utexas.edu/admissions/financial-support/graduate-funding/",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "BME 381J (Topic 9)",
+        "topic": "Biomedical optics",
+        "url": "https://tmi.utexas.edu/academics/graduate-program/courses"
+      }
+    ]
+  },
+  {
+    "school": "wisconsin",
+    "rank": 18,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Graduate areas include biomechanics, biomedical imaging, bioinstrumentation and neuroengineering. Select the degree option before planning electives.",
+    "url": "https://guide.wisc.edu/graduate/biomedical-engineering/biomedical-engineering-ms/?level=71&name=biomedical-engineering-ms",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Biomedical instrumentation"
+    ],
+    "courseSources": [
+      "https://guide.wisc.edu/graduate/biomedical-engineering/biomedical-engineering-ms/?level=71&name=biomedical-engineering-ms"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://guide.wisc.edu/graduate/biomedical-engineering/biomedical-engineering-ms/biomedical-engineering-research-ms/"
+      ]
+    },
+    "tuition": {
+      "amount": 24054.4,
+      "basis": "Standard nonresident graduate tuition, two full-time terms",
+      "year": "2026–27",
+      "url": "https://www.wisconsin.edu/budget-planning/download/tuition/2026-27-Tuition-Schedule-FINAL.pdf"
+    },
+    "faculty": {
+      "name": "Darryl Thelen",
+      "area": "musculoskeletal biomechanics",
+      "url": "https://engineering.wisc.edu/directory/profile/darryl-thelen/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.wisc.edu/find-jobs-internships/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.wisc.edu/funding/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BME 505",
+        "topic": "Biofluid mechanics",
+        "url": "https://engineering.wisc.edu/wp-content/uploads/2025/03/bme-ms-handbook.pdf#page=21"
+      }
+    ]
+  },
+  {
+    "school": "vanderbilt",
+    "rank": 18,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Pair advanced engineering and life-science courses with original research and a faculty-supervised thesis.",
+    "url": "https://engineering.vanderbilt.edu/departments/biomedical-engineering/graduate-programs/masters/",
+    "topics": [
+      "Medical device design",
+      "Neuroengineering",
+      "Physiology"
+    ],
+    "courseSources": [
+      "https://engineering.vanderbilt.edu/departments/biomedical-engineering/graduate-programs/masters/",
+      "https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/282/2024/09/27184942/BME-Graduate-Handbook-9-26-2024.pdf#page=5"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://engineering.vanderbilt.edu/departments/biomedical-engineering/graduate-programs/masters/",
+        "https://gradschool.vanderbilt.edu/application-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 2486,
+      "basis": "Tuition per credit",
+      "year": "2026–27",
+      "url": "https://www.vanderbilt.edu/stuaccts/fees/tuition_fees_2026-27_grad_prof/"
+    },
+    "faculty": {
+      "name": "Bennett Landman",
+      "area": "medical image analysis",
+      "url": "https://www.vanderbilt.edu/valiant/person/bennett-landman/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.vanderbilt.edu/career/employers/handshake/"
+    },
+    "funding": {
+      "note": "Vanderbilt Engineering lists partial tuition scholarships for qualified master’s applicants.",
+      "url": "https://engineering.vanderbilt.edu/academics/graduate/benefits/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BME 7310",
+        "topic": "Computational modeling",
+        "url": "https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/282/2024/09/27184942/BME-Graduate-Handbook-9-26-2024.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "school": "purdue",
+    "rank": 25,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "Professional MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The professional plan sets out technical biomedical courses and professional development. The Weldon School lists a separate thesis MS.",
+    "url": "https://engineering.purdue.edu/BME/academics/pmp/plan-of-study-biomedical",
+    "topics": [
+      "Medical device design",
+      "Biostatistics"
+    ],
+    "courseSources": [
+      "https://engineering.purdue.edu/BME/academics/pmp/plan-of-study-biomedical"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://engineering.purdue.edu/BME/academics/graduate/admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 30428,
+      "year": "2026–27",
+      "basis": "Professional BME tuition for two full-time semesters, international surcharge extra",
+      "url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/professional-masters-program-fees-2026-2027/"
+    },
+    "faculty": {
+      "name": "Deva Chan",
+      "area": "musculoskeletal biomechanics",
+      "url": "https://www.purdue.edu/academics/ogsps/oigp/profile/pulse-faculty/Deva-Chan/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/career-success/purdue-engineering-virtual-graduate-career-fair"
+    },
+    "funding": {
+      "note": "Purdue Engineering reports that funding is less common for thesis master’s students than for doctoral students and rare for non-thesis master’s students.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/GraduateSchools/CurrentGraduateStudents/funding-overview",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BME 501",
+        "topic": "Biostatistics",
+        "url": "https://engineering.purdue.edu/BME/academics/pmp/plan-of-study-biomedical"
+      }
+    ]
+  },
+  {
+    "school": "ucla",
+    "rank": 25,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Bioengineering",
+    "mode": "campus",
+    "plan": "Choose a biomedical field and follow its graduate course requirements. The department offers a thesis or comprehensive assessment.",
+    "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-bioengineering-5-2-2-2-2-2-2-2-2/",
+    "topics": [
+      "Ultrasound imaging",
+      "Biomechanics",
+      "Biomedical imaging"
+    ],
+    "courseSources": [
+      "https://medicalinformatics.ucla.edu/student/courses/",
+      "https://www.seasoasa.ucla.edu/be-term-offerings/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.bioeng.ucla.edu/graduate-admissions/",
+        "https://grad.ucla.edu/admissions/research-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 38232.76,
+      "basis": "Nonresident academic master’s tuition and fees, continuing student annual reference",
+      "year": "2026–27",
+      "url": "https://sa.ucla.edu/RO/Fees/Public/public-fees"
+    },
+    "faculty": {
+      "name": "Jason Chiang",
+      "area": "biomedical imaging",
+      "url": "https://profiles.ucla.edu/jason.chiang"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.ucla.edu/resources/category/finding-opportunities-masters/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.ucla.edu/asis/stusup/gradsupport.pdf#page=4",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOENGR M217",
+        "topic": "Biomedical imaging",
+        "url": "https://catalog.registrar.ucla.edu/course/2023/ecengrm217?siteYear=2023"
+      }
+    ]
+  },
+  {
+    "school": "minnesota",
+    "rank": 25,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "Minnesota publishes three master's routes with different final requirements: thesis, project and coursework.",
+    "url": "https://cse.umn.edu/bme/masters",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Biomedical instrumentation"
+    ],
+    "courseSources": [
+      "https://catalogs.umn.edu/sites/catalogs.umn.edu/files/2020-09/UMNTC%20Graduate%20Programs%202020-22.pdf#page=1355"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation"
+      ],
+      "sources": [
+        "https://cse.umn.edu/bme/how-apply"
+      ]
+    },
+    "tuition": {
+      "amount": 17364,
+      "basis": "General nonresident graduate tuition per semester, 6–14 credits",
+      "year": "2026–27",
+      "url": "https://onestop.umn.edu/finances/costs/tuition"
+    },
+    "faculty": {
+      "name": "Victor Barocas",
+      "area": "tissue mechanics",
+      "url": "https://cse.umn.edu/bme/victor-barocas"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cse.umn.edu/college/career/job-search-resources"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.umn.edu/funding/current-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BMEN 5201",
+        "topic": "Biomechanics",
+        "url": "https://catalogs.umn.edu/sites/catalogs.umn.edu/files/2020-09/UMNTC%20Graduate%20Programs%202020-22.pdf#page=1355"
+      },
+      {
+        "code": "BMEN 5401",
+        "topic": "Biomedical imaging",
+        "url": "https://catalogs.umn.edu/sites/catalogs.umn.edu/files/2020-09/UMNTC%20Graduate%20Programs%202020-22.pdf#page=1355"
+      }
+    ]
+  },
+  {
+    "school": "virginia",
+    "rank": 25,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The research degree pairs at least 24 graded course credits with six thesis credits.",
+    "url": "https://engineering.virginia.edu/department/biomedical-engineering/academics/bme-graduate-programs",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Physiology"
+    ],
+    "courseSources": [
+      "https://registrar.virginia.edu/course-renumbering-crosswalk-z"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent",
+        "Transcript"
+      ],
+      "sources": [
+        "https://engineering.virginia.edu/department/biomedical-engineering/apply/apply-bme",
+        "https://engineering.virginia.edu/sites/default/files/_common/offices/Deans%20Office/ENG_GRA_003_Admissions.pdf#page=3"
+      ]
+    },
+    "tuition": {
+      "amount": 35868,
+      "basis": "Nonresident engineering master’s tuition per academic year",
+      "year": "2026–27",
+      "url": "https://uvafinance.virginia.edu/resources/2026-27-tuition-and-fee-rates"
+    },
+    "faculty": {
+      "name": "Silvia Blemker",
+      "area": "musculoskeletal biomechanics",
+      "url": "https://engineering.virginia.edu/faculty/silvia-salinas-blemker"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://engineering.virginia.edu/offices-programs/center-engineering-career-development/students/job-and-internship-search"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission/cost-and-aid",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BME 7782",
+        "topic": "Biomedical imaging",
+        "url": "https://registrar.virginia.edu/course-renumbering-crosswalk-z"
+      },
+      {
+        "code": "BME 8730",
+        "topic": "Ultrasound imaging",
+        "url": "https://registrar.virginia.edu/course-renumbering-crosswalk-z"
+      }
+    ]
+  },
+  {
+    "school": "maryland",
+    "rank": 29,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Bioengineering",
+    "mode": "campus",
+    "plan": "This 30-credit research degree requires a defined project and a thesis, including six credits of thesis research.",
+    "url": "https://academiccatalog.umd.edu/graduate/programs/bioengineering-bioe/bioengineering-ms/",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Medical device design"
+    ],
+    "courseSources": [
+      "https://academiccatalog.umd.edu/graduate/programs/bioengineering-bioe/bioengineering-ms/",
+      "https://academiccatalog.umd.edu/graduate/courses/bioe/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://bioe.umd.edu/graduate/prospective-students/admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 1916,
+      "basis": "Nonresident tuition per credit",
+      "year": "2026–27",
+      "url": "https://billpay.umd.edu/GraduateTuition"
+    },
+    "faculty": {
+      "name": "Yu Chen",
+      "area": "biomedical optics",
+      "url": "https://blog.umd.edu/biophotonics/dr-yu-chen/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.umd.edu/who-we-help/students/masters-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://careers.umd.edu/explore-careers/pursuing-graduate-degree/affording-graduate-school",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOE 612",
+        "topic": "Physiology",
+        "url": "https://academiccatalog.umd.edu/graduate/programs/bioengineering-bioe/bioengineering-ms/"
+      },
+      {
+        "code": "BIOE 654",
+        "topic": "Physiology",
+        "url": "https://academiccatalog.umd.edu/graduate/courses/bioe/"
+      }
+    ]
+  },
+  {
+    "school": "pitt",
+    "rank": 29,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Medical Product Engineering",
+    "mode": "campus",
+    "plan": "A three-semester design sequence connects clinical needs, product development and evaluation of a prototype.",
+    "url": "https://catalog.upp.pitt.edu/preview_program.php?catoid=242&poid=79697&returnto=27782",
+    "topics": [
+      "Medical device design",
+      "Biomechanics",
+      "Biomedical imaging"
+    ],
+    "courseSources": [
+      "https://catalog.upp.pitt.edu/preview_program.php?catoid=242&poid=79697&returnto=27782",
+      "https://engineering.pitt.edu/departments/bioengineering/programs/graduate/graduate-tracks/",
+      "https://engineering.pitt.edu/contentassets/a6140b28e10b440f8e4b51670d184dab/rba12-pitt_bioeng_gr_handbook_v09172025.pdf#page=26"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Three recommendations",
+        "GRE optional",
+        "English proficiency and exemptions",
+        "Minimum GPA of 3.0"
+      ],
+      "sources": [
+        "https://www.engineering.pitt.edu/departments/bioengineering/programs/graduate/admissions/graduate-admissions/",
+        "https://www.engineering.pitt.edu/subsites/centers/cmi/students/overview/",
+        "https://www.engr.pitt.edu/graduate/graduate-admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 54002,
+      "basis": "Nonresident engineering tuition for two full-time terms",
+      "year": "2026–27",
+      "url": "https://www.tuition.pitt.edu/graduate/tuition/swanson-school-engineering"
+    },
+    "faculty": {
+      "name": "Alicia Koontz",
+      "area": "rehabilitation biomechanics",
+      "url": "https://www.shrs.pitt.edu/person/alicia-koontz/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.gradstudies.pitt.edu/career-planning-roadmap-masters-students"
+    },
+    "funding": {
+      "note": "Swanson lists fellowships, assistantships and external awards. Applicants can indicate interest in funding through EngineeringCAS.",
+      "url": "https://engineering.pitt.edu/academics/graduateadmissions/admissions/financial-aid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BIOENG 2150",
+        "topic": "Medical product ideation",
+        "url": "https://engineering.pitt.edu/contentassets/a6140b28e10b440f8e4b51670d184dab/rba12-pitt_bioeng_gr_handbook_v09172025.pdf#page=26"
+      },
+      {
+        "code": "BIOENG 2151",
+        "topic": "Medical product development",
+        "url": "https://engineering.pitt.edu/contentassets/a6140b28e10b440f8e4b51670d184dab/rba12-pitt_bioeng_gr_handbook_v09172025.pdf#page=26"
+      },
+      {
+        "code": "BIOENG 2170",
+        "topic": "Clinical bioengineering",
+        "url": "https://engineering.pitt.edu/contentassets/a6140b28e10b440f8e4b51670d184dab/rba12-pitt_bioeng_gr_handbook_v09172025.pdf#page=26"
+      }
+    ]
+  },
+  {
+    "school": "yale",
+    "rank": 29,
+    "basis": "BioE",
+    "tied": true,
+    "degree": "MS in Biomedical Engineering",
+    "mode": "campus",
+    "plan": "The terminal MS is course-based. Students may explore faculty research, and a thesis is outside the degree plan.",
+    "url": "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study",
+    "topics": [
+      "Biomechanics",
+      "Biomedical imaging",
+      "Biomaterials"
+    ],
+    "courseSources": [
+      "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study"
+    ],
+    "admission": {
+      "items": [
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent",
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://gsas.yale.edu/programs-of-study/biomedical-engineering",
+        "https://gsas.yale.edu/admissions/phdmasters-application-process"
+      ]
+    },
+    "tuition": {
+      "amount": 26200,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://catalog.yale.edu/gsas/financing/tuition-fees/"
+    },
+    "faculty": {
+      "name": "James Duncan",
+      "area": "medical image analysis",
+      "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/james-s-duncan"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ocs.yale.edu/channels/career-fairs-networking-events/"
+    },
+    "funding": {
+      "note": "Yale GSAS generally expects master’s students to finance their studies. Any tuition fellowship depends on the individual program.",
+      "url": "https://gsas.yale.edu/graduate-financial-support-fellowships/funding-masters-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063",
+        "SCH-060"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BENG 5849",
+        "topic": "Biomedical data analysis",
+        "url": "https://engineering.yale.edu/application/files/7917/6011/4649/Yale_BME_MS_Program_AY26-27_Admissions.pdf#page=3"
+      }
+    ]
+  }
+]

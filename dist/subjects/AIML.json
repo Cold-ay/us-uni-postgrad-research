@@ -1,0 +1,2045 @@
+[
+  {
+    "school": "cmu",
+    "rank": 1,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Machine Learning",
+    "mode": "deadline",
+    "plan": "The standard master’s includes six core courses, three electives and a practicum. A prepared student can finish in three semesters.",
+    "url": "https://ml.cmu.edu/academics/primary-ms-machine-learning-masters",
+    "topics": [
+      "Probabilistic graphical models",
+      "Machine learning in practice",
+      "Optimization for machine learning",
+      "Deep learning systems"
+    ],
+    "courseSources": [
+      "https://ml.cmu.edu/academics/machine-learning-masters-curriculum"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Three recommendations",
+        "GRE optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.cs.cmu.edu/education/graduate-admissions",
+        "https://ml.cmu.edu/academics/primary-ms-machine-learning-masters"
+      ]
+    },
+    "tuition": {
+      "amount": 31100,
+      "basis": "Tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://ml.cmu.edu/academics/ms-finance"
+    },
+    "faculty": {
+      "name": "Aarti Singh",
+      "area": "machine learning for decision-making",
+      "url": "https://www.cmu.edu/news/experts/aarti.singh"
+    },
+    "internship": {
+      "note": "The required practicum can be an ML internship or a research project. An employer placement is not required to complete it.",
+      "url": "https://ml.cmu.edu/academics/primary-ms-machine-learning-masters"
+    },
+    "funding": {
+      "note": "The ML department provides no financial support for this MS. Its finance page lists external fellowship resources.",
+      "url": "https://ml.cmu.edu/academics/ms-finance",
+      "awards": []
+    },
+    "dossier": "cmu-msml",
+    "courses": [
+      {
+        "code": "10-708",
+        "topic": "Probabilistic graphical models",
+        "url": "https://ml.cmu.edu/academics/machine-learning-masters-curriculum"
+      },
+      {
+        "code": "10-718",
+        "topic": "Machine learning in practice",
+        "url": "https://ml.cmu.edu/academics/machine-learning-masters-curriculum"
+      },
+      {
+        "code": "10-725",
+        "topic": "Optimization for machine learning",
+        "url": "https://ml.cmu.edu/academics/machine-learning-masters-curriculum"
+      }
+    ]
+  },
+  {
+    "school": "mit",
+    "rank": 2,
+    "basis": "AI",
+    "tied": false,
+    "degree": "EECS MEng · MIT undergraduate pathway",
+    "mode": "internal",
+    "plan": "External applicants seek doctoral admission. The MEng is an internal route, while EECS graduate teaching includes AI and machine learning.",
+    "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/",
+    "topics": [
+      "Robotics",
+      "Machine learning",
+      "Natural language processing"
+    ],
+    "courseSources": [
+      "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/",
+      "https://groups.csail.mit.edu/medg/training/Masters.html"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+    },
+    "faculty": {
+      "name": "Phillip Isola",
+      "area": "computer vision and machine learning",
+      "url": "https://ilpstex.mit.edu/en/content/faculty-profiles/phillip-john-isola"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://capd.mit.edu/channels/find-a-job-or-internship/"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://sfs.mit.edu/graduate-students/funding-and-aid/graduate-funding-and-aid/",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "6.3952",
+        "topic": "AI and society",
+        "url": "https://catalog.mit.edu/degree-charts/master-computation-cognition-course-6-9p/"
+      }
+    ]
+  },
+  {
+    "school": "stanford",
+    "rank": 3,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Computer Science · Artificial Intelligence",
+    "mode": "deadline",
+    "plan": "The AI specialization adds depth courses in learning and reasoning to the MS in computer science.",
+    "url": "https://www.cs.stanford.edu/masters-specializations",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Natural language processing"
+    ],
+    "courseSources": [
+      "https://www.cs.stanford.edu/masters-specializations"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Deadline: 8 December 2026"
+      ],
+      "sources": [
+        "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
+        "https://www.cs.stanford.edu/admissions/graduate-application-checklists"
+      ]
+    },
+    "tuition": {
+      "amount": 23239,
+      "basis": "Engineering tuition per quarter, 11–18 units",
+      "year": "2026–27",
+      "url": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+    },
+    "faculty": {
+      "name": "Fei-Fei Li",
+      "area": "computer vision",
+      "url": "https://fsi.stanford.edu/people/fei-fei-li"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careered.stanford.edu/new-students-how-connect-careered"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://financialaid.stanford.edu/grad/aid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-002",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CS 224N",
+        "topic": "Natural language processing",
+        "url": "https://bulletin.stanford.edu/programs/graduate/computer-science/master-of-science"
+      },
+      {
+        "code": "CS 224W",
+        "topic": "Graph machine learning",
+        "url": "https://bulletin.stanford.edu/programs/graduate/computer-science/master-of-science"
+      }
+    ]
+  },
+  {
+    "school": "berkeley",
+    "rank": 4,
+    "basis": "AI",
+    "tied": false,
+    "degree": "Master of Artificial Intelligence and Machine Learning",
+    "mode": "campus",
+    "plan": "The two-semester, in-person professional program covers probability, statistical inference, machine learning and AI ethics.",
+    "url": "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning",
+    "topics": [
+      "Machine learning",
+      "Probabilistic models",
+      "AI ethics"
+    ],
+    "courseSources": [
+      "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning/apply",
+        "https://grad.berkeley.edu/admissions/application-process/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 84004,
+      "basis": "Estimated program tuition and fees",
+      "year": "Program estimate",
+      "url": "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning/faq"
+    },
+    "faculty": {
+      "name": "Sergey Levine",
+      "area": "machine learning and robotics",
+      "url": "https://vcresearch.berkeley.edu/faculty/sergey-levine"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.career.berkeley.edu/grad-students-postdocs/grad-student-services/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.berkeley.edu/financial/options-for-financial-support/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMPSCI 289A",
+        "topic": "Machine learning",
+        "url": "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning/curriculum"
+      }
+    ]
+  },
+  {
+    "school": "gatech",
+    "rank": 5,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Computer Science · Machine Learning",
+    "mode": "campus",
+    "plan": "Choose the machine learning specialization within the campus MS. The degree allows course, project and thesis options.",
+    "url": "https://catalog.gatech.edu/programs/computer-science-ms/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://catalog.gatech.edu/programs/computer-science-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Programming preparation"
+      ],
+      "sources": [
+        "https://www.cc.gatech.edu/ms-computer-science-admissions-faq"
+      ]
+    },
+    "tuition": {
+      "amount": 16540,
+      "basis": "Standard out-of-country graduate tuition per semester, 12+ credits",
+      "year": "Fall 2026",
+      "url": "https://bursar.gatech.edu/student/tuition/su27/su27_totals.pdf"
+    },
+    "faculty": {
+      "name": "Dhruv Batra",
+      "area": "computer vision and machine learning",
+      "url": "https://peopletech.gatech.edu/people/dhruv-batra"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://grad.gatech.edu/sites/default/files/documents/Career_Roadmap_MS.pdf#page=1"
+    },
+    "funding": {
+      "note": "Georgia Tech lists Institute fellowships and external awards. Each sponsor sets its own field and eligibility criteria.",
+      "url": "https://grad.gatech.edu/graduate-student-fellowships-and-funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CS 6515",
+        "topic": "Algorithms",
+        "url": "https://catalog.gatech.edu/programs/computer-science-ms/"
+      },
+      {
+        "code": "CS 7641",
+        "topic": "Machine learning",
+        "url": "https://catalog.gatech.edu/programs/computer-science-ms/"
+      }
+    ]
+  },
+  {
+    "school": "illinois",
+    "rank": 6,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Computer Science · AI graduate track",
+    "mode": "campus",
+    "plan": "The graduate AI track groups courses into breadth and specialized study. The track can be completed within an eligible CS master's degree.",
+    "url": "https://siebelschool.illinois.edu/academics/graduate/tracks",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Natural language processing"
+    ],
+    "courseSources": [
+      "https://siebelschool.illinois.edu/academics/graduate/tracks"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://siebelschool.illinois.edu/admissions/graduate/application-checklist"
+      ]
+    },
+    "tuition": {
+      "amount": 40444,
+      "basis": "Grainger nonresident annual tuition at full load",
+      "year": "2026–27",
+      "url": "https://www.registrar.illinois.edu/g-tuition-rates-2627/"
+    },
+    "faculty": {
+      "name": "Hao Peng",
+      "area": "natural language processing",
+      "url": "https://siebelschool.illinois.edu/about/people/all-faculty/haopeng"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ecs.grainger.illinois.edu/student-resources/job-search/job-board"
+    },
+    "funding": {
+      "note": "Grainger lists research and teaching assistantships. Eligibility and tuition waivers depend on the appointment.",
+      "url": "https://grainger.illinois.edu/academics/graduate/funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CS 598",
+        "topic": "Deep learning",
+        "url": "https://siebelschool.illinois.edu/academics/graduate/tracks"
+      }
+    ]
+  },
+  {
+    "school": "texas",
+    "rank": 7,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Artificial Intelligence · online",
+    "mode": "online",
+    "plan": "The online 30-hour degree includes three required hours and 27 elective hours. Options include reasoning under uncertainty and machine learning.",
+    "url": "https://cdso.utexas.edu/msai",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://cdso.utexas.edu/msai"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://cdso.utexas.edu/sites/default/files/2025-01/MSAI_Application_Guide.pdf#page=8"
+      ]
+    },
+    "tuition": {
+      "amount": 10000,
+      "basis": "Total online program tuition, fees extra",
+      "year": "Published program rate",
+      "url": "https://cdso.utexas.edu/"
+    },
+    "faculty": {
+      "name": "Raymond Mooney",
+      "area": "machine learning and language",
+      "url": "https://www.cs.utexas.edu/~mooney/"
+    },
+    "internship": {
+      "note": "Online study. An employer placement or access to US-based internships is unverified.",
+      "url": "https://graduate.utexas.edu/grad-life/career"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://cdso.utexas.edu/msai",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "A I 380E",
+        "topic": "AI ethics",
+        "url": "https://catalog.utexas.edu/search/?P=A+I+380E"
+      }
+    ]
+  },
+  {
+    "school": "cornell",
+    "rank": 8,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Artificial Intelligence · hybrid",
+    "mode": "hybrid",
+    "plan": "Most of the 21-month degree is online. Three campus intensives support a capstone. The first cohort begins in Fall 2027.",
+    "url": "https://bowers.cornell.edu/online-ai-master-programs",
+    "topics": [
+      "Human–AI interaction",
+      "AI ethics and governance",
+      "Deep learning",
+      "Artificial intelligence foundations"
+    ],
+    "courseSources": [
+      "https://bowers.cornell.edu/online-ai-master-programs"
+    ],
+    "admission": {
+      "items": [
+        "Quantitative or computing bachelor’s degree",
+        "Programming preparation",
+        "Typical undergraduate GPA of 3.0; holistic review",
+        "GRE scores are not accepted",
+        "English proficiency and exemptions",
+        "Priority review February 1; final deadline April 1, 2027"
+      ],
+      "sources": [
+        "https://bowers.cornell.edu/online-ai-master-programs"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "Fall 2027 tuition has not been verified for this new degree",
+      "year": "",
+      "url": "https://bowers.cornell.edu/online-ai-master-programs"
+    },
+    "faculty": {
+      "name": "Kilian Weinberger",
+      "area": "machine learning",
+      "url": "https://bowers.cornell.edu/online-ai-master-programs"
+    },
+    "internship": {
+      "note": "The capstone may draw on work for a current employer, independent work or faculty research. The program does not publish an internship placement rate here.",
+      "url": "https://bowers.cornell.edu/online-ai-master-programs"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://gradschool.cornell.edu/financial-support/",
+      "awards": []
+    }
+  },
+  {
+    "school": "washington",
+    "rank": 9,
+    "basis": "AI",
+    "tied": false,
+    "degree": "Professional Master's Program in CSE · AI coursework",
+    "mode": "local",
+    "plan": "The Seattle part-time degree serves working professionals. AI and ML course offerings vary by quarter and the route has visa restrictions.",
+    "url": "https://www.cs.washington.edu/academics/graduate/pmp/admissions/how-apply/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://www.cs.washington.edu/academics/graduate/pmp/admissions/how-apply/"
+    ],
+    "admission": {
+      "items": [
+        "Bachelor’s degree or equivalent",
+        "Statement of purpose",
+        "Transcript",
+        "Recommendations",
+        "Résumé or CV",
+        "Applicants must live and work in the Seattle area"
+      ],
+      "sources": [
+        "https://www.cs.washington.edu/academics/graduate/pmp/admissions/",
+        "https://www.cs.washington.edu/academics/graduate/pmp/admissions/how-apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 17130,
+      "basis": "PMP instructional fees for a typical 15-credit year",
+      "year": "2026–27",
+      "url": "https://www.cs.washington.edu/academics/graduate/pmp/program-overview/pmp-costs-fees/"
+    },
+    "faculty": {
+      "name": "Ali Farhadi",
+      "area": "computer vision",
+      "url": "https://homes.cs.washington.edu/~ali/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.engr.washington.edu/current/student-programs-support/career-center"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.washington.edu/financialaid/graduate-professional-aid/graduate-and-professional-grants/",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "CSE P 546",
+        "topic": "Machine learning",
+        "url": "https://www.cs.washington.edu/academics/graduate/pmp/courses-colloqia/pmp-current-courses/"
+      }
+    ]
+  },
+  {
+    "school": "ucsd",
+    "rank": 10,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Computer Science and Engineering · AI coursework",
+    "mode": "campus",
+    "plan": "Build depth in a CSE technical area alongside breadth and research or coursework requirements.",
+    "url": "https://cse.ucsd.edu/graduate/degree-programs/ms-program",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://cse.ucsd.edu/graduate/degree-programs/ms-program",
+      "https://cse.ucsd.edu/graduate/historical-data-course-descriptions-and-recommended-preparation"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Statement of purpose",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://cse.ucsd.edu/graduate/cse-graduate-application-checklist",
+        "https://grad.ucsd.edu/admissions/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 38087.17,
+      "basis": "Nonresident annual graduate registration charges",
+      "year": "2026–27",
+      "url": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+    },
+    "faculty": {
+      "name": "Zhuowen Tu",
+      "area": "computer vision",
+      "url": "https://pages.ucsd.edu/~ztu/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://gradcareers.ucsd.edu/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://jacobs.ucsd.edu/admissions/graduate-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CSE259C",
+        "topic": "Machine learning seminar",
+        "url": "https://cse.ucsd.edu/graduate/courses/graduate-course-listing"
+      }
+    ]
+  },
+  {
+    "school": "michigan",
+    "rank": 11,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MEng in Artificial Intelligence Engineering · IOE",
+    "mode": "campus",
+    "plan": "This professional AI engineering plan combines machine learning with industrial and operations engineering applications.",
+    "url": "https://ioe.engin.umich.edu/graduate/masters-programs/ai-engineering-ioe-meng/ai-engineering-meng-degree-requirements/",
+    "topics": [
+      "Machine learning",
+      "Reinforcement learning",
+      "Optimization"
+    ],
+    "courseSources": [
+      "https://ioe.engin.umich.edu/graduate/masters-programs/ai-engineering-ioe-meng/ai-engineering-meng-degree-requirements/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent",
+        "Three recommendations"
+      ],
+      "sources": [
+        "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/required-application-materials/"
+      ]
+    },
+    "tuition": {
+      "amount": 34019,
+      "basis": "Engineering graduate nonresident tuition per full term",
+      "year": "2026–27",
+      "url": "https://ro.umich.edu/tuition-residency/tuition-fees/2026-2027/graduate/full-term/college-engineering-graduate-full-term"
+    },
+    "faculty": {
+      "name": "Joyce Chai",
+      "area": "natural language processing",
+      "url": "https://midas.umich.edu/directory/joyce-chai/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://career.engin.umich.edu/graduate-school/"
+    },
+    "funding": {
+      "note": "Michigan Engineering has limited master’s funding. Ask the admitting department about fellowships and graduate student appointments.",
+      "url": "https://scholarships.engin.umich.edu/masters-students/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "IOE 568",
+        "topic": "Statistical learning for quality engineering",
+        "url": "https://ioe.engin.umich.edu/graduate/masters-programs/ai-engineering-ioe-meng/ai-engineering-meng-degree-requirements/"
+      }
+    ]
+  },
+  {
+    "school": "ucla",
+    "rank": 12,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Computer Science · AI coursework",
+    "mode": "campus",
+    "plan": "Use graduate CS electives for AI research interests and follow the department's thesis or capstone rules.",
+    "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-computer-science-7-2-2-2-2-2-2-2-2-2/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Natural language processing"
+    ],
+    "courseSources": [
+      "https://www.mae.ucla.edu/graduate-programs-and-preliminary-exams/"
+    ],
+    "admission": {
+      "items": [
+        "Statement of purpose",
+        "Personal statement",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Transcript",
+        "Recommendations",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://www.cs.ucla.edu/graduate-requirements/",
+        "https://grad.ucla.edu/admissions/research-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 38232.76,
+      "basis": "Nonresident academic master’s tuition and fees, continuing student annual reference",
+      "year": "2026–27",
+      "url": "https://sa.ucla.edu/RO/Fees/Public/public-fees"
+    },
+    "faculty": {
+      "name": "Kai-Wei Chang",
+      "area": "natural language processing",
+      "url": "https://samueli.ucla.edu/people/kai-wei-chang/"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.ucla.edu/resources/category/finding-opportunities-masters/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.ucla.edu/asis/stusup/gradsupport.pdf#page=4",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ECE 246",
+        "topic": "Machine learning",
+        "url": "https://www.mae.ucla.edu/graduate-programs-and-preliminary-exams/"
+      }
+    ]
+  },
+  {
+    "school": "columbia",
+    "rank": 13,
+    "basis": "AI",
+    "tied": true,
+    "degree": "MS in Artificial Intelligence",
+    "mode": "campus",
+    "plan": "Combine a common AI core with an approved area of concentration and advanced electives.",
+    "url": "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/engineering/graduate-programs/ms-in-ai/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/engineering/graduate-programs/ms-in-ai/",
+      "https://www.cs.columbia.edu/education/ms/topics-courses/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Bachelor’s degree or equivalent",
+        "Three recommendations",
+        "Personal statement",
+        "Résumé or CV",
+        "GRE optional",
+        "Application fee of $85",
+        "English proficiency and exemptions",
+        "Interview may be requested"
+      ],
+      "sources": [
+        "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      ]
+    },
+    "tuition": {
+      "amount": 2822,
+      "basis": "Engineering graduate tuition per point, fees extra",
+      "year": "2026–27",
+      "url": "https://sfs.columbia.edu/content/graduate-engineering-cost-attendance"
+    },
+    "faculty": {
+      "name": "Carl Vondrick",
+      "area": "computer vision",
+      "url": "https://www.cs.columbia.edu/~vondrick/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.engineering.columbia.edu/graduate-careers/students/handshake-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMS W4776",
+        "topic": "Neural networks and deep learning",
+        "url": "https://www.engineering.columbia.edu/sites/default/files/2026-07/MSAI_2026%20%281%29.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "school": "princeton",
+    "rank": 13,
+    "basis": "AI",
+    "tied": true,
+    "degree": "MSE or MEng in Computer Science · AI breadth",
+    "mode": "closed",
+    "plan": "AI is one of three graduate breadth areas alongside systems and theory. The department suspended master's admissions for Fall 2027.",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://www.cs.princeton.edu/grad/masters-degree-requirements"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+    },
+    "faculty": {
+      "name": "Jia Deng",
+      "area": "computer vision",
+      "url": "https://engineering.princeton.edu/faculty/jia-deng"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://careerdevelopment.princeton.edu/graduate-students/meet-employers"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://gradschool.princeton.edu/financial-support/financial-support-model/master%E2%80%99s-degree-funding",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "COS 584",
+        "topic": "Natural language processing",
+        "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+      }
+    ]
+  },
+  {
+    "school": "penn",
+    "rank": 15,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MSE in Data Science and Artificial Intelligence",
+    "mode": "campus",
+    "plan": "The first on-campus cohort starts in Fall 2027. Statistics and algorithms underpin electives in databases, language technology and trustworthy AI.",
+    "url": "https://almanac.upenn.edu/articles/penn-engineering-launches-master-of-science-in-data-science-artificial-intelligence-degree-program",
+    "topics": [
+      "Linear algebra",
+      "Statistics for data science",
+      "Machine learning",
+      "Algorithms"
+    ],
+    "courseSources": [
+      "https://dsai.engineering.upenn.edu/curriculum/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Two recommendations",
+        "GRE optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 8825,
+      "basis": "Tuition per course unit",
+      "year": "2026–27",
+      "url": "https://srfs.upenn.edu/costs-budgeting/seas"
+    },
+    "faculty": {
+      "name": "Susan Davidson",
+      "area": "scientific data management",
+      "url": "https://db.cis.upenn.edu/"
+    },
+    "internship": {
+      "note": "Penn has a dedicated career office for engineering master’s students. A program-level internship placement rate has not been verified.",
+      "url": "https://careerservices.upenn.edu/channels/masters/"
+    },
+    "funding": {
+      "note": "The Penn Engineering Graduate Scholarship considers US citizens and permanent residents automatically. Departmental teaching or lab positions may also be available.",
+      "url": "https://gradadm.engineering.upenn.edu/funding-your-education/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-156"
+      ]
+    },
+    "dossier": "penn-ds",
+    "courses": [
+      {
+        "code": "CIS 5150",
+        "topic": "Linear algebra",
+        "url": "https://dsai.engineering.upenn.edu/curriculum/"
+      },
+      {
+        "code": "ESE 5420",
+        "topic": "Statistics for data science",
+        "url": "https://dsai.engineering.upenn.edu/curriculum/"
+      },
+      {
+        "code": "CIS 5200",
+        "topic": "Machine learning",
+        "url": "https://dsai.engineering.upenn.edu/curriculum/"
+      }
+    ]
+  },
+  {
+    "school": "maryland",
+    "rank": 16,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Artificial Intelligence",
+    "mode": "campus",
+    "plan": "The 30-credit plan includes probability, data science, machine learning and computing systems, with choices such as computer vision.",
+    "url": "https://academiccatalog.umd.edu/graduate/programs/artificial-intelligence-msai/artificial-intelligence-ms/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://academiccatalog.umd.edu/graduate/programs/artificial-intelligence-msai/artificial-intelligence-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Programming preparation"
+      ],
+      "sources": [
+        "https://academiccatalog.umd.edu/graduate/programs/artificial-intelligence-msai/"
+      ]
+    },
+    "tuition": {
+      "amount": 44840,
+      "basis": "Estimated tuition for ten Science Academy courses",
+      "year": "2026–27",
+      "url": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees"
+    },
+    "faculty": {
+      "name": "Tom Goldstein",
+      "area": "optimization and machine learning",
+      "url": "https://www.cs.umd.edu/people/tomg"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.umd.edu/who-we-help/students/masters-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://careers.umd.edu/explore-careers/pursuing-graduate-degree/affording-graduate-school",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "MSAI640",
+        "topic": "Computer vision",
+        "url": "https://academiccatalog.umd.edu/graduate/programs/artificial-intelligence-msai/artificial-intelligence-ms/"
+      }
+    ]
+  },
+  {
+    "school": "nyu",
+    "rank": 17,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MS in Computer Science · AI concentration",
+    "mode": "campus",
+    "plan": "The Courant program offers an AI concentration built on the graduate CS foundations.",
+    "url": "https://cs.nyu.edu/dynamic/masters/prospective-overview/masters-in-computer-science-mscs/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Natural language processing"
+    ],
+    "courseSources": [
+      "https://cs.nyu.edu/dynamic/masters/prospective-overview/masters-in-computer-science-mscs/"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Programming preparation"
+      ],
+      "sources": [
+        "https://cs.nyu.edu/dynamic/masters/prospective-overview/masters-program-admissions-faqs/"
+      ]
+    },
+    "tuition": {
+      "amount": 2426,
+      "basis": "Courant GSAS tuition per point",
+      "year": "2026–27",
+      "url": "https://www.nyu.edu/content/dam/nyu/bursar/documents/2026-2027%20Tuition%20and%20Fees.pdf"
+    },
+    "faculty": {
+      "name": "Pratyusha Sharma",
+      "area": "machine learning and language",
+      "url": "https://cds.nyu.edu/team/4917/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://wasserman.nyu.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://bulletins.nyu.edu/graduate/arts-science/cost-attendance/financial-aid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CSCI-GA.2572",
+        "topic": "Deep learning",
+        "url": "https://cs.nyu.edu/dynamic/masters/prospective-overview/masters-in-computer-science-mscs/"
+      }
+    ]
+  },
+  {
+    "school": "harvard",
+    "rank": 18,
+    "basis": "AI",
+    "tied": true,
+    "degree": "ALM in Data Science and Artificial Intelligence · Extension",
+    "mode": "hybrid",
+    "plan": "The Extension School degree includes 12 courses, an on-campus component and a capstone. Admission begins by completing designated courses.",
+    "url": "https://extension.harvard.edu/academics/programs/data-science-graduate-program/data-science-degree-requirements/",
+    "topics": [
+      "Machine learning",
+      "Predictive modeling",
+      "AI ethics"
+    ],
+    "courseSources": [
+      "https://coursebrowser.dce.harvard.edu/program/data-science-masters-degree-program/",
+      "https://extension.harvard.edu/academics/programs/data-science-graduate-program/data-science-degree-requirements/"
+    ],
+    "admission": {
+      "items": [
+        "Admission through designated courses"
+      ],
+      "sources": [
+        "https://extension.harvard.edu/academics/programs/data-science-graduate-program/data-science-degree-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 3580,
+      "basis": "Extension graduate tuition per course",
+      "year": "2026–27",
+      "url": "https://extension.harvard.edu/academics/programs/data-science-graduate-program/"
+    },
+    "faculty": {
+      "name": "Sham Kakade",
+      "area": "statistical machine learning",
+      "url": "https://sham.seas.harvard.edu/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://extension.harvard.edu/student-experience/career-services/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://extension.harvard.edu/paying-for-school/financial-aid/types-of-financial-aid-available/scholarships-and-grants/",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "CSCI 106",
+        "topic": "Statistical modeling",
+        "url": "https://extension.harvard.edu/academics/programs/data-science-artificial-intelligence-graduate-program/data-science-artificial-intelligence-degree-requirements/"
+      }
+    ]
+  },
+  {
+    "school": "umass",
+    "rank": 18,
+    "basis": "AI",
+    "tied": true,
+    "degree": "MS in Computer Science · AI concentration",
+    "mode": "campus",
+    "plan": "Students on the campus MS complete CS degree requirements and apply to add the AI concentration.",
+    "url": "https://www.cics.umass.edu/academics/academic-policies/graduate-programs-policies/ms-degree-requirements/ms-core-requirements/ai-concentration-requirements",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://www.cics.umass.edu/academics/academic-policies/graduate-programs-policies/ms-degree-requirements/ms-core-requirements/ai-concentration-requirements"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.cics.umass.edu/academics/ms-computer-science-campus/how-apply-ms-program-campus"
+      ]
+    },
+    "tuition": {
+      "amount": 35613,
+      "basis": "Nonresident graduate tuition for two nine-credit semesters",
+      "year": "2026–27",
+      "url": "https://www.umass.edu/bursar/tuition/graduate-tuition"
+    },
+    "faculty": {
+      "name": "Erik Learned-Miller",
+      "area": "computer vision",
+      "url": "https://www.cics.umass.edu/about/directory/erik-learned-miller"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.umass.edu/careers/jobs-internships/searching-jobs-internships"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.cics.umass.edu/academics/ms-computer-science-campus/ms-campus-tuition-and-fees",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMPSCI 589",
+        "topic": "Machine learning",
+        "url": "https://www.cics.umass.edu/academics/academic-policies/graduate-programs-policies/ms-degree-requirements/ms-core-requirements/ai-concentration-requirements"
+      },
+      {
+        "code": "COMPSCI 651",
+        "topic": "Optimization",
+        "url": "https://www.cics.umass.edu/academics/academic-policies/graduate-programs-policies/ms-degree-requirements/ms-core-requirements/ai-concentration-requirements"
+      }
+    ]
+  },
+  {
+    "school": "caltech",
+    "rank": 20,
+    "basis": "AI",
+    "tied": true,
+    "degree": "Computer Science · doctoral admission only",
+    "mode": "none",
+    "plan": "Caltech admits applicants who plan to pursue the doctorate. Graduate AI coursework is available within that route.",
+    "url": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/computer-science-cs/",
+    "topics": [
+      "Deep learning",
+      "Probabilistic models",
+      "Algorithms"
+    ],
+    "courseSources": [
+      "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/computer-science-cs/"
+    ],
+    "admission": {
+      "items": [],
+      "sources": [
+        "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/computer-science-cs/"
+      ]
+    },
+    "tuition": {
+      "amount": null,
+      "basis": "No external intake for this route",
+      "year": "",
+      "url": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/computer-science-cs/"
+    },
+    "faculty": {
+      "name": "Anima Anandkumar",
+      "area": "machine learning",
+      "url": "https://tensorlab.cms.caltech.edu/users/anima/CV.pdf#page=1"
+    },
+    "internship": {
+      "note": "No external master’s placement data for this route.",
+      "url": "https://career.caltech.edu/who-we-serve/grad-students"
+    },
+    "funding": {
+      "note": "External applicants have no ordinary funding application through this master’s route for Fall 2027.",
+      "url": "https://gradoffice.caltech.edu/financialsupport/external",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "CS 110",
+        "topic": "Causal inference",
+        "url": "https://www.catalog.caltech.edu/current/2026-27/department/CS/"
+      }
+    ]
+  },
+  {
+    "school": "purdue",
+    "rank": 20,
+    "basis": "AI",
+    "tied": true,
+    "degree": "MS in Computer Science · ML coursework",
+    "mode": "campus",
+    "plan": "The CS master's provides a general graduate plan. Students can build an ML focus with approved courses.",
+    "url": "https://www.cs.purdue.edu/graduate/curriculum/masters.html",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Natural language processing"
+    ],
+    "courseSources": [
+      "https://www.cs.purdue.edu/graduate/curriculum/masters.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.cs.purdue.edu/graduate/admission/steps.html"
+      ]
+    },
+    "tuition": {
+      "amount": 29918,
+      "basis": "Nonresident graduate tuition and fees, two full-time semesters",
+      "year": "2026–27",
+      "url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+    },
+    "faculty": {
+      "name": "Raymond Yeh",
+      "area": "computer vision and machine learning",
+      "url": "https://www.cs.purdue.edu/people/faculty/rayyeh.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/career-success/purdue-engineering-virtual-graduate-career-fair"
+    },
+    "funding": {
+      "note": "Purdue Engineering reports that funding is less common for thesis master’s students than for doctoral students and rare for non-thesis master’s students.",
+      "url": "https://engineering.purdue.edu/Engr/Academics/Graduate/GraduateSchools/CurrentGraduateStudents/funding-overview",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CS 55700",
+        "topic": "Reinforcement learning",
+        "url": "https://www.cs.purdue.edu/graduate/curriculum/masters.html"
+      },
+      {
+        "code": "CS 53200",
+        "topic": "Algorithms",
+        "url": "https://www.cs.purdue.edu/graduate/curriculum/masters.html"
+      }
+    ]
+  },
+  {
+    "school": "jhu",
+    "rank": 22,
+    "basis": "AI",
+    "tied": false,
+    "degree": "MSE in Computer Science · AI track",
+    "mode": "campus",
+    "plan": "The residential computer science AI track includes advanced work in machine learning, vision, language and robotics.",
+    "url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/ai-masters-track/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/ai-masters-track/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 68670,
+      "basis": "Residential engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+    },
+    "faculty": {
+      "name": "Benjamin Van Durme",
+      "area": "natural language processing",
+      "url": "https://engineering.jhu.edu/computer-science/faculty/benjamin-van-durme/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cdn.imagine.jhu.edu/wp-content/uploads/sites/113/2022/03/Graduate-Students.pdf#page=1"
+    },
+    "funding": {
+      "note": "Whiting departments award research and teaching assistantships individually. Eligibility and amounts vary by program.",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EN.601.637",
+        "topic": "Federated learning",
+        "url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/ai-masters-track/"
+      }
+    ]
+  },
+  {
+    "school": "wisconsin",
+    "rank": 15,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MS in Computer Sciences · Professional Program",
+    "mode": "campus",
+    "plan": "The professional MS allows graduate electives in artificial intelligence and other CS areas.",
+    "url": "https://guide.wisc.edu/graduate/computer-sciences/computer-sciences-ms/computer-sciences-professional-program-ms/computer-sciences-professional-program-ms_text.pdf#page=1",
+    "topics": [
+      "Optimization",
+      "Human–AI interaction",
+      "Machine learning"
+    ],
+    "courseSources": [
+      "https://guide.wisc.edu/graduate/computer-sciences/computer-sciences-ms/computer-sciences-professional-program-ms/computer-sciences-professional-program-ms_text.pdf#page=1",
+      "https://guide.wisc.edu/courses/comp_sci/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations"
+      ],
+      "sources": [
+        "https://www.cs.wisc.edu/grad/programs/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 1503.4,
+      "basis": "Nonresident tuition per credit",
+      "year": "Published program rate",
+      "url": "https://pdc.wisc.edu/degrees/computer-sciences-professional-program-ms/"
+    },
+    "faculty": {
+      "name": "Xiaojin Zhu",
+      "area": "machine learning",
+      "url": "https://vision.wisc.edu/staff/zhu-phd-xiaojin-jerry/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.wisc.edu/find-jobs-internships/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.cs.wisc.edu/grad/programs/funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CS 731",
+        "topic": "Artificial intelligence",
+        "url": "https://pages.cs.wisc.edu/~pubs/grad-guidebookOLD/"
+      }
+    ]
+  },
+  {
+    "school": "chicago",
+    "rank": 21,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MS in Applied Artificial Intelligence",
+    "mode": "campus",
+    "plan": "The nine-course degree spans three quarters and includes four common core courses before individualized advanced study.",
+    "url": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/applied-ai-curriculum/",
+    "topics": [
+      "Artificial intelligence foundations",
+      "Advanced AI architectures",
+      "AI innovation practicum"
+    ],
+    "courseSources": [
+      "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/applied-ai-curriculum/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/application-process/"
+      ]
+    },
+    "tuition": {
+      "amount": 67500,
+      "basis": "Projected tuition for the nine-course program",
+      "year": "2027–28 · projected",
+      "url": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/tuition-financial-aid/"
+    },
+    "faculty": {
+      "name": "Chenhao Tan",
+      "area": "natural language processing",
+      "url": "https://datascience.uchicago.edu/people/chenhao-tan/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://physicalsciences.uchicago.edu/current-students/career-services/career-resources/"
+    },
+    "funding": {
+      "note": "Applied AI lists competitive partial-tuition scholarships for top applicants.",
+      "url": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/tuition-financial-aid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    }
+  },
+  {
+    "school": "usc",
+    "rank": 21,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MS in Computer Science · Artificial Intelligence",
+    "mode": "campus",
+    "plan": "The 32-unit AI degree includes specified required courses and grouped electives in learning, language, vision and robotics.",
+    "url": "https://www.cs.usc.edu/academic-programs/masters/artificial-intelligence/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://www.cs.usc.edu/academic-programs/masters/artificial-intelligence/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "Bachelor’s degree or equivalent",
+        "Statement of purpose",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://viterbigradadmission.usc.edu/programs/masters/msprograms/computer-science/ms-computer-science-artificial-intelligence/",
+        "https://gradadm.usc.edu/prospective-international-students/how-to-apply-as-an-international-student/"
+      ]
+    },
+    "tuition": {
+      "amount": 2742,
+      "basis": "Engineering graduate tuition per unit",
+      "year": "2026–27",
+      "url": "https://arr.usc.edu/tuition-and-fees/"
+    },
+    "faculty": {
+      "name": "Yan Liu",
+      "area": "machine learning",
+      "url": "https://minghsiehece.usc.edu/directory/faculty/profile/?fname=Yan&lname=Liu"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.usc.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Viterbi lists competitive Dean’s Scholarships for master’s applicants. Use the scholarship consideration deadline on the degree page.",
+      "url": "https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CSCI 566",
+        "topic": "Deep learning",
+        "url": "https://www.cs.usc.edu/academic-programs/masters/artificial-intelligence/"
+      },
+      {
+        "code": "CSCI 567",
+        "topic": "Machine learning",
+        "url": "https://www.cs.usc.edu/academic-programs/masters/artificial-intelligence/"
+      }
+    ]
+  },
+  {
+    "school": "yale",
+    "rank": 21,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MS in Computer Science · AI coursework",
+    "mode": "campus",
+    "plan": "Graduate CS students can use approved AI and ML subjects within the departmental master's plan.",
+    "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/computer-science/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://catalog.yale.edu/gsas/degree-granting-departments-programs/computer-science/"
+    ],
+    "admission": {
+      "items": [
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://engineering.yale.edu/academic-study/departments/computer-science/graduate-study/master-science-program",
+        "https://gsas.yale.edu/admissions/phdmasters-application-process"
+      ]
+    },
+    "tuition": {
+      "amount": 26200,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://catalog.yale.edu/gsas/financing/tuition-fees/"
+    },
+    "faculty": {
+      "name": "Arman Cohan",
+      "area": "natural language processing",
+      "url": "https://wti.yale.edu/profile/arman-cohan"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ocs.yale.edu/channels/career-fairs-networking-events/"
+    },
+    "funding": {
+      "note": "Yale GSAS generally expects master’s students to finance their studies. Any tuition fellowship depends on the individual program.",
+      "url": "https://gsas.yale.edu/graduate-financial-support-fellowships/funding-masters-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CPSC 5700",
+        "topic": "Artificial intelligence",
+        "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/engineering-applied-science/"
+      }
+    ]
+  },
+  {
+    "school": "duke",
+    "rank": 25,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MEng in Artificial Intelligence for Product Innovation",
+    "mode": "campus",
+    "plan": "The professional program brings together AI modeling, product development and applied project work.",
+    "url": "https://prattprofessional.bulletins.duke.edu/pages/TyLbisFJi7sylLpEyFQk",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://prattprofessional.bulletins.duke.edu/pages/TyLbisFJi7sylLpEyFQk",
+      "https://cs.duke.edu/graduate-courses"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Programming preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://masters.pratt.duke.edu/apply/instructions/"
+      ]
+    },
+    "tuition": {
+      "amount": 82064,
+      "basis": "Program tuition for two semesters and summer",
+      "year": "2026–27",
+      "url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+    },
+    "faculty": {
+      "name": "Cynthia Rudin",
+      "area": "interpretable machine learning",
+      "url": "https://medschool.duke.edu/profile/cynthia-d-rudin"
+    },
+    "internship": {
+      "note": "Duke includes an internship course in the campus AI MEng tuition illustration. The employer placement rate is unverified.",
+      "url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://pratt.duke.edu/admissions/financial-support/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMPSCI 526",
+        "topic": "Machine learning",
+        "url": "https://cs.duke.edu/graduate-courses"
+      },
+      {
+        "code": "COMPSCI 527",
+        "topic": "Computer vision",
+        "url": "https://cs.duke.edu/graduate-courses"
+      }
+    ]
+  },
+  {
+    "school": "brown",
+    "rank": 27,
+    "basis": "CS",
+    "tied": true,
+    "degree": "ScM in Computer Science · AI/ML track",
+    "mode": "campus",
+    "plan": "The track pairs four core courses with four electives. The optional professional track adds an internship requirement.",
+    "url": "https://cs.brown.edu/degrees/masters/aiml-track/requirements/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://cs.brown.edu/degrees/masters/aiml-track/requirements/",
+      "https://cs.brown.edu/degrees/masters/aiml-track/curriculum/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Personal statement",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://cs.brown.edu/degrees/masters/faq/",
+        "https://masters.brown.edu/admissions/application-process"
+      ]
+    },
+    "tuition": {
+      "amount": 10977,
+      "basis": "CS master’s tuition per course",
+      "year": "2026–27",
+      "url": "https://sfs.brown.edu/tuition-and-fees/graduate"
+    },
+    "faculty": {
+      "name": "Pedro Felzenszwalb",
+      "area": "computer vision",
+      "url": "https://cs.brown.edu/people/pfelzens/"
+    },
+    "internship": {
+      "note": "The optional professional track includes an internship requirement. The standard AI/ML track has a different degree plan.",
+      "url": "https://cs.brown.edu/degrees/masters/aiml-track/requirements/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://cs.brown.edu/degrees/masters/faq/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CSCI 1420",
+        "topic": "Machine learning",
+        "url": "https://bulletin.brown.edu/graduate/concentrations/comp/comp.pdf#page=1"
+      },
+      {
+        "code": "CSCI 1430",
+        "topic": "Computer vision",
+        "url": "https://bulletin.brown.edu/graduate/concentrations/comp/comp.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "school": "northwestern",
+    "rank": 27,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MS in Computer Science · AI coursework",
+    "mode": "campus",
+    "plan": "Graduate CS study can focus on AI, knowledge representation, language understanding and planning.",
+    "url": "https://www.mccormick.northwestern.edu/computer-science/academics/graduate/masters/curriculum.html",
+    "topics": [
+      "Natural language processing",
+      "Algorithms",
+      "Knowledge representation"
+    ],
+    "courseSources": [
+      "https://www.mccormick.northwestern.edu/computer-science/academics/graduate/masters/curriculum.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://www.mccormick.northwestern.edu/computer-science/academics/graduate/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 23662,
+      "basis": "Full-time graduate school tuition per quarter",
+      "year": "2026–27",
+      "url": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html"
+    },
+    "faculty": {
+      "name": "Larry Birnbaum",
+      "area": "artificial intelligence and language",
+      "url": "https://news.northwestern.edu/for-journalists/faculty-experts/expert/larry-birnbaum"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://www.northwestern.edu/careers/jobs-internships/career-planning/career-planning-for-graduate-students.html"
+    },
+    "funding": {
+      "note": "Northwestern TGS provides no central funding for MS students. Some programs may have limited scholarship funds.",
+      "url": "https://www.tgs.northwestern.edu/funding/about-graduate-funding/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMP_SCI 449-0",
+        "topic": "Deep learning",
+        "url": "https://www.mccormick.northwestern.edu/computer-science/academics/courses/descriptions/449.html"
+      }
+    ]
+  },
+  {
+    "school": "rice",
+    "rank": 27,
+    "basis": "CS",
+    "tied": true,
+    "degree": "Master of Computer Science · AI coursework",
+    "mode": "campus",
+    "plan": "In the on-campus professional degree, students can build specialized study through approved courses including natural language processing.",
+    "url": "https://cs.rice.edu/academics/graduate-programs/master-computer-science",
+    "topics": [
+      "Machine learning",
+      "Natural language processing",
+      "Robotics"
+    ],
+    "courseSources": [
+      "https://cs.rice.edu/academics/graduate-programs/master-computer-science"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://compsci.rice.edu/academics/graduate-programs/admission/graduate-program-application"
+      ]
+    },
+    "tuition": {
+      "amount": 61440,
+      "basis": "Professional engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+    },
+    "faculty": {
+      "name": "Vicente Ordóñez-Román",
+      "area": "computer vision and language",
+      "url": "https://cs.rice.edu/~vo9/index.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://ccd.rice.edu/students/career-opportunities/internships-jobs"
+    },
+    "funding": {
+      "note": "The Owens Fellowship is restricted to current Rice engineering juniors or seniors entering a professional master’s.",
+      "url": "https://engineering.rice.edu/academics/student-awards-scholarships",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMP 552",
+        "topic": "Reinforcement learning",
+        "url": "https://ga.rice.edu/programs-study/departments-programs/engineering/computer-science/computer-science-mcs/computer-science-mcs.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "school": "uci",
+    "rank": 27,
+    "basis": "CS",
+    "tied": true,
+    "degree": "Master of Computer Science · AI coursework",
+    "mode": "campus",
+    "plan": "The professional MCS combines graduate computer science courses with a capstone and applied computing electives.",
+    "url": "https://mcs.ics.uci.edu/curriculum/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Algorithms"
+    ],
+    "courseSources": [
+      "https://mcs.ics.uci.edu/curriculum/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://mcs.ics.uci.edu/how-to-apply/",
+        "https://grad.uci.edu/uc-irvine-graduate-policies-and-procedures/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 43000,
+      "basis": "Professional MCS program fee, campus charges extra",
+      "year": "Published program rate",
+      "url": "https://cs.ics.uci.edu/graduate-computer-science-programs/professional-master-of-computer-science/"
+    },
+    "faculty": {
+      "name": "Xiaohui Xie",
+      "area": "machine learning",
+      "url": "https://ics.uci.edu/~xhx/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.uci.edu/graduate-student-services/"
+    },
+    "funding": {
+      "note": "UC Irvine identifies university and external fellowships for international students. Check the sponsor’s eligibility rules.",
+      "url": "https://grad.uci.edu/helparticles/international-students-and-fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMPSCI 273P",
+        "topic": "Machine learning and data mining",
+        "url": "https://mcs.ics.uci.edu/curriculum/"
+      }
+    ]
+  },
+  {
+    "school": "ucsb",
+    "rank": 27,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MS in Computer Science · ML coursework",
+    "mode": "campus",
+    "plan": "The 42-unit MS combines upper-division or graduate coursework with a seminar requirement and an adviser-approved plan.",
+    "url": "https://cs.ucsb.edu/education/graduate/masters-degree",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://cs.ucsb.edu/education/graduate/masters-degree",
+      "https://ai.cs.ucsb.edu/curriculum"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://engage.graddiv.ucsb.edu/portal/programs?cmd=prog&code=CMPSC-MS-0"
+      ]
+    },
+    "tuition": {
+      "amount": 40984.68,
+      "basis": "Nonresident annual tuition and mandatory fees",
+      "year": "2026–27",
+      "url": "https://www.graddiv.ucsb.edu/fees-costs/26-27-quarterly"
+    },
+    "faculty": {
+      "name": "William Wang",
+      "area": "natural language processing",
+      "url": "https://sites.cs.ucsb.edu/~william/index.html"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.ucsb.edu/gain-experience/internships/search-for-internships"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.graddiv.ucsb.edu/funding-options",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "CS 265",
+        "topic": "Machine intelligence",
+        "url": "https://www.cs.ucsb.edu/education/courses/graduate-courses-and-their-area-classifications"
+      }
+    ]
+  },
+  {
+    "school": "unc",
+    "rank": 27,
+    "basis": "CS",
+    "tied": true,
+    "degree": "MS in Computer Science · AI coursework",
+    "mode": "campus",
+    "plan": "Graduate COMP courses include machine learning and related subjects. Consult the CS department for the approved master's plan and entry status.",
+    "url": "https://catalog.unc.edu/graduate/schools-departments/computer-science/",
+    "topics": [
+      "Machine learning",
+      "Deep learning",
+      "Computer vision"
+    ],
+    "courseSources": [
+      "https://catalog.unc.edu/graduate/schools-departments/computer-science/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://catalog.unc.edu/admissions/graduate/graduate.pdf#page=1"
+      ]
+    },
+    "tuition": {
+      "amount": 39421,
+      "basis": "Nonresident CS tuition at the semester maximum, two terms",
+      "year": "2026–27",
+      "url": "https://cashier.unc.edu/wp-content/uploads/sites/259/2026/04/graduate-and-professional-tuition-and-fees-fall-2026-spring-2027.pdf"
+    },
+    "faculty": {
+      "name": "Mohit Bansal",
+      "area": "natural language processing",
+      "url": "https://www.cs.unc.edu/~mbansal/CV_MohitBansal.pdf#page=1"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://careers.unc.edu/wp-content/uploads/2020/08/4-page-portrait-Career-Ready-Grad-Student.pdf#page=1"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://catalog.unc.edu/tuition-financial-aid/tuition-financial-aid.pdf#page=3",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-063"
+      ]
+    },
+    "courses": [
+      {
+        "code": "COMP 755",
+        "topic": "Machine learning",
+        "url": "https://catalog.unc.edu/courses/comp/comp.pdf#page=9"
+      }
+    ]
+  }
+]

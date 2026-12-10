@@ -11,7 +11,9 @@ The website covers **30 MBA schools and 33 graduate CS departments** in the U.S.
 - [Shared scholarship library](04-scholarships/README.md)
 - [Research methodology and other sources](01-sources/source-guide.md)
 
-The 10 December 2026 research covers 10 campus degrees across five fields. Each dossier identifies core and elective subjects by course code, explains the graduation options and links to the official curriculum. The website’s **With course research** filter shows all ten. Search accepts field abbreviations, course codes and subject names.
+The five graduate subject lists cover **154 school–field records across 51 universities**. EE has 30 schools, ME 30, BioE 31, DS 30 and AI/ML 33. DS uses the graduate Statistics ranking to select schools. AI/ML includes all 22 AI specialty schools plus 11 schools from graduate CS. Each record links its degree route, coursework, application requirements, tuition, faculty, internships and funding to university sources. [Browse the subject lists](https://us-uni-postgrad-research.vercel.app/#rankings/EE) · [Selection method and sources](01-sources/graduate-subject-rankings-2026.md) · [Download the five fields as CSV](dist/subject-rankings.csv)
+
+Ten in-depth campus dossiers list core and elective subjects by course code and explain graduation options. The website’s **With course research** filter opens this collection. Search accepts field abbreviations, course codes, subjects and faculty names in the ranked collection.
 
 | Field | Program dossiers |
 | --- | --- |
@@ -23,8 +25,8 @@ The 10 December 2026 research covers 10 campus degrees across five fields. Each 
 
 Penn’s joint DSAI degree shares one dossier across DS and AI/ML. Each profile also lists tuition and its billing period, admissions evidence, a faculty research example, internship options and funding sources.
 
-The direct U.S. News tables were inaccessible. Positions are reported from Clear Admit (MBA) and IvyPath Advisory (CS), with selected university cross-checks. Every profile carries a source link; the source note explains the verification limit.
+The direct U.S. News tables were inaccessible. Ranking sources include Clear Admit (MBA), IvyPath Advisory (CS) and Forward Pathway (the five graduate subjects). Selected university announcements corroborate positions.
 
 Each program has a separate dossier. Shared awards live under `04-scholarships/opportunities` and are linked by ID; reusing a record across programs does not imply repeat eligibility or permission to combine awards.
 
-`dist/catalog.js` stores ranked schools; `dist/research-details.js` stores sourced findings. `npm run build` regenerates dossiers, the CSV and the notebook. See DEVELOPMENT.md for implementation details.
+`dist/subjects/` holds the five subject lists and school names. The original catalog and profiles live in `dist/catalog.js` and `dist/research-details.js`. Run `npm run build` to regenerate the dossiers, CSV downloads, translations and notebook. See DEVELOPMENT.md for implementation details.

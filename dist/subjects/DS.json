@@ -1,0 +1,1911 @@
+[
+  {
+    "school": "stanford",
+    "rank": 1,
+    "basis": "Statistics",
+    "tied": false,
+    "degree": "MS in Statistics · Data Science track",
+    "mode": "campus",
+    "plan": "The track combines mathematical statistics, computation and programming with focused data science electives.",
+    "url": "https://statistics.stanford.edu/academic-programs/graduate-programs/statistics-data-science-curriculum",
+    "topics": [
+      "Machine learning",
+      "Probability",
+      "Regression analysis"
+    ],
+    "courseSources": [
+      "https://statistics.stanford.edu/academic-programs/graduate-programs/statistics-data-science-curriculum"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Three recommendations",
+        "GRE General required unless a doctorate is completed by enrollment",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Programming preparation",
+        "Apply by January 7, 2027 at 11:59 p.m. Pacific"
+      ],
+      "sources": [
+        "https://statistics.stanford.edu/msadmissions/external-appl/applying-ms"
+      ]
+    },
+    "tuition": {
+      "amount": 21815,
+      "basis": "Graduate tuition per quarter, 11–18 units",
+      "year": "2026–27",
+      "url": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+    },
+    "faculty": {
+      "name": "Trevor Hastie",
+      "area": "statistical learning",
+      "url": "https://statistics.stanford.edu/people/trevor-j-hastie"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://adminguide.stanford.edu/chapters/student-employment-and-assistantships/graduate-student-employment-campus/graduate-0"
+    },
+    "funding": {
+      "note": "Statistics asks MS students to plan for self-funding. Consult its financing page for outside scholarships and fellowships.",
+      "url": "https://statistics.stanford.edu/msadmissions/financing-degree",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-002"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STATS 202",
+        "topic": "Machine learning",
+        "url": "https://statistics.stanford.edu/academic-programs/graduate-programs/statistics-data-science-curriculum"
+      },
+      {
+        "code": "STATS 203",
+        "topic": "Regression analysis",
+        "url": "https://statistics.stanford.edu/academic-programs/graduate-programs/statistics-data-science-curriculum"
+      }
+    ]
+  },
+  {
+    "school": "berkeley",
+    "rank": 2,
+    "basis": "Statistics",
+    "tied": false,
+    "degree": "MA in Statistics and Data Science",
+    "mode": "campus",
+    "plan": "The professional MA combines probability, statistical theory and practice with an elective for specialization.",
+    "url": "https://statistics.berkeley.edu/academics/masters",
+    "topics": [
+      "Machine learning",
+      "Statistical computing",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://statistics.berkeley.edu/academics/masters"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Personal statement",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://statistics.berkeley.edu/academics/masters/applying",
+        "https://grad.berkeley.edu/admissions/application-process/requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 33818.25,
+      "basis": "New nonresident student total per semester, including health insurance",
+      "year": "2026–27",
+      "url": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/"
+    },
+    "faculty": {
+      "name": "Ryan Tibshirani",
+      "area": "statistical learning and optimization",
+      "url": "https://vcresearch.berkeley.edu/faculty/ryan-tibshirani"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.career.berkeley.edu/grad-students-postdocs/grad-student-services/"
+    },
+    "funding": {
+      "note": "The Betty Scott Excellence Scholarship considers all applicants without a separate application. Other awards on this page have residency conditions.",
+      "url": "https://statistics.berkeley.edu/academics/masters/admissions/tuition-financial-support",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT 243",
+        "topic": "Statistical computing",
+        "url": "https://statistics.berkeley.edu/academics/masters/program"
+      },
+      {
+        "code": "STAT 214",
+        "topic": "Applied machine learning",
+        "url": "https://statistics.berkeley.edu/academics/masters/program"
+      }
+    ]
+  },
+  {
+    "school": "harvard",
+    "rank": 3,
+    "basis": "Statistics",
+    "tied": false,
+    "degree": "SM in Data Science · SEAS",
+    "mode": "deadline",
+    "plan": "The degree requires 12 courses. A supervised thesis may replace the capstone and two additional electives.",
+    "url": "https://seas.harvard.edu/masters-data-science/degree-requirements",
+    "topics": [
+      "Machine learning",
+      "Statistical inference",
+      "Regression analysis"
+    ],
+    "courseSources": [
+      "https://seas.harvard.edu/masters-data-science/degree-requirements"
+    ],
+    "admission": {
+      "items": [
+        "Mathematics preparation",
+        "Programming preparation",
+        "Transcript",
+        "Statement of purpose",
+        "Three recommendations",
+        "Résumé or CV",
+        "GRE optional",
+        "English proficiency and exemptions",
+        "Deadline: 1 December 2026"
+      ],
+      "sources": [
+        "https://seas.harvard.edu/prospective-students/prospective-graduate-students/how-apply",
+        "https://seas.harvard.edu/masters-data-science"
+      ]
+    },
+    "tuition": {
+      "amount": 67504,
+      "basis": "SEAS DS tuition for year one; second year is one term",
+      "year": "2026–27",
+      "url": "https://gsas.harvard.edu/financial-support/cost-attendance-2026-2027"
+    },
+    "faculty": {
+      "name": "Rong Ma",
+      "area": "high-dimensional statistics",
+      "url": "https://hsph.harvard.edu/profile/rong-ma/"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://gsas.harvard.edu/resource/mignone-center-career-success"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://gsas.harvard.edu/financial-support/funding-and-aid/masters-degree-funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "AC 209A",
+        "topic": "Introduction to data science",
+        "url": "https://seas.harvard.edu/masters-data-science/degree-requirements"
+      }
+    ]
+  },
+  {
+    "school": "chicago",
+    "rank": 4,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Applied Data Science · in person",
+    "mode": "campus",
+    "plan": "The one-year, 12-course option integrates applied data analysis, machine learning and a capstone.",
+    "url": "https://datascience.uchicago.edu/education/masters-programs/in-person-program/",
+    "topics": [
+      "Machine learning",
+      "Statistical computing",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://datascience.uchicago.edu/education/masters-programs/in-person-program/",
+      "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/course-progressions/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Programming preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/how-to-apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 6384,
+      "basis": "Applied DS tuition per course",
+      "year": "2025–26",
+      "url": "https://datascience.uchicago.edu/education/tuition-fees-aid/"
+    },
+    "faculty": {
+      "name": "Rebecca Willett",
+      "area": "statistical signal processing and machine learning",
+      "url": "https://stat.uchicago.edu/people/profile/rebecca-willett/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://physicalsciences.uchicago.edu/current-students/career-services/career-resources/"
+    },
+    "funding": {
+      "note": "UChicago says master’s merit and need-based awards vary by program. Check with the admitting unit for available support.",
+      "url": "https://grad.uchicago.edu/admissions/funding/masters/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ADSP 32021",
+        "topic": "Machine learning operations",
+        "url": "https://applieddatascience.psd.uchicago.edu/academics/curriculum/"
+      }
+    ]
+  },
+  {
+    "school": "penn",
+    "rank": 4,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MSE in Data Science and Artificial Intelligence",
+    "mode": "campus",
+    "plan": "The first on-campus cohort starts in Fall 2027. Statistics and algorithms underpin electives in databases, language technology and trustworthy AI.",
+    "url": "https://almanac.upenn.edu/articles/penn-engineering-launches-master-of-science-in-data-science-artificial-intelligence-degree-program",
+    "topics": [
+      "Linear algebra",
+      "Statistics for data science",
+      "Machine learning",
+      "Algorithms"
+    ],
+    "courseSources": [
+      "https://dsai.engineering.upenn.edu/curriculum/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV",
+        "Two recommendations",
+        "GRE optional",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      ]
+    },
+    "tuition": {
+      "amount": 8825,
+      "basis": "Tuition per course unit",
+      "year": "2026–27",
+      "url": "https://srfs.upenn.edu/costs-budgeting/seas"
+    },
+    "faculty": {
+      "name": "Susan Davidson",
+      "area": "scientific data management",
+      "url": "https://db.cis.upenn.edu/"
+    },
+    "internship": {
+      "note": "Penn has a dedicated career office for engineering master’s students. A program-level internship placement rate has not been verified.",
+      "url": "https://careerservices.upenn.edu/channels/masters/"
+    },
+    "funding": {
+      "note": "The Penn Engineering Graduate Scholarship considers US citizens and permanent residents automatically. Departmental teaching or lab positions may also be available.",
+      "url": "https://gradadm.engineering.upenn.edu/funding-your-education/",
+      "awards": [
+        "SCH-015",
+        "SCH-019",
+        "SCH-156"
+      ]
+    },
+    "dossier": "penn-ds",
+    "courses": [
+      {
+        "code": "CIS 5150",
+        "topic": "Linear algebra",
+        "url": "https://dsai.engineering.upenn.edu/curriculum/"
+      },
+      {
+        "code": "ESE 5420",
+        "topic": "Statistics for data science",
+        "url": "https://dsai.engineering.upenn.edu/curriculum/"
+      },
+      {
+        "code": "CIS 5200",
+        "topic": "Machine learning",
+        "url": "https://dsai.engineering.upenn.edu/curriculum/"
+      }
+    ]
+  },
+  {
+    "school": "cmu",
+    "rank": 6,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Applied Data Science",
+    "mode": "campus",
+    "plan": "Learn statistical computing, visualization and data engineering. A client consulting capstone completes this non-thesis degree.",
+    "url": "https://www.cmu.edu/dietrich/statistics-datascience/graduate/mads/index.html",
+    "topics": [
+      "Machine learning",
+      "Statistical computing",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://www.cmu.edu/dietrich/statistics-datascience/graduate/mads/index.html"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation"
+      ],
+      "sources": [
+        "https://www.cmu.edu/dietrich/statistics-datascience/graduate/mads/index.html"
+      ]
+    },
+    "tuition": {
+      "amount": 59600,
+      "basis": "Full-time tuition per academic year",
+      "year": "2026–27",
+      "url": "https://www.cmu.edu/dietrich/statistics-datascience/graduate/mads/index.html"
+    },
+    "faculty": {
+      "name": "Ann B. Lee",
+      "area": "statistical machine learning",
+      "url": "https://www.stat.cmu.edu/~annlee/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.cmu.edu/career/students-and-alumni/resource-library/handshake/for-students/index.html"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.cmu.edu/dietrich/statistics-datascience/graduate/mads/index.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "36-613",
+        "topic": "Data visualization",
+        "url": "https://www.cmu.edu/dietrich/statistics-datascience/resources/docs/mads-grad-handbook.pdf#page=9"
+      },
+      {
+        "code": "36-662",
+        "topic": "Machine learning",
+        "url": "https://www.cmu.edu/dietrich/statistics-datascience/resources/docs/mads-grad-handbook.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "school": "duke",
+    "rank": 6,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master in Interdisciplinary Data Science",
+    "mode": "campus",
+    "plan": "Seven core courses cover subjects such as data manipulation, modeling, visualization and databases before the applied project.",
+    "url": "https://datascience.duke.edu/academics/",
+    "topics": [
+      "Machine learning",
+      "Database systems",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://datascience.duke.edu/academics/"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://datascience.duke.edu/admissions/faq/"
+      ]
+    },
+    "tuition": {
+      "amount": 34940,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipends/"
+    },
+    "faculty": {
+      "name": "Li Ma",
+      "area": "Bayesian statistics",
+      "url": "https://stat.duke.edu/research/ma"
+    },
+    "internship": {
+      "note": "Full-time MIDS students complete a summer internship between their first and second years. The requirement does not establish a placement rate.",
+      "url": "https://graduateschool.bulletins.duke.edu/pages/JTtAzSjoGHTpDijhl6Ne"
+    },
+    "funding": {
+      "note": "Duke MIDS offers a limited number of partial tuition scholarships.",
+      "url": "https://datascience.duke.edu/admissions/financing-your-degree/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "IDS 705",
+        "topic": "Machine learning",
+        "url": "https://graduateschool.bulletins.duke.edu/pages/JTtAzSjoGHTpDijhl6Ne"
+      },
+      {
+        "code": "IDS 703",
+        "topic": "Natural language processing",
+        "url": "https://graduateschool.bulletins.duke.edu/pages/JTtAzSjoGHTpDijhl6Ne"
+      }
+    ]
+  },
+  {
+    "school": "michigan",
+    "rank": 6,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Data Science",
+    "mode": "campus",
+    "plan": "Core subjects in statistics and computing lead to a capstone. The program reviews prior courses for possible core waivers after admission.",
+    "url": "https://lsa.umich.edu/stats/masters_students/mastersprograms/data-science-masters-program.html",
+    "topics": [
+      "Statistical inference",
+      "Machine learning",
+      "Statistical computing"
+    ],
+    "courseSources": [
+      "https://lsa.umich.edu/stats/masters_students/mastersprograms/data-science-masters-program.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Mathematics preparation"
+      ],
+      "sources": [
+        "https://lsa.umich.edu/stats/masters_students/prospective-masters-students/data-science-masters-application.html"
+      ]
+    },
+    "tuition": {
+      "amount": 63604,
+      "basis": "LSA nonresident graduate tuition and fees for two semesters",
+      "year": "2026–27",
+      "url": "https://finaid.umich.edu/getting-started/estimating-costs"
+    },
+    "faculty": {
+      "name": "Ben Hansen",
+      "area": "causal inference",
+      "url": "https://dept.stat.lsa.umich.edu/~bbh/pdfs/bbhvita.pdf#page=1"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://lsa.umich.edu/opportunityhub/students/career-resources/next-steps.html"
+    },
+    "funding": {
+      "note": "Michigan Statistics assigns the cost of its MS in Data Science to the student. Its funding page links the relevant university budget.",
+      "url": "https://lsa.umich.edu/stats/masters_students/prospective-masters-students/data-science-masters-application.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STATS 510",
+        "topic": "Probability",
+        "url": "https://lsa.umich.edu/stats/masters_students/mastersprograms/data-science-masters-program.html"
+      }
+    ]
+  },
+  {
+    "school": "washington",
+    "rank": 6,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Data Science · Seattle",
+    "mode": "campus",
+    "plan": "The professional curriculum combines statistics, software and data management with capstone planning and implementation.",
+    "url": "https://www.washington.edu/datasciencemasters/curriculum/",
+    "topics": [
+      "Machine learning",
+      "Database systems",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://www.washington.edu/datasciencemasters/curriculum/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://www.washington.edu/datasciencemasters/admission-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 1185,
+      "basis": "Tuition per credit",
+      "year": "2025–26",
+      "url": "https://www.washington.edu/datasciencemasters/tuitionfinancialaid/"
+    },
+    "faculty": {
+      "name": "Yen-Chi Chen",
+      "area": "statistical inference",
+      "url": "https://faculty.washington.edu/yenchic/CV_yenchic.pdf#page=1"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://www.engr.washington.edu/current/student-programs-support/career-center"
+    },
+    "funding": {
+      "note": "The fee-based MSDS lists funding options on its own tuition page. Check eligibility for each award.",
+      "url": "https://www.washington.edu/datasciencemasters/tuitionfinancialaid/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "DATA 558",
+        "topic": "Statistical machine learning",
+        "url": "https://www.washington.edu/datasciencemasters/curriculum-plan/"
+      }
+    ]
+  },
+  {
+    "school": "columbia",
+    "rank": 10,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Data Science",
+    "mode": "campus",
+    "plan": "The program assigns 21 credits to core study and includes a capstone project with research or industry partners.",
+    "url": "https://datascience.columbia.edu/education/ms-data-science",
+    "topics": [
+      "Statistical inference",
+      "Machine learning",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://datascience.columbia.edu/education/ms-data-science"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Programming preparation",
+        "Bachelor’s degree or equivalent",
+        "Three recommendations",
+        "GRE optional",
+        "Application fee of $85",
+        "Interview may be requested"
+      ],
+      "sources": [
+        "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements",
+        "https://datascience.columbia.edu/education/ms-data-science"
+      ]
+    },
+    "tuition": {
+      "amount": 2822,
+      "basis": "Engineering graduate tuition per point, fees extra",
+      "year": "2026–27",
+      "url": "https://sfs.columbia.edu/content/graduate-engineering-cost-attendance"
+    },
+    "faculty": {
+      "name": "Andrew Gelman",
+      "area": "Bayesian statistics",
+      "url": "https://stat.columbia.edu/department-directory/faculty/name/andrew-gelman/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.engineering.columbia.edu/graduate-careers/students/handshake-students"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT GR5701",
+        "topic": "Probability and statistics",
+        "url": "https://datascience.columbia.edu/education/ms-data-science"
+      }
+    ]
+  },
+  {
+    "school": "yale",
+    "rank": 10,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Statistics and Data Science",
+    "mode": "campus",
+    "plan": "The terminal MS includes graduate work in statistical theory, methods and computing. Yale distinguishes its MA and MS requirements.",
+    "url": "https://statistics.yale.edu/graduates/terminal-mams-programs/courses-of-study",
+    "topics": [
+      "Statistical inference",
+      "Machine learning",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://statistics.yale.edu/graduates/terminal-mams-programs/courses-of-study"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://statistics.yale.edu/graduates/terminal-mams-programs/courses-of-study",
+        "https://gsas.yale.edu/admissions/phdmasters-application-process"
+      ]
+    },
+    "tuition": {
+      "amount": 26200,
+      "basis": "Full-time tuition per fall or spring semester",
+      "year": "2026–27",
+      "url": "https://catalog.yale.edu/gsas/financing/tuition-fees/"
+    },
+    "faculty": {
+      "name": "Andrew Barron",
+      "area": "information theory and statistics",
+      "url": "https://www.stat.yale.edu/~arb4/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ocs.yale.edu/channels/career-fairs-networking-events/"
+    },
+    "funding": {
+      "note": "Yale GSAS generally expects master’s students to finance their studies. Any tuition fellowship depends on the individual program.",
+      "url": "https://gsas.yale.edu/graduate-financial-support-fellowships/funding-masters-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "S&DS 6100",
+        "topic": "Statistical inference",
+        "url": "https://statistics.yale.edu/graduates/phd-program/course-of-study"
+      }
+    ]
+  },
+  {
+    "school": "cornell",
+    "rank": 12,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MPS in Data Science and Applied Statistics",
+    "mode": "campus",
+    "plan": "Both pathways include mathematical probability and statistics and a statistical analysis project.",
+    "url": "https://stat.cornell.edu/master-professional-studies-applied-statistics",
+    "topics": [
+      "Statistical inference",
+      "Machine learning",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://stat.cornell.edu/master-professional-studies-applied-statistics"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://stat.cornell.edu/master-professional-studies-applied-statistics/apply"
+      ]
+    },
+    "tuition": {
+      "amount": 73946,
+      "basis": "Annual Tier 1 professional tuition for the MPS in Applied Statistics",
+      "year": "2026–27",
+      "url": "https://dbp.cornell.edu/wp-content/uploads/2026/06/FY27-Operating-and-Capital-Budget-Plan.pdf#page=21",
+      "scopeUrl": "https://stat.cornell.edu/master-professional-studies-applied-statistics/apply"
+    },
+    "faculty": {
+      "name": "Dan Kowal",
+      "area": "Bayesian statistics",
+      "url": "https://stat.cornell.edu/people/dan-kowal"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.cornell.edu/channels/graduate-students/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://gradschool.cornell.edu/financial-support/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STSCI 5030",
+        "topic": "Linear models",
+        "url": "https://catalog.cornell.edu/programs/applied-statistics-mps-as/applied-statistics-mps-as.pdf#page=1"
+      },
+      {
+        "code": "STSCI 5080",
+        "topic": "Probability models and inference",
+        "url": "https://catalog.cornell.edu/programs/applied-statistics-mps-as/applied-statistics-mps-as.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "school": "ucd",
+    "rank": 12,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Statistics · Data Science track",
+    "mode": "campus",
+    "plan": "The data science track requires 48 units, split into 32 core units and 16 elective units.",
+    "url": "https://statistics.ucdavis.edu/grad/ms",
+    "topics": [
+      "Statistical inference",
+      "Machine learning",
+      "Statistical computing"
+    ],
+    "courseSources": [
+      "https://statistics.ucdavis.edu/grad/ms"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Programming preparation"
+      ],
+      "sources": [
+        "https://statistics.ucdavis.edu/grad/admissions"
+      ]
+    },
+    "tuition": {
+      "amount": 31359.9,
+      "basis": "Nonresident annual tuition and campus fees, health insurance extra",
+      "year": "2026–27",
+      "url": "https://budget.ucdavis.edu/student-resources/tuition-fees/graduate"
+    },
+    "faculty": {
+      "name": "Jane-Ling Wang",
+      "area": "functional data analysis",
+      "url": "https://statistics.ucdavis.edu/people/jane-ling-wang"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careercenter.ucdavis.edu/career-discovery/masters-phd-postdocs"
+    },
+    "funding": {
+      "note": "UC Davis lists competitive fellowships and graduate appointments. Consult the degree program and Graduate Studies for eligibility.",
+      "url": "https://grad.ucdavis.edu/financial-support",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STA 208",
+        "topic": "Machine learning",
+        "url": "https://statistics.ucdavis.edu/grad/ms"
+      },
+      {
+        "code": "STA 221",
+        "topic": "Statistical computing",
+        "url": "https://statistics.ucdavis.edu/grad/ms"
+      }
+    ]
+  },
+  {
+    "school": "ucla",
+    "rank": 12,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Applied Statistics and Data Science",
+    "mode": "campus",
+    "plan": "Complete 44 units. Core study covers statistical theory, computing and communication. An approved waiver requires an elective in its place.",
+    "url": "https://master.stat.ucla.edu/program-details.html",
+    "topics": [
+      "Database systems",
+      "Statistical inference",
+      "Machine learning"
+    ],
+    "courseSources": [
+      "https://master.stat.ucla.edu/program-details.html",
+      "https://master.stat.ucla.edu/available-courses.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Programming preparation",
+        "Bachelor’s degree or equivalent",
+        "Statement of purpose",
+        "Recommendations"
+      ],
+      "sources": [
+        "https://master.stat.ucla.edu/faq.html",
+        "https://grad.ucla.edu/admissions/research-requirements/"
+      ]
+    },
+    "tuition": {
+      "amount": 55748,
+      "basis": "Program tuition for 44 units, fees extra",
+      "year": "2026–27",
+      "url": "https://master.stat.ucla.edu/faq.html"
+    },
+    "faculty": {
+      "name": "Jingyi Jessica Li",
+      "area": "statistical learning",
+      "url": "https://profiles.ucla.edu/jingyi.li"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://career.ucla.edu/resources/category/finding-opportunities-masters/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.ucla.edu/asis/stusup/gradsupport.pdf#page=4",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "Statistics 402",
+        "topic": "Regression analysis",
+        "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-statistics-master-of-applied-statistics-2-3-2-2-2-2-2-2-2-2/"
+      },
+      {
+        "code": "Statistics 404",
+        "topic": "Statistical computing",
+        "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-statistics-master-of-applied-statistics-2-3-2-2-2-2-2-2-2-2/"
+      }
+    ]
+  },
+  {
+    "school": "wisconsin",
+    "rank": 12,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Statistics · Statistics and Data Science",
+    "mode": "campus",
+    "plan": "The named option combines statistical theory and methods, applied data analysis and communication.",
+    "url": "https://guide.wisc.edu/graduate/statistics/statistics-ms/statistics-statistics-data-science-ms/",
+    "topics": [
+      "Statistical inference",
+      "Machine learning",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://guide.wisc.edu/graduate/statistics/statistics-ms/statistics-statistics-data-science-ms/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation"
+      ],
+      "sources": [
+        "https://stat.wisc.edu/graduate-admissions/data-science-option/"
+      ]
+    },
+    "tuition": {
+      "amount": 1600,
+      "basis": "Tuition per credit",
+      "year": "2026–27",
+      "url": "https://stat.wisc.edu/wp-content/uploads/sites/895/2026/08/2026-27-MSDS-Handbook.pdf#page=21"
+    },
+    "faculty": {
+      "name": "Anru Zhang",
+      "area": "high-dimensional statistics",
+      "url": "https://pages.stat.wisc.edu/~anruzhang/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.wisc.edu/find-jobs-internships/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.wisc.edu/funding/fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT 615",
+        "topic": "Machine learning",
+        "url": "https://guide.wisc.edu/graduate/statistics/statistics-ms/statistics-statistics-data-science-ms/"
+      },
+      {
+        "code": "STAT 601",
+        "topic": "Statistical modeling",
+        "url": "https://guide.wisc.edu/graduate/statistics/statistics-ms/statistics-statistics-data-science-ms/"
+      }
+    ]
+  },
+  {
+    "school": "jhu",
+    "rank": 16,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MSE in Data Science · residential",
+    "mode": "campus",
+    "plan": "Choose one course from each of four core areas. The capstone option includes a six-credit project, poster and paper.",
+    "url": "https://engineering.jhu.edu/ams/academics/graduate-studies/masters-data-science/program-requirements-overview/",
+    "topics": [
+      "Machine learning",
+      "Statistical computing",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://engineering.jhu.edu/ams/academics/graduate-studies/masters-data-science/program-requirements-overview/",
+      "https://engineering.jhu.edu/ams/academics/graduate-studies/masters-data-science/approved-courses/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation"
+      ],
+      "sources": [
+        "https://engineering.jhu.edu/ams/academics/graduate-studies/admissions-requirements-and-criteria/"
+      ]
+    },
+    "tuition": {
+      "amount": 68670,
+      "basis": "Residential engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+    },
+    "faculty": {
+      "name": "Carey Priebe",
+      "area": "statistical pattern recognition",
+      "url": "https://engineering.jhu.edu/ams/faculty/carey-priebe/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cdn.imagine.jhu.edu/wp-content/uploads/sites/113/2022/03/Graduate-Students.pdf#page=1"
+    },
+    "funding": {
+      "note": "Whiting departments award research and teaching assistantships individually. Eligibility and amounts vary by program.",
+      "url": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "EN.553.724",
+        "topic": "Probabilistic machine learning",
+        "url": "https://e-catalogue.jhu.edu/course-descriptions/applied_mathematics___statistics/applied_mathematics___statistics.pdf"
+      }
+    ]
+  },
+  {
+    "school": "unc",
+    "rank": 16,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Applied Data Science",
+    "mode": "online",
+    "plan": "The online curriculum includes data management, statistical modeling and programming for data analysis.",
+    "url": "https://catalog.unc.edu/graduate/schools-departments/data-science-society/data-science-society.pdf#page=1",
+    "topics": [
+      "Database systems",
+      "Data visualization",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://catalog.unc.edu/graduate/schools-departments/data-science-society/data-science-society.pdf#page=1"
+    ],
+    "admission": {
+      "items": [
+        "Programming preparation",
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://catalog.unc.edu/graduate/schools-departments/data-science-society/data-science-society.pdf#page=1",
+        "https://catalog.unc.edu/admissions/graduate/graduate.pdf#page=1"
+      ]
+    },
+    "tuition": {
+      "amount": 1760.06,
+      "basis": "Nonresident MADS distance tuition per credit, fees extra",
+      "year": "2026–27",
+      "url": "https://cashier.unc.edu/wp-content/uploads/sites/259/2026/04/graduate-and-professional-tuition-and-fees-fall-2026-spring-2027.pdf"
+    },
+    "faculty": {
+      "name": "J. S. Marron",
+      "area": "object-oriented data analysis",
+      "url": "https://marron.web.unc.edu/wp-content/uploads/sites/5091/2024/01/SyllabusSTOR881Spring2024.pdf#page=1"
+    },
+    "internship": {
+      "note": "Online study. An employer placement or access to US-based internships is unverified.",
+      "url": "https://careers.unc.edu/wp-content/uploads/2020/08/4-page-portrait-Career-Ready-Grad-Student.pdf#page=1"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://catalog.unc.edu/tuition-financial-aid/tuition-financial-aid.pdf#page=3",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "DATA 715",
+        "topic": "Database systems",
+        "url": "https://catalog.unc.edu/graduate/schools-departments/data-science-society/data-science-society.pdf#page=1"
+      },
+      {
+        "code": "DATA 730",
+        "topic": "Statistical modeling",
+        "url": "https://catalog.unc.edu/graduate/schools-departments/data-science-society/data-science-society.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "school": "ncstate",
+    "rank": 18,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Statistics",
+    "mode": "campus",
+    "plan": "The professional program pairs graduate statistics core courses with options such as financial statistics.",
+    "url": "https://statistics.sciences.ncsu.edu/graduate/masters-programs/",
+    "topics": [
+      "Regression analysis",
+      "Statistical modeling",
+      "Statistical inference"
+    ],
+    "courseSources": [
+      "https://statistics.sciences.ncsu.edu/graduate/masters-programs/",
+      "https://statistics.sciences.ncsu.edu/graduate/courses/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "Mathematics preparation",
+        "Statement of purpose",
+        "Résumé or CV",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://statistics.sciences.ncsu.edu/graduate/application-process/faq/",
+        "https://catalog.ncsu.edu/about/admission-enrollment/admission/graduate-admission/"
+      ]
+    },
+    "tuition": {
+      "amount": 1804.11,
+      "basis": "Nonresident graduate tuition for one credit, fees extra",
+      "year": "2026–27",
+      "url": "https://studentservices.ncsu.edu/finances/tuition-and-fees/tuition-and-fee-rates/graduate-students/"
+    },
+    "faculty": {
+      "name": "Shu Yang",
+      "area": "causal inference",
+      "url": "https://chhe.research.ncsu.edu/people/syang24/"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://careers.dasa.ncsu.edu/gain-experience/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.ncsu.edu/students/international-students/financial-resources-for-international-graduate-students/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "ST 503",
+        "topic": "Regression analysis",
+        "url": "https://catalog.ncsu.edu/graduate/sciences/statistics/statistics-ms/"
+      }
+    ]
+  },
+  {
+    "school": "tamu",
+    "rank": 18,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Statistical Data Science",
+    "mode": "campus",
+    "plan": "The department lists thesis and non-thesis degree plans. The thesis option includes at least 31 semester hours of approved coursework and research.",
+    "url": "https://catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/arts-and-sciences/statistics/statistical-data-science-ms/",
+    "topics": [
+      "Regression analysis",
+      "Database systems",
+      "Data mining"
+    ],
+    "courseSources": [
+      "https://online.stat.tamu.edu/degree-plan/",
+      "https://tamids.tamu.edu/wp-content/uploads/2023/11/MSDS-2024-Info-Session-Presentation.pdf#page=6"
+    ],
+    "admission": {
+      "items": [
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Transcript",
+        "Statement of purpose",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://artsci.tamu.edu/statistics/academics/graduate/frequently-asked-questions.html",
+        "https://admissions.tamu.edu/apply/international/international-graduate.html"
+      ]
+    },
+    "tuition": {
+      "amount": 836.4,
+      "year": "2026–27",
+      "basis": "Nonresident graduate base tuition per credit, college and program fees extra",
+      "url": "https://sbs.tamu.edu/documents/2026-2027-NonResident-GR-DoD.pdf"
+    },
+    "faculty": {
+      "name": "Abhishek Chakrabortty",
+      "area": "statistical inference",
+      "url": "https://artsci.tamu.edu/statistics/contact/profiles/abhishek-chakrabortty.html"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://careercenter.tamu.edu/events-and-programs/Career-Fairs/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://engineering.tamu.edu/admissions-and-aid/graduate-funding/index.html",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT 641",
+        "topic": "Statistical methods",
+        "url": "https://catalog.tamu.edu/graduate/course-descriptions/stat/"
+      }
+    ]
+  },
+  {
+    "school": "psu",
+    "rank": 18,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Applied Statistics",
+    "mode": "campus",
+    "plan": "The professional curriculum develops statistical data analysis and consulting skills across the main areas of applied statistics.",
+    "url": "https://web.aws.science.psu.edu/stat/graduate-programs/master-of-applied-statistics",
+    "topics": [
+      "Statistical inference",
+      "Probability",
+      "Regression analysis"
+    ],
+    "courseSources": [
+      "https://web.aws.science.psu.edu/stat/graduate-programs/master-of-applied-statistics"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Mathematics preparation"
+      ],
+      "sources": [
+        "https://science.aws.science.psu.edu/stat/graduate-programs/faqs"
+      ]
+    },
+    "tuition": {
+      "amount": 52632,
+      "year": "2027–28",
+      "basis": "University Park nonresident graduate tuition per academic year, science and engineering",
+      "url": "https://tuition.prod.fbweb.psu.edu/rates-effective-2027-fall-semester"
+    },
+    "faculty": {
+      "name": "Nicole Lazar",
+      "area": "neuroimaging statistics",
+      "url": "https://science.psu.edu/stat/people/nfl5182"
+    },
+    "internship": {
+      "note": "The university publishes career resources. A placement rate for this degree is unverified.",
+      "url": "https://studentaffairs.psu.edu/career-readiness/career-resources/internship"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://gradschool.psu.edu/funding",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT 501",
+        "topic": "Regression analysis",
+        "url": "https://web.aws.science.psu.edu/stat/graduate-programs/master-of-applied-statistics"
+      },
+      {
+        "code": "STAT 502",
+        "topic": "Experimental design",
+        "url": "https://web.aws.science.psu.edu/stat/graduate-programs/master-of-applied-statistics"
+      }
+    ]
+  },
+  {
+    "school": "illinois",
+    "rank": 18,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Statistics · Analytics concentration",
+    "mode": "campus",
+    "plan": "Combine mathematical statistics with statistical computing and applied analytics for information-intensive work.",
+    "url": "https://catalog.illinois.edu/graduate/las/statistics-ms/analytics/analytics.pdf#page=1",
+    "topics": [
+      "Statistical inference",
+      "Machine learning",
+      "Statistical computing"
+    ],
+    "courseSources": [
+      "https://catalog.illinois.edu/graduate/las/statistics-ms/analytics/analytics.pdf#page=1"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "Mathematics preparation",
+        "Programming preparation"
+      ],
+      "sources": [
+        "https://stat.illinois.edu/academics/graduate-programs/application-requirements"
+      ]
+    },
+    "tuition": {
+      "amount": 32204,
+      "basis": "Graduate base nonresident tuition per academic year, before differentials",
+      "year": "2026–27",
+      "url": "https://www.registrar.illinois.edu/g-tuition-rates-2627/"
+    },
+    "faculty": {
+      "name": "Yuguo Chen",
+      "area": "statistical computing",
+      "url": "https://publish.illinois.edu/yuguo/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ecs.grainger.illinois.edu/student-resources/job-search/job-board"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.osfa.illinois.edu/types-of-aid/other-aid/international-students/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT 572",
+        "topic": "Causal inference",
+        "url": "https://catalog.illinois.edu/graduate/las/statistics-ms/"
+      }
+    ]
+  },
+  {
+    "school": "iowa",
+    "rank": 22,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Applied Statistics",
+    "mode": "online",
+    "plan": "The online professional program covers statistical computing and applied methods such as experimental design and time series.",
+    "url": "https://www.stat.iastate.edu/online-master-applied-statistics-mas",
+    "topics": [
+      "Machine learning",
+      "Statistical computing",
+      "Database systems"
+    ],
+    "courseSources": [
+      "https://www.stat.iastate.edu/online-master-applied-statistics-mas"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Résumé or CV",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://www.stat.iastate.edu/online-master-applied-statistics-mas",
+        "https://www.iastate.edu/admission-and-aid/admissions/graduate-application-information"
+      ]
+    },
+    "tuition": {
+      "amount": 825,
+      "basis": "International distance tuition per credit for 1–9 credits, capped at $7,425 per semester before fees",
+      "year": "Fall 2026",
+      "url": "https://apps.admissions.iastate.edu/forms.php/registrar_tuition",
+      "scopeUrl": "https://www.registrar.iastate.edu/fees/distance-education-tuition-and-fees"
+    },
+    "faculty": {
+      "name": "Ranjan Maitra",
+      "area": "statistical computing and clustering",
+      "url": "https://www.stat.iastate.edu/people/ranjan-maitra/cv.pdf#page=1"
+    },
+    "internship": {
+      "note": "The online MAS grants credit for a statistics internship or relevant experience with a current employer.",
+      "url": "https://www.stat.iastate.edu/online-master-applied-statistics-mas"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.grad-college.iastate.edu/finance",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "STAT 5298",
+        "topic": "Experiential learning in applied statistics",
+        "url": "https://www.stat.iastate.edu/online-master-applied-statistics-mas"
+      }
+    ]
+  },
+  {
+    "school": "purdue",
+    "rank": 22,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Data Science · Purdue Online",
+    "mode": "online",
+    "plan": "This 30-credit online degree uses core data science subjects and electives for specialized applications.",
+    "url": "https://www.purdue.edu/online/program/master-of-science-in-data-science/",
+    "topics": [
+      "Machine learning",
+      "Data visualization",
+      "Data mining"
+    ],
+    "courseSources": [
+      "https://www.purdue.edu/online/program/master-of-science-in-data-science/"
+    ],
+    "admission": {
+      "items": [
+        "Bachelor’s degree or equivalent",
+        "Transcript",
+        "One recommendation",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://www.purdue.edu/online/data-science/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 933.33,
+      "basis": "Tuition per credit",
+      "year": "Published program rate",
+      "url": "https://www.purdue.edu/online/data-science/admissions/"
+    },
+    "faculty": {
+      "name": "Faming Liang",
+      "area": "statistical computing",
+      "url": "https://www.stat.purdue.edu/~fmliang/"
+    },
+    "internship": {
+      "note": "Online study. An employer placement or access to US-based internships is unverified.",
+      "url": "https://www.purdue.edu/online/program/master-of-science-in-data-science/"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://www.purdue.edu/online/data-science/admissions/",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "STAT 51600",
+        "topic": "Probability",
+        "url": "https://www.purdue.edu/online/data-science/curriculum/"
+      }
+    ]
+  },
+  {
+    "school": "uci",
+    "rank": 22,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Data Science",
+    "mode": "campus",
+    "plan": "Seven core courses cover statistics and computing, including databases, algorithms, machine learning and data mining.",
+    "url": "https://mds.ics.uci.edu/index.html",
+    "topics": [
+      "Machine learning",
+      "Database systems",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://mds.ics.uci.edu/index.html"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Bachelor’s degree or equivalent",
+        "Statement of purpose"
+      ],
+      "sources": [
+        "https://mds.www-dev.ics.uci.edu/admissions/",
+        "https://grad.uci.edu/uc-irvine-graduate-policies-and-procedures/admissions/"
+      ]
+    },
+    "tuition": {
+      "amount": 63200,
+      "basis": "Program fee for the full degree, campus charges extra",
+      "year": "Fall 2026 cohort",
+      "url": "https://mds.ics.uci.edu/Admissions.html"
+    },
+    "faculty": {
+      "name": "Babak Shahbaba",
+      "area": "Bayesian statistics",
+      "url": "https://ccbs.uci.edu/team/babak-shahbaba/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://career.uci.edu/graduate-student-services/"
+    },
+    "funding": {
+      "note": "UC Irvine identifies university and external fellowships for international students. Check the sponsor’s eligibility rules.",
+      "url": "https://grad.uci.edu/helparticles/international-students-and-fellowships/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "DATA 220P",
+        "topic": "Data management",
+        "url": "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/datascience_master/"
+      }
+    ]
+  },
+  {
+    "school": "minnesota",
+    "rank": 22,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Data Science",
+    "mode": "campus",
+    "plan": "The 31-credit Plan C includes statistics and at least one advanced 8000-level course. Students should consult the plan for their entry cohort.",
+    "url": "https://cse.umn.edu/datascience/ms-plan-c-curriculum",
+    "topics": [
+      "Algorithms",
+      "Statistical inference",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://cse.umn.edu/datascience/ms-plan-c-curriculum"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Personal statement",
+        "Recommendations",
+        "Résumé or CV",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Programming preparation",
+        "Bachelor’s degree or equivalent"
+      ],
+      "sources": [
+        "https://cse.umn.edu/datascience/graduate-admission-requirements"
+      ]
+    },
+    "tuition": {
+      "amount": 17364,
+      "basis": "General nonresident graduate tuition per semester, 6–14 credits",
+      "year": "2026–27",
+      "url": "https://onestop.umn.edu/finances/costs/tuition"
+    },
+    "faculty": {
+      "name": "Xiaotong Shen",
+      "area": "statistical learning",
+      "url": "https://users.stat.umn.edu/~xshen/index.html"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://cse.umn.edu/college/career/job-search-resources"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://grad.umn.edu/funding/current-students",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT 5302",
+        "topic": "Regression analysis",
+        "url": "https://cse.umn.edu/datascience/ms-plan-c-curriculum"
+      },
+      {
+        "code": "STAT 5511",
+        "topic": "Time series",
+        "url": "https://cse.umn.edu/datascience/ms-plan-c-curriculum"
+      }
+    ]
+  },
+  {
+    "school": "texas",
+    "rank": 26,
+    "basis": "Statistics",
+    "tied": false,
+    "degree": "MS in Data Science · online",
+    "mode": "online",
+    "plan": "The online degree combines statistics and computer science across ten graduate courses.",
+    "url": "https://cdso.utexas.edu/msds",
+    "topics": [
+      "Machine learning",
+      "Data visualization",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://cdso.utexas.edu/msds"
+    ],
+    "admission": {
+      "items": [
+        "Statement of purpose",
+        "Résumé or CV",
+        "Mathematics preparation"
+      ],
+      "sources": [
+        "https://cdso.utexas.edu/sites/default/files/2024-12/MSDS_Application_Guide.pdf#page=8"
+      ]
+    },
+    "tuition": {
+      "amount": 10000,
+      "basis": "Total online program tuition, fees extra",
+      "year": "Published program rate",
+      "url": "https://cdso.utexas.edu/"
+    },
+    "faculty": {
+      "name": "Amanda Glazer",
+      "area": "statistical inference",
+      "url": "https://stat.utexas.edu/directory/amanda-glazer"
+    },
+    "internship": {
+      "note": "Online study. An employer placement or access to US-based internships is unverified.",
+      "url": "https://graduate.utexas.edu/grad-life/career"
+    },
+    "funding": {
+      "note": "Consult the university funding office for award eligibility, deadlines and any departmental nomination.",
+      "url": "https://cdso.utexas.edu/msds",
+      "awards": []
+    },
+    "courses": [
+      {
+        "code": "DSC 391L",
+        "topic": "Machine learning",
+        "url": "https://catalog.utexas.edu/courses/dsc/"
+      },
+      {
+        "code": "DSC 382",
+        "topic": "Predictive modeling",
+        "url": "https://catalog.utexas.edu/courses/dsc/"
+      }
+    ]
+  },
+  {
+    "school": "osu",
+    "rank": 27,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Applied Statistics",
+    "mode": "campus",
+    "plan": "The applied statistics program prepares students for industry and government through statistical methods, computing and applied analysis.",
+    "url": "https://stat.osu.edu/graduates/academic-programs/program-guide",
+    "topics": [
+      "Statistical computing",
+      "Regression analysis",
+      "Statistical modeling"
+    ],
+    "courseSources": [
+      "https://stat.osu.edu/sites/default/files/2026-09/Autumn%202026%20Statistics%206560%20syllabus%20with%20instructor%20Kurtek.pdf#page=1"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Recommendations",
+        "English proficiency and exemptions",
+        "Mathematics preparation",
+        "Statement of purpose",
+        "Résumé or CV"
+      ],
+      "sources": [
+        "https://stat.osu.edu/graduates/prospective-students/admission",
+        "https://gpadmissions.osu.edu/grad/prepare-required-materials.html"
+      ]
+    },
+    "tuition": {
+      "amount": 45938,
+      "basis": "University nonresident graduate tuition and fees for two semesters, before program supplements",
+      "year": "2026–27",
+      "url": "https://gpadmissions.osu.edu/costs/graduate.html"
+    },
+    "faculty": {
+      "name": "Subhadeep Paul",
+      "area": "statistical network analysis",
+      "url": "https://u.osu.edu/subhadeep/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://ecs.osu.edu/employers/services-programs"
+    },
+    "funding": {
+      "note": "The Ohio State Graduate School describes competitive fellowship awards. Check the program’s nomination process and award terms.",
+      "url": "https://gradsch.osu.edu/graduate-school-handbook-gsh/gsh-section-10-graduate-fellowships",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STAT 6450",
+        "topic": "Regression analysis",
+        "url": "https://stat.osu.edu/courses/stat-6450"
+      }
+    ]
+  },
+  {
+    "school": "rice",
+    "rank": 27,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "Master of Data Science · on campus",
+    "mode": "campus",
+    "plan": "The on-campus degree combines computation and statistics with electives and a data science capstone.",
+    "url": "https://ga.rice.edu/programs-study/departments-programs/engineering/data-science/data-science-mds/",
+    "topics": [
+      "Machine learning",
+      "Data visualization",
+      "Probability"
+    ],
+    "courseSources": [
+      "https://ga.rice.edu/programs-study/departments-programs/engineering/data-science/data-science-mds/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Minimum GPA of 3.0",
+        "Résumé or CV",
+        "Statement of purpose",
+        "Three recommendations",
+        "GRE recommended and optional",
+        "Application fee of $85"
+      ],
+      "sources": [
+        "https://csweb.rice.edu/academics/graduate-programs/master-data-science"
+      ]
+    },
+    "tuition": {
+      "amount": 61440,
+      "basis": "Professional engineering tuition per academic year",
+      "year": "2026–27",
+      "url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+    },
+    "faculty": {
+      "name": "Dennis Cox",
+      "area": "statistical modeling",
+      "url": "https://profiles.rice.edu/faculty/dennis-cox"
+    },
+    "internship": {
+      "note": "The university lists employer or recruiting events. A placement rate for this degree is unverified.",
+      "url": "https://ccd.rice.edu/students/career-opportunities/internships-jobs"
+    },
+    "funding": {
+      "note": "Rice automatically considers on-campus MDS applicants for competitive merit scholarships.",
+      "url": "https://csweb.rice.edu/academics/graduate-programs/master-data-science",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "DSCI 535",
+        "topic": "Applied data science projects",
+        "url": "https://ga.rice.edu/programs-study/departments-programs/engineering/data-science/data-science-mds/data-science-mds.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "school": "rutgers",
+    "rank": 27,
+    "basis": "Statistics",
+    "tied": true,
+    "degree": "MS in Data Science · Computer Science",
+    "mode": "campus",
+    "plan": "The study plan includes algorithms, statistical foundations, large-scale data systems and a first capstone. A second capstone is optional.",
+    "url": "https://computerscience.rutgers.edu/academics/graduate/m-s-program/ms-program-concentrations/study-plan",
+    "topics": [
+      "Machine learning",
+      "Database systems",
+      "Data visualization"
+    ],
+    "courseSources": [
+      "https://computerscience.rutgers.edu/academics/graduate/m-s-program/ms-program-concentrations/study-plan"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Personal statement",
+        "Recommendations"
+      ],
+      "sources": [
+        "https://grad.rutgers.edu/academics/programs/data-science",
+        "https://gradstudy.rutgers.edu/apply/before-you-apply"
+      ]
+    },
+    "tuition": {
+      "amount": 2167,
+      "basis": "Proposed nonresident tuition per credit",
+      "year": "2025–26 · proposed",
+      "url": "https://governingboards.rutgers.edu/sites/default/files/2026-03/Special%20BoG%2025-0708%20w%20attachments%20-%20FINAL.pdf#page=8"
+    },
+    "faculty": {
+      "name": "Minge Xie",
+      "area": "statistical inference",
+      "url": "https://statistics.sas.rutgers.edu/people-pages/faculty/people/379-minge-xie"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careers.rutgers.edu/fairdirectory"
+    },
+    "funding": {
+      "note": "Rutgers GradFund helps graduate students identify external awards. Each award has its own eligibility and application.",
+      "url": "https://gradstudy.rutgers.edu/financial/financial-information",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "16:198:536",
+        "topic": "Machine learning",
+        "url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/course-synopses/course-details/16-198-536-machine-learning"
+      }
+    ]
+  },
+  {
+    "school": "florida",
+    "rank": 30,
+    "basis": "Statistics",
+    "tied": false,
+    "degree": "Master of Statistics",
+    "mode": "campus",
+    "plan": "The first year includes 18 core credits. The department requires at least 18 additional credits including approved statistics electives.",
+    "url": "https://stat.ufl.edu/academics/graduate/graduate-handbook/masters-requirements/",
+    "topics": [
+      "Statistical computing",
+      "Regression analysis",
+      "Optimization"
+    ],
+    "courseSources": [
+      "https://stat.ufl.edu/academics/graduate/graduate-handbook/masters-requirements/",
+      "https://gradcatalog.ufl.edu/graduate/colleges-departments/liberal-arts-sciences/statistics/"
+    ],
+    "admission": {
+      "items": [
+        "Transcript",
+        "Statement of purpose",
+        "Recommendations",
+        "English proficiency and exemptions"
+      ],
+      "sources": [
+        "https://stat.ufl.edu/academics/graduate/applying-to-the-graduate-program/"
+      ]
+    },
+    "tuition": {
+      "amount": 1321.84,
+      "basis": "Graduate tuition plus nonresident fee per credit, other fees extra",
+      "year": "2026–27",
+      "url": "https://policy.ufl.edu/regulation/3-0375/"
+    },
+    "faculty": {
+      "name": "George Michailidis",
+      "area": "high-dimensional statistics",
+      "url": "https://ufrfprofessors.research.ufl.edu/michailidis-george/"
+    },
+    "internship": {
+      "note": "The university lists Handshake for finding jobs or internships. A placement rate for this degree is unverified.",
+      "url": "https://careerhub.ufl.edu/resources/industry-connections/"
+    },
+    "funding": {
+      "note": "Florida lists college awards in its scholarship database and Grinter Fellowships for exceptional entering graduate students.",
+      "url": "https://www.sfa.ufl.edu/graduate-students/",
+      "awards": [
+        "SCH-015",
+        "SCH-019"
+      ]
+    },
+    "courses": [
+      {
+        "code": "STA 6207",
+        "topic": "Regression analysis",
+        "url": "https://stat.ufl.edu/academics/graduate/graduate-handbook/masters-requirements/"
+      },
+      {
+        "code": "STA 6275",
+        "topic": "Statistical computing",
+        "url": "https://stat.ufl.edu/academics/graduate/graduate-handbook/masters-requirements/"
+      }
+    ]
+  }
+]

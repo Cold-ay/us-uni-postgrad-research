@@ -16,7 +16,7 @@ Open http://127.0.0.1:4173. Set `PORT` to use another port. Run `npm test` for r
 ## Update the research
 
 1. Edit the relevant original Markdown files.
-2. Update structured profile summaries in `dist/data.js` when researched facts change. Keep source URLs, academic year, cost basis and uncertainty labels attached.
+2. Update the relevant catalog or profile data when researched facts change. For EE, ME, BioE, DS and AI/ML, edit the field JSON under `dist/subjects/`. Clear citation targets, separate rank bases, shared scholarship IDs and the billing unit belong with each record.
 3. Run `npm run build` to regenerate `dist/notes.js` from all research notes and the dossier template.
 4. Run `npm test`, then review the affected profiles and notebook.
 

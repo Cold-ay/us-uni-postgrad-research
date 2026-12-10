@@ -158,3 +158,23 @@ footer .updated { font-size: 10px; flex-shrink: 0; }
 .dossier .course-evidence { margin: .6rem 0 0; color: var(--muted); font-size: .73rem; }
 .course-compare { list-style: none; padding: 0; margin: .65rem 0; }
 .course-compare li + li { margin-top: .5rem; }
+
+.field-index,.subject-scope,.subject-detail-grid>section{background:#fffefa;border:1px solid var(--line);border-radius:10px;padding:clamp(16px,3vw,26px)}
+.field-index{margin:22px 0}.field-index h2,.subject-scope h2,.subject-detail-grid h2{font:500 clamp(20px,2.1vw,27px)/1.2 var(--serif);margin:0 0 10px}
+.field-index p,.subject-scope p{margin:0 0 12px}.subject-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.field-index .subject-tabs{margin:0}.subject-tabs a{display:inline-flex;align-items:center;gap:10px;padding:8px 15px;background:#fcfcf8;border:1px solid #bfcac1;text-decoration:none;border-radius:6px;color:var(--dark)}
+.subject-tabs a:hover,.subject-tabs a[aria-current]{background:var(--dark);border-color:var(--dark);color:#fff}
+.subject-tabs a span{font:600 12px var(--sans);opacity:.84}.subject-scope{margin:8px 0 18px;background:#eff3ea}
+.subject-source-row,.subject-crosslinks{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;font-size:12px}.subject-source-row a,.subject-provenance a{text-underline-offset:3px}
+.subject-toolbar{margin:20px 0}.subject-basis{display:block;font-size:11px;color:var(--muted);margin:6px 0}.subject-table .table-cost-basis{max-width:26ch}.subject-table .school-link{text-decoration:none}.subject-table .school-link:hover{text-decoration:underline}
+.subject-dossier{max-width:1120px}.subject-dossier>.page-heading{margin:20px 0}.subject-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.subject-detail-grid>section{overflow-wrap:anywhere}.subject-detail-grid strong{color:var(--ink)}.subject-dossier .source-links a{font-size:12px}.subject-dossier .source-links{margin:12px 0 3px}
+.subject-topics{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:10px 0 14px;list-style:none}.subject-topics li{padding:3px 8px;background:#ecf0e7;border-radius:4px;font-size:13px}
+.subject-awards{display:grid;justify-items:start;gap:6px}.subject-fee strong{display:block;font:500 26px var(--serif)}.subject-provenance{display:flex;align-items:baseline;flex-wrap:wrap;gap:12px;margin-top:20px;padding:12px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.field-results{margin-bottom:24px}.subject-crosslinks{margin:14px 0}.subject-table th[scope=row]{min-width:180px}.subject-table td:first-child{min-width:88px}
+@media(max-width:720px){.subject-detail-grid{grid-template-columns:1fr}.subject-tabs a{padding:7px 10px;gap:6px}.subject-tabs{gap:5px}.subject-toolbar{align-items:stretch}.subject-toolbar .search{width:100%}.subject-source-row{align-items:flex-start}.subject-table table{min-width:730px}}
+.subject-courses{margin:14px 0}.subject-courses div{display:flex;gap:12px;align-items:baseline;margin:4px 0}.subject-courses dt{min-width:90px;font-weight:600}.subject-courses dd{margin:0;color:var(--muted)}
+
+.award-subject-links { flex: 1 0 100%; border-top: 1px solid var(--line); padding-top: .5rem; }
+.award-subject-links summary { cursor: pointer; font-weight: 600; }
+.award-subject-links div { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .6rem 0; }

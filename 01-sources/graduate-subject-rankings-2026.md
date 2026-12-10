@@ -1,0 +1,23 @@
+# Graduate subject rankings for Fall 2027
+
+Checked 10 December 2026. The five fields cover 154 school–field records at 51 US universities. A row identifies the ranked department, the master’s route researched and any restrictions on external admission. A university can appear under several subjects.
+
+| Field | Schools | U.S. News graduate selection | Ranking evidence |
+| --- | --- | --- | --- |
+| EE | 30 | Electrical / Electronic / Communications Engineering, through rank 30 | [U.S. News](https://www.usnews.com/best-graduate-schools/top-engineering-schools/electrical-engineering-rankings) · [2026 table](https://www.forwardpathway.us/us-colleges-ranking/engineering-grad-electrical-electronic-communications) |
+| ME | 30 | Mechanical Engineering, including five schools tied at 26 | [U.S. News](https://www.usnews.com/best-graduate-schools/top-engineering-schools/mechanical-engineering-rankings) · [2026 table](https://www.forwardpathway.us/us-colleges-ranking/engineering-grad-mechanical-engineering) |
+| BioE | 31 | Biomedical Engineering / Bioengineering, including all three schools tied at 29 | [U.S. News](https://www.usnews.com/best-graduate-schools/top-engineering-schools/biomedical-rankings) · [2026 table](https://www.forwardpathway.us/us-colleges-ranking/engineering-grad-biomedical-engineering) |
+| DS | 30 | Statistics, through rank 30. The degree at each university can be data science, statistics or applied statistics. | [U.S. News](https://www.usnews.com/best-graduate-schools/top-science-schools/statistics-rankings) · [2026 table](https://www.forwardpathway.us/us-colleges-ranking/science-grad-statistics) |
+| AI/ML | 22 + 11 | The full Artificial Intelligence specialty, supplemented by the highest-ranked remaining graduate CS departments through the group tied at 27 | [AI publisher](https://www.usnews.com/best-graduate-schools/top-science-schools/artificial-intelligence-rankings) · [AI table](https://www.forwardpathway.us/us-colleges-ranking/computer-science-grad-artificial-intelligence) · [CS publisher](https://www.usnews.com/best-graduate-schools/top-science-schools/computer-science-rankings) · [CS table](https://www.forwardpathway.us/us-colleges-ranking/computer-science-grad) |
+
+The edition is the U.S. News release of 7 April 2026. Positions were transcribed from the linked Forward Pathway reproductions because direct access to the complete publisher tables was unavailable. The tables also contain undergraduate prices and admissions data. Each graduate profile instead draws its costs and requirements from the relevant university. [Publisher announcement](https://www.prnewswire.com/news-releases/us-news-unveils-2026-best-graduate-schools-302735056.html)
+
+Berkeley’s Statistics department confirms its second place. Georgia Tech reports the ranks of its engineering specialties, and NC State lists Statistics at a tie for 18th. UMass supplies an additional CS cross-check. These announcements corroborate selected positions. [Berkeley Statistics](https://statistics.berkeley.edu/about/news/us-news-world-report-ranks-berkeley-statistics-2) · [Georgia Tech Engineering](https://coe.gatech.edu/news/2026/04/engineering-grad-programs-remain-no-4-2026-rankings) · [NC State](https://uda.ncsu.edu/institutional-analytics/rankings/) · [UMass](https://www.cics.umass.edu/news/2026-graduate-rankings)
+
+## Reading a school record
+
+- The degree and study route identify the campus, delivery format and admission exceptions. A campus designation describes the format. Consult the linked checklist for current application availability.
+- The curriculum combines a degree-specific overview with subject examples from the university. Of the 154 records, 152 link to course codes. Cornell and UChicago describe their new AI curricula by course name. Fall 2027 timetables and the availability of named faculty to supervise new students require confirmation.
+- Tuition carries its published billing basis and year. Figures may cover a credit, term, year or full program. Fee-inclusive figures specify their coverage. Nonresident rates are used for the relevant public-school schedules when available. Estimates and earlier-year benchmarks retain their labels.
+- Each internship section states whether the degree offers a practicum, an internship option or university recruiting support. Where the university has not published a placement rate for this degree, the entry leaves the probability open.
+- Funding sources and shared award IDs link to eligibility and deadline information. External funding, departmental appointments, work experience and citizenship or residence conditions apply to different routes.

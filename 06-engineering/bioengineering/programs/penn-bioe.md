@@ -4,7 +4,7 @@ Checked: 2026-12-10. Preliminary program research.
 
 ## Ranking and degree route
 
-Selected from official university program sources. A subject ranking has not been researched.
+The department is #9 = in U.S. News 2026 Biomedical Engineering / Bioengineering. The ranking selects the university for BioE. [Published ranking table](https://www.forwardpathway.us/us-colleges-ranking/engineering-grad-biomedical-engineering)
 
 University: University of Pennsylvania
 

@@ -4,7 +4,7 @@ Checked: 2026-12-10. Preliminary program research.
 
 ## Ranking and degree route
 
-Selected from official university program sources. A subject ranking has not been researched.
+This additional university dossier is outside the five graduate subject selections.
 
 University: Northeastern University
 

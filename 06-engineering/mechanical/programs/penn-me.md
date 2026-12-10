@@ -4,7 +4,7 @@ Checked: 2026-12-10. Preliminary program research.
 
 ## Ranking and degree route
 
-Selected from official university program sources. A subject ranking has not been researched.
+The department is #16 = in U.S. News 2026 Mechanical Engineering. The ranking selects the university for ME. [Published ranking table](https://www.forwardpathway.us/us-colleges-ranking/engineering-grad-mechanical-engineering)
 
 University: University of Pennsylvania
 

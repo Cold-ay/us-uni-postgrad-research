@@ -4,7 +4,7 @@ Checked: 2026-12-10. Preliminary program research.
 
 ## Ranking and degree route
 
-Selected from official university program sources. A subject ranking has not been researched.
+The department is #1 in U.S. News 2026 Graduate Artificial Intelligence specialty. The ranking selects the university for AI/ML. [Published ranking table](https://www.forwardpathway.us/us-colleges-ranking/computer-science-grad-artificial-intelligence)
 
 University: Carnegie Mellon University
 
