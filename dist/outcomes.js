@@ -1240,6 +1240,50 @@ export const outcomeCards = {
     "match": "different-route",
     "matchCaveat": "Catalog princeton-cs. CRITICAL: CS department will NOT accept master's applications for Fall 2027. Historically fully funded via TAships. Join useful for archive but not an active Fall 2027 apply target."
   },
+  "cmu-msml": {
+    "school": "Carnegie Mellon University",
+    "program": "MS in Machine Learning (MLD)",
+    "degree": "MS",
+    "internship_rate": "unknown (typical internship semesters=1.0 in SCS comparison; cohort % unknown)",
+    "full_time_placement": "87% employed; 13% continued education — SCS comparison grads Aug/Dec 2024 & May 2025 (n=57).",
+    "notable_employers": [
+      "Meta",
+      "Microsoft",
+      "Apple",
+      "Capital One",
+      "Tesla"
+    ],
+    "big_tech_or_top_firm_signal": "Very high. Popular employers Meta/Microsoft/Apple/Tesla/Capital One. Median salary $160,000; avg $162,618 (17 salaries). Selectivity ~15.1% (106/700).",
+    "sample_alumni_paths": [
+      "Industry ML/SWE at Meta, Microsoft, Apple, Tesla",
+      "PhD continuation at Princeton, CMU, Harvard, UT Austin (schools by popularity)"
+    ],
+    "referral_network_notes": "SCS/MLD alumni density in Big Tech ML orgs; formal referral ease unknown.",
+    "difficulty_notes": "Selective (~15%); strong math/CS prerequisites; summer practicum required.",
+    "sources": [
+      {
+        "title": "CMU MLD – Primary MS in Machine Learning",
+        "url": "https://www.ml.cmu.edu/academics/primary-ms-machine-learning-masters.html",
+        "access_date": "2026-10-20"
+      },
+      {
+        "title": "SCS Master's Programs Comparison",
+        "url": "https://www.cs.cmu.edu/education/masters/programs-comparison",
+        "access_date": "2026-10-20"
+      },
+      {
+        "title": "SCS MS Comparison Excel",
+        "url": "https://www.cs.cmu.edu/education/masters/resources/scs-ms-program-comparison.xlsx",
+        "access_date": "2026-10-20"
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Official SCS comparison Excel: MSML employment %, employers, salaries.",
+    "last_updated": "2026-10-20",
+    "pathProgramId": "cmu-msml",
+    "routeMismatch": false,
+    "match": "same-route"
+  },
   "chicago-mba": {
     "school": "University of Chicago Booth School of Business",
     "program": "Full-Time MBA",
@@ -5677,52 +5721,6 @@ export const outcomeCards = {
   }
 };
 export const unlinkedOutcomeCards = {
-  "cmu-msml": {
-    "school": "Carnegie Mellon University",
-    "program": "MS in Machine Learning (MLD)",
-    "degree": "MS",
-    "internship_rate": "unknown (typical internship semesters=1.0 in SCS comparison; cohort % unknown)",
-    "full_time_placement": "87% employed; 13% continued education — SCS comparison grads Aug/Dec 2024 & May 2025 (n=57).",
-    "notable_employers": [
-      "Meta",
-      "Microsoft",
-      "Apple",
-      "Capital One",
-      "Tesla"
-    ],
-    "big_tech_or_top_firm_signal": "Very high. Popular employers Meta/Microsoft/Apple/Tesla/Capital One. Median salary $160,000; avg $162,618 (17 salaries). Selectivity ~15.1% (106/700).",
-    "sample_alumni_paths": [
-      "Industry ML/SWE at Meta, Microsoft, Apple, Tesla",
-      "PhD continuation at Princeton, CMU, Harvard, UT Austin (schools by popularity)"
-    ],
-    "referral_network_notes": "SCS/MLD alumni density in Big Tech ML orgs; formal referral ease unknown.",
-    "difficulty_notes": "Selective (~15%); strong math/CS prerequisites; summer practicum required.",
-    "sources": [
-      {
-        "title": "CMU MLD – Primary MS in Machine Learning",
-        "url": "https://www.ml.cmu.edu/academics/primary-ms-machine-learning-masters.html",
-        "access_date": "2026-10-20"
-      },
-      {
-        "title": "SCS Master's Programs Comparison",
-        "url": "https://www.cs.cmu.edu/education/masters/programs-comparison",
-        "access_date": "2026-10-20"
-      },
-      {
-        "title": "SCS MS Comparison Excel",
-        "url": "https://www.cs.cmu.edu/education/masters/resources/scs-ms-program-comparison.xlsx",
-        "access_date": "2026-10-20"
-      }
-    ],
-    "confidence": "high",
-    "confidence_reason": "Official SCS comparison Excel: MSML employment %, employers, salaries.",
-    "last_updated": "2026-10-20",
-    "pathProgramId": "cmu-msml",
-    "routeMismatch": true,
-    "routeMismatchNotes": "NOT in catalog rankedSchools[].id — specialized SCS ML master's. Do not invent catalog_id.",
-    "match": "different-route",
-    "matchCaveat": "NOT in catalog rankedSchools[].id — specialized SCS ML master's. Do not invent catalog_id."
-  },
   "cmu-mcds": {
     "school": "Carnegie Mellon University",
     "program": "Master of Computational Data Science (MCDS)",
@@ -5858,52 +5856,6 @@ export const outcomeAdjacentByCatalogId = {
 };
 export const outcomeSpecialtyByCatalogId = {
   "cmu-mscs": [
-    {
-      "school": "Carnegie Mellon University",
-      "program": "MS in Machine Learning (MLD)",
-      "degree": "MS",
-      "internship_rate": "unknown (typical internship semesters=1.0 in SCS comparison; cohort % unknown)",
-      "full_time_placement": "87% employed; 13% continued education — SCS comparison grads Aug/Dec 2024 & May 2025 (n=57).",
-      "notable_employers": [
-        "Meta",
-        "Microsoft",
-        "Apple",
-        "Capital One",
-        "Tesla"
-      ],
-      "big_tech_or_top_firm_signal": "Very high. Popular employers Meta/Microsoft/Apple/Tesla/Capital One. Median salary $160,000; avg $162,618 (17 salaries). Selectivity ~15.1% (106/700).",
-      "sample_alumni_paths": [
-        "Industry ML/SWE at Meta, Microsoft, Apple, Tesla",
-        "PhD continuation at Princeton, CMU, Harvard, UT Austin (schools by popularity)"
-      ],
-      "referral_network_notes": "SCS/MLD alumni density in Big Tech ML orgs; formal referral ease unknown.",
-      "difficulty_notes": "Selective (~15%); strong math/CS prerequisites; summer practicum required.",
-      "sources": [
-        {
-          "title": "CMU MLD – Primary MS in Machine Learning",
-          "url": "https://www.ml.cmu.edu/academics/primary-ms-machine-learning-masters.html",
-          "access_date": "2026-10-20"
-        },
-        {
-          "title": "SCS Master's Programs Comparison",
-          "url": "https://www.cs.cmu.edu/education/masters/programs-comparison",
-          "access_date": "2026-10-20"
-        },
-        {
-          "title": "SCS MS Comparison Excel",
-          "url": "https://www.cs.cmu.edu/education/masters/resources/scs-ms-program-comparison.xlsx",
-          "access_date": "2026-10-20"
-        }
-      ],
-      "confidence": "high",
-      "confidence_reason": "Official SCS comparison Excel: MSML employment %, employers, salaries.",
-      "last_updated": "2026-10-20",
-      "pathProgramId": "cmu-msml",
-      "routeMismatch": true,
-      "routeMismatchNotes": "NOT in catalog rankedSchools[].id — specialized SCS ML master's. Do not invent catalog_id.",
-      "match": "different-route",
-      "matchCaveat": "NOT in catalog rankedSchools[].id — specialized SCS ML master's. Do not invent catalog_id."
-    },
     {
       "school": "Carnegie Mellon University",
       "program": "Master of Computational Data Science (MCDS)",

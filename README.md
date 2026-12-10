@@ -1,6 +1,6 @@
 # US postgraduate research — Fall 2027
 
-A public reference for comparing US master’s routes in computer science and full-time MBA programs. No tuition budget or US location limit is applied. Hong Kong and Taiwan scholarship eligibility must be checked separately.
+A public reference for comparing US master’s routes in engineering, data science, AI and machine learning, computer science, business and finance. No tuition budget or US location limit is applied. Hong Kong and Taiwan scholarship eligibility must be checked separately.
 
 The website covers **30 MBA schools and 33 graduate CS departments** in the U.S. News April 2026 release, preserving ties through numeric rank 30. These are two separate rankings. CS department positions do not rank the particular MS or MEng listed.
 
@@ -11,7 +11,7 @@ The website covers **30 MBA schools and 33 graduate CS departments** in the U.S.
 - [Shared scholarship library](04-scholarships/README.md)
 - [Research methodology and other sources](01-sources/source-guide.md)
 
-Checked 19 October 2026. Ranked-school coverage is complete through the cutoff; program research remains preliminary. Eight profiles have 2026–27 tuition references. Other tuition, most individual faculty profiles, scholarship eligibility and internship outcomes remain explicitly unverified. No missing price is treated as zero, and no internship is described as easy based on ranking alone.
+The 10 December 2026 research adds 10 campus-based degrees across five subjects. Compare Penn and Northeastern in [electrical](06-engineering/electrical/programs/penn-ee.md), [mechanical](06-engineering/mechanical/programs/penn-me.md) and [bioengineering](06-engineering/bioengineering/programs/penn-bioe.md), then explore [data science](07-data-science/programs/neu-ds.md) and [AI and machine learning](08-ai-machine-learning/programs/cmu-msml.md). Penn’s joint DSAI degree has one dossier and appears under both subjects. Each profile lists its tuition billing unit and reference year, admissions evidence, faculty example, internship route and funding sources.
 
 The direct U.S. News tables were inaccessible. Positions are reported from Clear Admit (MBA) and IvyPath Advisory (CS), with selected university cross-checks. Every profile carries a source link; the source note explains the verification limit.
 

@@ -1,0 +1,71 @@
+# Carnegie Mellon · ML — MS
+
+Checked: 2026-12-10. Preliminary program research.
+
+## Ranking and degree route
+
+Selected from official university program sources. A subject ranking has not been researched.
+
+University: Carnegie Mellon University
+
+Degree route: MS in Machine Learning
+
+Application status: Fall 2027 application closed
+
+## Academic direction
+
+The standard master’s includes six core courses, three electives and a practicum. A prepared student can finish in three semesters.
+
+Orientation: Statistical learning and computational methods
+
+Faculty and supervision: Aarti Singh researches machine learning for decision-making.
+
+## Tuition and application timing
+
+$31,100 — Tuition per fall or spring semester; 2026–27.
+
+2026–27 published rate. Fall 2027 pricing is unverified.
+
+A summer spent only on the ML practicum carries no tuition or fees. The annual tuition reference covers two semesters.
+
+Application timing: Final deadline passed · 9 Dec 2026, 3 p.m. Eastern. Confirm deadline time zone and personal requirements on the official page.
+
+## Application requirements
+
+As of 2026-12-10.
+
+- GRE: optional
+- Letters of recommendation: required — count 3
+- Statement of purpose: required — Explain your preparation, interests and goals for this degree.
+- Resume: required — Submit your current résumé.
+- Transcripts: required — Upload your academic transcripts. Consult the admissions checklist for translation and official-copy instructions.
+- Fee: $100 — The early application rate was $80.
+- Other: Prepare for programming-intensive coursework, probability, statistics, linear algebra and calculus.
+
+- [Graduate admissions](https://www.cs.cmu.edu/education/graduate-admissions)
+- [ML admissions](https://ml.cmu.edu/academics/primary-ms-machine-learning-masters)
+
+## Internships
+
+The required practicum can be an ML internship or a research project. An employer placement is not required to complete it.
+
+## Funding
+
+The ML department provides no financial support for this MS. Its finance page lists external fellowship resources.
+
+Shared scholarship IDs: No verified award links yet. See the [scholarship library](../../04-scholarships/README.md).
+
+## Sources
+
+- [Program / academic source](https://ml.cmu.edu/academics/primary-ms-machine-learning-masters)
+- [Tuition and funding](https://ml.cmu.edu/academics/ms-finance)
+- [Graduate admissions](https://www.cs.cmu.edu/education/graduate-admissions)
+- [Faculty research](https://www.cmu.edu/news/experts/aarti.singh)
+
+## Outstanding evidence
+
+- Fall 2027 tuition, mandatory fees and total degree budget
+- Individual faculty fit and availability for master’s supervision
+- Internship outcomes with cohort, denominator and international-student breakdown
+- Personal scholarship eligibility and deadlines
+- THE / QS comparison in the correct category

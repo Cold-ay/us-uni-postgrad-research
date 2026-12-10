@@ -1,3 +1,4 @@
+import { additionalAreas } from './areas.js';
 export const rankingEdition = 'April 2026 release';
 export const rankingSources = {
   Business: {
@@ -38,12 +39,13 @@ export function paginate(list, page = 1, size = 12) {
 
 /** A display group has one publisher and edition, independent of degree area. */
 export function programRanking(p) {
+  if (p.ranking === null) return { key:p.area, title:p.area, label:'Rank not researched', publisher:'University program research', edition:p.checked };
   if (p.track === 'quant-mfe') return { key: 'quant-mfe', publisher: 'QuantNet', edition: '2026', label: p.quantNetRank2026 == null ? 'Unranked' : `#${p.quantNetRank2026}`, title: 'Quantitative finance / financial engineering' };
   if (p.area === 'Finance') return { key: 'finance', publisher: 'TFE Times', edition: '2026', label: rankLabel(p), title: 'Master of Finance (MSF) programs' };
   return { key: p.area, publisher: 'U.S. News', edition: rankingEdition, label: rankLabel(p), title: p.area === 'Business' ? 'Full-time MBA' : 'Graduate computer science departments' };
 }
 export function rankingDisplayPrograms(list) {
-  const order = new Map(['Business','Computer science','finance','quant-mfe'].map((key,i)=>[key,i]));
+  const order = new Map(['Business','Computer science','finance','quant-mfe',...additionalAreas.map(a => a.area)].map((key,i)=>[key,i]));
   return [...list].sort((a,b) => order.get(programRanking(a).key)-order.get(programRanking(b).key)
     || ((a.track === 'quant-mfe' ? a.quantNetRank2026 : a.rank) ?? Infinity)-((b.track === 'quant-mfe' ? b.quantNetRank2026 : b.rank) ?? Infinity)
     || a.short.localeCompare(b.short));

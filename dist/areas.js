@@ -16,6 +16,17 @@ export const QUANT_MFE_CATALOG_IDS = [
   'stanford-mcf',
 ];
 
+export const additionalAreas = [
+  ['Electrical engineering', '-ee', '06-engineering/electrical'],
+  ['Mechanical engineering', '-me', '06-engineering/mechanical'],
+  ['Bioengineering', '-bioe', '06-engineering/bioengineering'],
+  ['Data science', '-ds', '07-data-science'],
+  ['AI & machine learning', '-aiml', '08-ai-machine-learning'],
+].map(([area, catalogIdSuffix, folder]) => ({
+  area, catalogIdSuffix, folder, kind:'MS', tabShort:area, color:'sage',
+  statTitle:area, statSubtitle:'University program research', csvCategory:area,
+}));
+
 export const PROGRAM_AREAS = [
   {
     area: 'Computer science',
@@ -59,6 +70,7 @@ export const PROGRAM_AREAS = [
     csvCategory: 'Master of Finance (MSF)',
     sortOrder: 3,
   },
+  ...additionalAreas,
 ];
 
 /** Intended catalog id convention for future MSF ingest: `{school-key}-msf` (parallel to `-cs` / `-mba`). */
@@ -93,6 +105,7 @@ export function rankingSourceShortLabel(area) {
 export function isCatalogProgramId(id) {
   if (!id || typeof id !== 'string') return false;
   return PROGRAM_AREAS.some(a => id.endsWith(a.catalogIdSuffix))
+    || id === 'cmu-msml'
     || id.endsWith('-mscs')
     || id.endsWith('-msft')
     || id.endsWith('-mif')
@@ -103,6 +116,7 @@ export function isCatalogProgramId(id) {
 
 export function catalogIdArea(id) {
   if (!id) return null;
+  if (id === 'cmu-msml') return 'AI & machine learning';
   if (id.endsWith('-mscs')) return 'Computer science';
   // Locked Finance ids that do not use the classic -msf suffix.
   if (id.endsWith('-msft') || id.endsWith('-mif') || id.endsWith('-msfe') || id.endsWith('-qfin')) return 'Finance';

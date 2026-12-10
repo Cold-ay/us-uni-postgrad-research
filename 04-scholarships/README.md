@@ -72,6 +72,9 @@ Audience: general master's applicants, with explicit Hong Kong and Taiwan eligib
 | SCH-064 | [Taiwan MOE Subsidized Study-Abroad Loan (教育部補助留學生就學貸款) — LOAN](opportunities/tw-moe-study-loan.md) | Recognised foreign master's/doctoral degrees | Rolling (bank-administered) |
 | SCH-065 | [Tepper Teach For America / AmeriCorps Scholarship](opportunities/tepper-tfa-americorps.md) | cmu-mba | Automatic for corps alumni |
 | SCH-066 | [Berkeley Haas Center for Responsible Business Fellowship (supplemental)](opportunities/haas-crb-fellowship.md) | berkeley-mba | Supplemental application via scholarship portal |
+| SCH-155 | [Northeastern Engineering Dean’s Scholarships](opportunities/northeastern-engineering-deans.md) | neu-ee, neu-me, neu-bioe | Automatic consideration at admission |
+| SCH-156 | [Penn Engineering Graduate Scholarship](opportunities/penn-engineering-graduate.md) | penn-ee, penn-me, penn-bioe, penn-ds | Automatic consideration at admission |
+| SCH-157 | [Northeastern Double Husky Scholarship](opportunities/northeastern-double-husky.md) | neu-ee, neu-me, neu-bioe, neu-ds, neu-aiml | Alumni eligibility to verify |
 
 For each award, track: citizenship/residency; eligible degree/field/institution; degree-date restrictions; amount and coverage; duration/renewal; separate application; nomination; deadline/timezone; required documents; service/return obligations; other-award stacking; admission dependency; and applicable program IDs. Unknown conditions remain unknown.
 

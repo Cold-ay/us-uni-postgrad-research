@@ -5,7 +5,6 @@ const root = path.resolve(import.meta.dirname, '..');
 
 /** Research-only path cards with no catalog row — show on related catalog dossier when listed here. */
 const UNLINKED_ATTACH_TO_CATALOG = {
-  'cmu-msml': 'cmu-mscs',
   'cmu-mcds': 'cmu-mscs',
   'cmu-msaii': 'cmu-mscs',
 };
@@ -110,6 +109,12 @@ function normalizeV2CatalogCard(card) {
     match: route_mismatch ? 'different-route' : 'same-route',
     ...(route_mismatch && route_mismatch_notes ? { matchCaveat: route_mismatch_notes } : {}),
   };
+  // The original batch predates the dedicated MSML dossier. Its cohort is the exact degree.
+  if (program_id === 'cmu-msml' && catalog_id === null) {
+    delete normalized.routeMismatchNotes;
+    delete normalized.matchCaveat;
+    return { catalogId: program_id, card: {...normalized, match:'same-route', routeMismatch:false} };
+  }
   return { catalogId: catalog_id, card: normalized };
 }
 

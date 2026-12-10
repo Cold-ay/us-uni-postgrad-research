@@ -1,3 +1,5 @@
+import { engineeringPrograms } from './engineering-programs.js';
+import { engineeringAwards } from './engineering-awards.js';
 import { rankedSchools } from './catalog.js';
 import { rankingSources, rankingEdition } from './rankings.js';
 import { colorForArea, folderForArea, kindForArea, programAreaByName } from './areas.js';
@@ -49,7 +51,7 @@ const seedPrograms = [
     ]
   }
 ];
-export const programs = rankedSchools.map(row => {
+export const programs = [...rankedSchools, ...engineeringPrograms].map(row => {
   const seed = seedPrograms.find(p => p.id === row.id) || {};
   const detail = researchDetails[row.id] || {};
   const areaRanking = rankingSources[row.area];
@@ -73,15 +75,15 @@ export const programs = rankedSchools.map(row => {
     ...seed, ...row, ...detail,
     summary: detail.academic || row.academic,
     tied: row.rank != null && rankedSchools.filter(p => p.area === row.area && p.rank === row.rank).length > 1,
-    ranking, rankingEdition,
+    ranking: ranking ?? null, rankingEdition: ranking ? rankingEdition : null,
     outcome: outcomeCards[row.id] || null,
     outcomeAdjacent: outcomeAdjacentByCatalogId[row.id] || [],
     outcomeSpecialty: outcomeSpecialtyByCatalogId[row.id] || [],
     note: `${folderForArea(row.area)}/programs/${row.id}.md`,
     sources: [...new Map([
       ['Program / academic source', detail.programUrl || row.programUrl],
-      ...(seed.sources || []), ...(detail.sources || []),
-      ...(detail.track === 'quant-mfe'
+      ...(seed.sources || []), ...(row.sources || []), ...(detail.sources || []),
+      ...(!ranking ? [] : detail.track === 'quant-mfe'
         ? [[`QuantNet 2026 MFE ranking via ${ranking.reproductionName}`, ranking.reproduction]]
         : row.area === 'Finance'
           ? [[`TFE Times 2026 MSF rank via ${areaRanking.reproductionName}`, areaRanking.reproduction]]
@@ -214,20 +216,9 @@ export const scholarships = [
   { id: 'SCH-144', name: 'Columbia Engineering Graduate Fellowship in Engineering for Change', scope: 'columbia-ieor-mfe', state: 'Separate application after Engineering application submitted', tone: 'amber', type: 'Fellowship · Need/Merit', description: 'Partial tuition fellowship for MS students who have experienced extraordinary challenges in engineering endeavors and who demonstrate financial need. Apply after submitting Columbia Engineering application.', eligibility: 'Columbia Engineering MS applicants/admits who apply for the fellowship; financial need + extraordinary challenges. No citizenship carve-out on published blurb.', amount: 'Partial tuition (amount unpublished)', deadline: 'After Columbia Engineering application submission', note: '04-scholarships/opportunities/columbia-engineering-for-change.md', url: 'https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities', category: 'Need-Based', awardType: 'fellowship', hkEligible: 'yes', twEligible: 'yes', intlEligible: 'yes', prcEligible: 'yes' },
   { id: 'SCH-145', name: 'UChicago Financial Mathematics Merit-Based Funding', scope: 'chicago-finmath', state: 'Automatic with admission', tone: 'green', type: 'Scholarship · Merit-Based', description: 'All applicants to the Financial Mathematics program — including both international and part-time applicants — are considered for merit-based funding from the program. No additional paperwork; funding decisions announced with admissions decisions.', eligibility: 'All FinMath applicants including international and part-time. Explicitly open to international applicants on the tuition page.', amount: 'Not published on current tuition page (historical QuantNet notes of % tuition tiers not treated as official)', deadline: 'With admission (automatic)', note: '04-scholarships/opportunities/chicago-finmath-merit.md', url: 'https://finmath.uchicago.edu/admissions/tuition/', category: 'Merit-Based', awardType: 'scholarship', hkEligible: 'yes', twEligible: 'yes', intlEligible: 'yes', prcEligible: 'yes' },
   { id: 'SCH-146', name: 'Georgia Tech MS-QCF Graduate Teaching / Graduate Assistantships', scope: 'gt-qcf', state: 'Select students during program', tone: 'amber', type: 'Assistantship · Merit/Service', description: 'GTA (tuition waiver + monthly salary) and GA (hourly salary) awarded to select QCF students throughout the program. Program page: typically over half of students have some opportunity for funding at some point. Not an automatic admission offer; competitive/select.', eligibility: 'Enrolled MS-QCF students selected for GTA/GA. International students are not eligible for federal/state aid but assistantships are the primary institutional funding path described for the program.', amount: 'GTA: tuition waiver + stipend (amounts unpublished on QCF page); GA: hourly (unpublished)', deadline: 'During program (select awards; not a separate pre-admit open scholarship form on QCF funding page)', note: '04-scholarships/opportunities/gt-qcf-gta.md', url: 'https://qcf.gatech.edu/prospective-students/tuition-costs-and-funding-opportunites', category: 'Assistantship', awardType: 'assistantship', hkEligible: 'yes', twEligible: 'yes', intlEligible: 'yes', prcEligible: 'yes' },
-  { id: 'SCH-147', name: 'Stanford ICME Limited MS Teaching/Course & Research Assistantships', scope: 'stanford-mcf', state: 'Competitive; not guaranteed; often via faculty/CA application after enrollment', tone: 'amber', type: 'Assistantship · Merit/Service', description: 'ICME does not offer guaranteed financial support for MS students. Limited TA/CA and occasional RA appointments may cover 8–10 units tuition plus salary at 50% time (20 hrs/week); reduced 25% appointments possible. MCF FAQ: admissions need-blind; no practice of linking guaranteed financial support to admission offers.', eligibility: 'ICME MS students (including MCF track) who secure competitive TA/CA or RA. RA typically via faculty contact; TA/CA via ICME CA application (SUNet). Open without citizenship lock on ICME funding page; federal loans US-only.', amount: 'Tuition coverage 8–10 units + monthly salary at standard assistantship rates (exact $ unpublished on ICME page)', deadline: 'After enrollment / faculty arrangement (not automatic with admission)', note: '04-scholarships/opportunities/stanford-icme-ms-assistantship.md', url: 'https://icme.stanford.edu/academics-admission/graduate-funding', category: 'Assistantship', awardType: 'assistantship', hkEligible: 'yes', twEligible: 'yes', intlEligible: 'yes', prcEligible: 'yes' }
+  { id: 'SCH-147', name: 'Stanford ICME Limited MS Teaching/Course & Research Assistantships', scope: 'stanford-mcf', state: 'Competitive; not guaranteed; often via faculty/CA application after enrollment', tone: 'amber', type: 'Assistantship · Merit/Service', description: 'ICME does not offer guaranteed financial support for MS students. Limited TA/CA and occasional RA appointments may cover 8–10 units tuition plus salary at 50% time (20 hrs/week); reduced 25% appointments possible. MCF FAQ: admissions need-blind; no practice of linking guaranteed financial support to admission offers.', eligibility: 'ICME MS students (including MCF track) who secure competitive TA/CA or RA. RA typically via faculty contact; TA/CA via ICME CA application (SUNet). Open without citizenship lock on ICME funding page; federal loans US-only.', amount: 'Tuition coverage 8–10 units + monthly salary at standard assistantship rates (exact $ unpublished on ICME page)', deadline: 'After enrollment / faculty arrangement (not automatic with admission)', note: '04-scholarships/opportunities/stanford-icme-ms-assistantship.md', url: 'https://icme.stanford.edu/academics-admission/graduate-funding', category: 'Assistantship', awardType: 'assistantship', hkEligible: 'yes', twEligible: 'yes', intlEligible: 'yes', prcEligible: 'yes' },
+  ...engineeringAwards,
 ];
-
-
-
-
-
-
-
-
-
-
-
-
 
 export const sources = [
   { name: 'Times Higher Education', tag: 'RANKINGS', initials: 'THE', text: 'Subject-level research and institutional context for computer science and business & economics.', limit: 'Record the edition and subject. Rankings do not establish individual master’s outcomes.', url: 'https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-subject-2026-methodology' },
@@ -239,7 +230,7 @@ export const sources = [
 ];
 export function filterPrograms(query = '', area = 'All programs', status = 'All routes') {
   const q = query.trim().toLowerCase();
-  return programs.filter(p => (area === 'All programs' || p.area === area)
+  return programs.filter(p => (area === 'All programs' || p.area === area || p.relatedAreas?.includes(area))
     && (status === 'All routes' || (status === 'Restrictions & exceptions' ? p.availabilityType !== 'verify' : Number.isFinite(p.tuition)))
     && `${p.university} ${p.short} ${p.degree} ${p.area} ${p.kind} ${p.orientation} ${p.academic}`.toLowerCase().includes(q));
 }

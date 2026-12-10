@@ -9,16 +9,15 @@ import {
   outcomeSpecialtyByCatalogId,
   outcomeBatchMeta,
 } from '../dist/outcomes.js';
-import { rankedSchools } from '../dist/catalog.js';
 
-const catalogIds = new Set(rankedSchools.map(r => r.id));
+const catalogIds = new Set(programs.map(r => r.id));
 const allowedConfidence = new Set(['high', 'medium', 'low']);
 
 test('outcome card keys map only to known catalog program ids', () => {
   for (const id of Object.keys(outcomeCards)) {
     assert.ok(catalogIds.has(id), `unknown catalog id: ${id}`);
   }
-  assert.equal(Object.keys(outcomeCards).length, 105);
+  assert.equal(Object.keys(outcomeCards).length, 106);
 });
 
 test('batch meta includes batch-002 through batch-005 schema v2', () => {
@@ -52,14 +51,14 @@ test('batch meta includes batch-002 through batch-005 schema v2', () => {
   assert.equal(outcomeBatchMeta[4].required_targets_complete, true);
 });
 
-test('null catalog_id cards stay unlinked and attach as CMU specialty only', () => {
-  assert.ok(unlinkedOutcomeCards['cmu-msml']);
+test('CMU MSML outcomes link to their own dossier and other specialties retain their scope', () => {
+  assert.equal(unlinkedOutcomeCards['cmu-msml'], undefined);
   assert.ok(unlinkedOutcomeCards['cmu-mcds']);
   assert.ok(unlinkedOutcomeCards['cmu-msaii']);
-  assert.equal(unlinkedOutcomeCards['cmu-msml'].routeMismatch, true);
-  assert.equal(Object.keys(unlinkedOutcomeCards).length, 3);
-  assert.equal(outcomeSpecialtyByCatalogId['cmu-mscs']?.length, 3);
-  assert.equal(outcomeCards['cmu-msml'], undefined);
+  assert.equal(outcomeCards['cmu-msml'].routeMismatch, false);
+  assert.equal(Object.keys(unlinkedOutcomeCards).length, 2);
+  assert.equal(outcomeSpecialtyByCatalogId['cmu-mscs']?.length, 2);
+  assert.equal(outcomeCards['cmu-msml'].match, 'same-route');
   assert.equal(outcomeCards['cmu-msaii'], undefined);
 });
 
@@ -184,7 +183,7 @@ test('batch-005 final gap-fill links all remaining catalog ids with display cave
 
 test('programs merge outcome by catalog id with route caveats where mapped', () => {
   const withOutcome = programs.filter(p => p.outcome);
-  assert.equal(withOutcome.length, 105);
+  assert.equal(withOutcome.length, 106);
   assert.equal(outcomeCards['ohio-msf'].pathProgramId, 'ohiostate-msf');
   assert.equal(outcomeCards['ucsd-msf'].pathProgramId, 'ucsd-rady-msf');
   assert.match(outcomeCards['ucsd-msf'].program, /Quantitative Finance|MQF/i);
@@ -234,9 +233,9 @@ test('programs merge outcome by catalog id with route caveats where mapped', () 
   assert.equal(gatech.outcomeAdjacent.length, 1);
   const cmu = programs.find(p => p.id === 'cmu-mscs');
   assert.equal(cmu.outcome.pathProgramId, 'cmu-mscs');
-  assert.equal(cmu.outcomeSpecialty.length, 3);
+  assert.equal(cmu.outcomeSpecialty.length, 2);
   assert.ok(cmu.outcomeSpecialty.some(c => c.pathProgramId === 'cmu-msaii'));
-  assert.equal(programs.filter(p => !p.outcome).length, 0);
+  assert.equal(programs.filter(p => p.ranking && !p.outcome).length, 0);
 });
 
 test('columbia-msfe outcomes are CBS MS Financial Economics, not IEOR placement', () => {

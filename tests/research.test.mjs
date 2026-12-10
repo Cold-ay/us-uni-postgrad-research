@@ -12,7 +12,7 @@ test('top-30 cutoff retains all ties and separates ranking categories', () => {
   assert.equal(mba.length,30); assert.equal(cs.length,33);
   const finance = programs.filter(p=>p.area==='Finance');
   assert.equal(finance.length, 42);
-  assert.equal(new Set(programs.map(p=>p.id)).size,105);
+  assert.equal(new Set(programs.map(p=>p.id)).size,115);
   assert.equal(mba.filter(p=>p.rank===29).length,2);
   assert.equal(cs.filter(p=>p.rank===27).length,7);
   assert.equal(cs.filter(p=>p.rank===1).length,3);
@@ -29,7 +29,7 @@ test('search combines names, academic topics and subject/status filters', () => 
   assert.equal(filterPrograms('','Business').length,30);
   assert.equal(filterPrograms('unresearched school').length,0);
   assert.ok(filterPrograms('thesis','Computer science').length>5);
-  assert.equal(filterPrograms('','All programs','With tuition reference').length,97);
+  assert.equal(filterPrograms('','All programs','With tuition reference').length,107);
 });
 test('restrictions remain visible and are not turned into open applications', () => {
   const restricted=filterPrograms('','Computer science','Restrictions & exceptions');
@@ -61,13 +61,13 @@ test('program sources, funding and original notebook files resolve', async () =>
     assert.ok(notes.some(n=>n.path===p.note));
     for(const id of p.scholarships) assert.ok(scholarships.some(s=>s.id===id));
     for(const [,url] of p.sources) assert.equal(new URL(url).protocol,'https:');
-    assert.ok(p.sources.some(([,url])=>url===p.ranking.reproduction));
+    assert.ok(p.sources.some(([,url])=>url===(p.ranking?.reproduction ?? p.programUrl)));
   }
   for(const s of scholarships) assert.ok(notes.some(n=>n.path===s.note));
-  assert.equal(notes.filter(n=>n.path.includes('/programs/')).length,105);
+  assert.equal(notes.filter(n=>n.path.includes('/programs/')).length,programs.length);
   for(const note of notes) assert.equal(note.body,await readFile(new URL('../'+note.path,import.meta.url),'utf8'));
   const csv=await readFile(new URL('../dist/ranked-programs.csv',import.meta.url),'utf8');
-  assert.equal(csv.trim().split('\n').length,106);
+  assert.equal(csv.trim().split('\n').length,programs.length+1);
 });
 test('policy radar brief merges baseline and delta items by id on Fall 2027 context', () => {
   assert.equal(policy.scanType, 'initial_baseline+delta');
@@ -135,8 +135,8 @@ test('shared scholarship records retain eligibility and expiry limits', () => {
   assert.ok(programs.find(p=>p.id==='stanford-cs').scholarships.includes('SCH-002'));
   assert.ok(!programs.find(p=>p.id==='harvard-cs').scholarships.includes('SCH-004'));
 });
-test('HK/TW scholarship batch rev2 + PRC batch1 + MSF batch1–4 + quant-mfe SCH-140–147: 125 live awards, eligibility updates, loan badge', () => {
-  assert.equal(scholarships.length, 125);
+test('HK/TW scholarship batch rev2 + PRC batch1 + MSF batch1–4 + quant-mfe SCH-140–147: engineering SCH-155–157, eligibility updates, loan badge', () => {
+  assert.equal(scholarships.length, 128);
   assert.ok(!scholarships.some(s => s.id === 'SCH-095'));
   assert.ok(!scholarships.some(s => s.id === 'SCH-105'));
   assert.ok(!scholarships.some(s => s.id === 'SCH-106'));
@@ -144,7 +144,7 @@ test('HK/TW scholarship batch rev2 + PRC batch1 + MSF batch1–4 + quant-mfe SCH
   assert.ok(!scholarships.some(s => s.id === 'SCH-115'));
   assert.ok(!scholarships.some(s => {
     const n = Number(s.id.replace('SCH-', ''));
-    return (n > 127 && n < 140) || n > 147;
+    return (n > 127 && n < 140) || (n > 147 && n < 155) || n > 157;
   }));
   for (const id of ['SCH-140', 'SCH-141', 'SCH-142', 'SCH-143', 'SCH-144', 'SCH-145', 'SCH-146', 'SCH-147']) {
     assert.ok(scholarships.some(s => s.id === id), id);
@@ -249,4 +249,21 @@ test('SCH-070 CSC outstanding self-financed window is CLOSED as of 2026-12-07 wi
   assert.match(note.body, /not an extension/);
   assert.match(note.body, /first-round recommendations still due 2027-01-25/);
   assert.match(note.body, new RegExp(amount.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+});
+
+test('each researched field has comparable programs, official sources and a single shared DSAI dossier', () => {
+  for (const area of ['Electrical engineering','Mechanical engineering','Bioengineering','Data science','AI & machine learning']) {
+    const rows = filterPrograms('',area);
+    assert.ok(new Set(rows.map(p=>p.university)).size >= 2,area);
+    for (const p of rows) {
+      assert.equal(p.rank,null);
+      assert.equal(p.ranking,null);
+      assert.ok(p.sources.some(([label])=>label==='Faculty research'));
+      assert.equal(p.applicationRequirements.as_of,'2026-12-10');
+    }
+  }
+  for (const area of ['Data science','AI & machine learning','All programs']) {
+    assert.equal(filterPrograms('',area).filter(p=>p.id==='penn-ds').length,1);
+  }
+  assert.equal(programs.find(p=>p.id==='cmu-msml').availabilityType,'closed');
 });

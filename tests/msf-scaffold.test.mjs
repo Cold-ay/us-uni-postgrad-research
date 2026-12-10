@@ -132,7 +132,7 @@ test('MSF area is registered with batch1–4 catalog programs plus florida-msft,
 
 test('program area filters include Finance alongside CS and MBA', () => {
   const tabs = programAreaFilterTabs();
-  assert.deepEqual(tabs, ['All programs', 'Computer science', 'Business', 'Finance']);
+  assert.deepEqual(tabs, ['All programs', 'Computer science', 'Business', 'Finance', 'Electrical engineering', 'Mechanical engineering', 'Bioengineering', 'Data science', 'AI & machine learning']);
 });
 
 test('catalog id helpers recognize -msf rows', () => {

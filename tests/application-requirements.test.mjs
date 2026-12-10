@@ -56,7 +56,7 @@ test('batch1, CS batch2, and MBA batch3 applicationRequirements copy onto 105 ca
   }
   const carriers = Object.entries(researchDetails).filter(([, detail]) => detail.applicationRequirements).map(([id]) => id);
   assert.deepEqual(carriers.sort(), [...EXPECTED].sort());
-  assert.equal(programs.filter(p => p.applicationRequirements).length, 105);
+  assert.equal(programs.filter(p => p.applicationRequirements && handoff.has(p.id)).length, 105);
   for (const id of ['stanford-mba', 'harvard-mba']) {
     const program = programs.find(p => p.id === id);
     assert.equal(program.gre, undefined);

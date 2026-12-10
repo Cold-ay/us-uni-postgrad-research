@@ -24,7 +24,7 @@ test('multi-region union intersects funding type and status filters',()=>{
  const loans=scholarships.filter(s=>matchesAwardFilters(s,{regions:['tw'],type:'loan',status:'not-closed'}));
  assert.equal(loans.length,1);
  assert.equal(matchesAwardFilters(loans[0],{regions:['tw'],type:'non-loan'}),false);
- assert.equal(scholarships.filter(s=>matchesAwardFilters(s)).length,125);
+ assert.equal(scholarships.filter(s=>matchesAwardFilters(s)).length,scholarships.length);
 });
 test('closed status follows application wording, not red eligibility styling',()=>{
  assert.equal(awardIsClosed(award('SCH-033')),false);
