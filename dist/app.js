@@ -1,4 +1,4 @@
-import { initLanguage, localizedSearch, translate, awardTypeBadgeLabel } from './i18n.js';
+import { initLanguage, updatePageTitle, createLocalizedSearch, localizedSearch, awardTypeBadgeLabel } from './i18n.js';
 import { applicationRequirementsSection, applicationRequirementsSummary } from './application-requirements.js';
 import { programs, scholarships, sources, policy, filterPrograms, checked } from './data.js';
 import { notes } from './notes.js';
@@ -72,7 +72,7 @@ let query = '', area = 'All programs', awardQuery = '', awardState = 'all', awar
 let toastTimer;
 function toast(text) { $('#toast').textContent = text; $('#toast').hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#toast').hidden = true, 2600); }
 function saveSelection(){ try { localStorage.setItem('fieldnotes-compare',JSON.stringify([...selected])); } catch {} }
-const head = (kicker,title,description) => `<div class="page-heading"><div><div class="eyebrow">${kicker}</div><h1>${title}</h1><p class="intro">${description}</p></div><span class="pill"><span class="dot"></span> A living research collection</span></div>`;
+const head = (kicker,title,description) => `<header class="page-heading"><div class="eyebrow">${kicker}</div><h1>${title}</h1><p class="intro">${description}</p></header>`;
 const statusPill = p => `<span class="pill ${p.availabilityType === 'closed' ? 'red' : p.availabilityType !== 'verify' ? 'amber' : ''}">${esc(p.availability)}</span>`;
 function quantRankText(p) {
  if (p.track !== 'quant-mfe') return null;
@@ -107,13 +107,20 @@ function showPrograms(){
 }
 function rankingTable(list){return `<div class="table-wrap ranking-table"><table><caption class="sr-only">Ranked schools and degree routes by publisher</caption><thead><tr><th scope="col">Rank</th><th scope="col">School & degree route</th><th scope="col">Master’s application status</th><th scope="col">Tuition reference</th><th scope="col">Compare</th></tr></thead><tbody>${list.map((p,i)=>`${i===0||programRanking(p).key!==programRanking(list[i-1]).key?`<tr class="category-row"><th colspan="5" scope="colgroup">${programRanking(p).title} <small>· ${programRanking(p).publisher} · ${programRanking(p).edition}</small></th></tr>`:''}<tr><td><span class="rank-badge">${quantRankText(p) ? esc(quantRankText(p)) : rankLabel(p)}</span></td><th scope="row"><button class="school-link" data-program="${p.id}">${esc(p.short)} ↗</button><p class="degree">${esc(p.degree)}</p><button class="requirements-link" data-requirements="${p.id}">Application requirements ↗</button></th><td>${statusPill(p)}${springPill(p)}${trackPill(p)}</td><td><strong>${money(p.tuition)}</strong>${p.tuition!==null?`<small class="table-cost-basis">${p.tuitionLabel} · ${p.period}</small>`:''}</td><td><label class="compare-toggle"><input type="checkbox" data-compare="${p.id}" ${selected.has(p.id)?'checked':''}><span class="sr-only">Compare ${esc(p.short)} ${p.kind}</span></label></td></tr>`).join('')}</tbody></table></div>`;}
 function renderProgramResults(){
- const list=rankingDisplayPrograms(localizedSearch(filterPrograms('',area,routeFilter),query,document.documentElement.lang));
+ const list=rankingDisplayPrograms(localizedSearch(filterPrograms('',area,routeFilter),query));
  $('#result-count').textContent=`${list.length} of ${programs.length} entries`;
  const chunk=paginate(list,page);page=chunk.current;
  $('#program-results').innerHTML=!list.length?`<div class="empty"><h2>No matching schools.</h2><p>Try another search or reset the filters.</p><button class="button secondary" data-reset-programs>Reset filters</button></div>`:view==='table'?rankingTable(list):`<div class="program-grid">${chunk.items.map(programCard).join('')}</div>`;
  $('#pagination').innerHTML=view==='cards'&&list.length?`<button class="button secondary" data-page="${page-1}" ${page===1?'disabled':''}>← Previous</button><span>Page ${page} of ${chunk.pages}</span><button class="button secondary" data-page="${page+1}" ${page===chunk.pages?'disabled':''}>Next →</button>`:'';
 }
 const awardOptions = (items, value) => items.map(([id,label])=>`<option value="${id}" ${id===value?'selected':''}>${label}</option>`).join('');
+const searchAwards = createLocalizedSearch(s =>
+ `${s.id} ${s.name} ${s.scope} ${s.type} ${s.category || ''} ${s.description}`
+);
+const regionTotals = new Map(AWARD_REGIONS.map(r =>
+ [r.id, scholarships.filter(s => regionEligibility(s,r.id) === 'yes').length]
+));
+let awardPage = 1;
 const eligibilityLabel = value => ({ yes: 'Region eligible', no: 'Region not eligible', unclear: 'Eligibility to verify' })[value];
 function awardRegionBadges(s) {
  return `<div class="badge-row region-badges">${AWARD_REGIONS.map(r=>{const value=regionEligibility(s,r.id);return `<span class="pill ${value==='yes'?'green':value==='unclear'?'amber':''}">${r.label}: ${eligibilityLabel(value)}</span>`;}).join('')}</div>`;
@@ -122,30 +129,47 @@ function showAwards(){
  $('#main').innerHTML=head('FUNDING, CONNECTED','Scholarship library','One record per opportunity, linked across relevant programs. Eligibility, deadlines and award coverage stay separate from admission decisions.')+`
  <section class="award-filters" aria-labelledby="award-filters-heading">
   <div class="section-row"><h2 id="award-filters-heading">Find funding for your region</h2><button class="button secondary" data-reset-awards>Reset filters</button></div>
-  <fieldset class="region-fieldset"><legend>Applicant region</legend><div class="region-options" id="award-regions"><button type="button" data-award-region="all" aria-pressed="${!awardRegions.length}">All regions</button>${AWARD_REGIONS.map(r=>`<button type="button" data-award-region="${r.id}" aria-pressed="${awardRegions.includes(r.id)}"><span>${r.label}</span><small>${scholarships.filter(s=>regionEligibility(s,r.id)==='yes').length} <span>region eligible</span></small></button>`).join('')}</div></fieldset>
-  <p class="filter-help">Choose one or more regions. Multiple regions show a combined list. Counts show recorded regional eligibility across all records, including closed awards.</p>
-  <div class="award-filter-controls">
+  <fieldset class="region-fieldset" aria-describedby="region-help"><legend>Applicant region</legend><div class="region-options" id="award-regions"><button type="button" data-award-region="all" aria-pressed="${!awardRegions.length}"><span>All regions</span><small>${scholarships.length} <span>funding records</span></small></button>${AWARD_REGIONS.map(r=>`<button type="button" data-award-region="${r.id}" aria-pressed="${awardRegions.includes(r.id)}"><span>${r.label}</span><small>${regionTotals.get(r.id)} <span>region eligible</span></small></button>`).join('')}</div></fieldset>
+  <p class="filter-help" id="region-help">Choose one or more regions. Multiple regions show a combined list. Counts show recorded regional eligibility across all records, including closed awards.</p>
+  <label class="award-search-label">Search scholarships<input id="award-search" type="search" placeholder="Search scholarships or institutions…" value="${esc(awardQuery)}"></label>
+  <details class="award-refinements" ${awardEligibility!=='confirmed'||awardState!=='all'||awardType!=='all'?'open':''}><summary>More filters<span id="award-extra-count"></span></summary><div class="award-filter-controls">
    <label>Regional eligibility<select id="award-eligibility" class="filter-select" ${!awardRegions.length?'disabled':''}>${awardOptions([['confirmed','Confirmed region eligibility'],['include-unclear','Include eligibility to verify'],['unclear','Only eligibility to verify']],awardEligibility)}</select></label>
    <label>Application status<select id="award-state" class="filter-select">${awardOptions([['all','All statuses'],['not-closed','Not marked closed'],['closed','Closed'],['admission','With / after admission']],awardState)}</select></label>
    <label>Funding type<select id="award-type" class="filter-select">${awardOptions([['all','All funding types'],['non-loan','Exclude loans'],['scholarship','Scholarship'],['fellowship','Fellowship'],['grant','Grant'],['assistantship','Assistantship'],['loan','Loan']],awardType)}</select></label>
-   <label class="award-search-label">Search scholarships<input id="award-search" type="search" placeholder="Search scholarships or institutions…" value="${esc(awardQuery)}"></label>
-  </div>
- </section><div class="notice"><span class="notice-icon" aria-hidden="true">◇</span><div><b>Regional eligibility is a starting point.</b> Citizenship, residency, degree, admission and other award rules still apply. Missing regional data is marked for verification. Not marked closed does not mean applications are open.</div></div><div class="section-row award-result-heading"><h2>Matching funding records</h2><span id="award-count" role="status" aria-live="polite"></span></div><div id="award-results" class="scholarship-grid"></div>`;
- $('#award-eligibility').onchange=e=>{awardEligibility=e.target.value;renderAwards();};
- $('#award-state').onchange=e=>{awardState=e.target.value;renderAwards();};
- $('#award-type').onchange=e=>{awardType=e.target.value;renderAwards();};
- $('#award-search').oninput=e=>{awardQuery=e.target.value;renderAwards();};renderAwards();
+  </div><div class="notice"><span class="notice-icon" aria-hidden="true">◇</span><div><b>Regional eligibility is a starting point.</b> Citizenship, residency, degree, admission and other award rules still apply. Missing regional data is marked for verification. Not marked closed does not mean applications are open.</div></div></details>
+ </section><div class="section-row award-result-heading"><h2 id="award-results-heading" tabindex="-1">Matching funding records</h2><span id="award-count" role="status"></span></div><div id="award-results" class="scholarship-grid"></div>
+ <nav id="award-pagination" class="pagination" aria-label="Scholarship result pages" hidden><button type="button" class="button secondary" data-award-page="-1">← Previous</button><span id="award-page-label" role="status"></span><button type="button" class="button secondary" data-award-page="1">Next →</button></nav>`;
+ $('#award-eligibility').onchange=e=>{awardEligibility=e.target.value;refreshAwardFilters();};
+ $('#award-state').onchange=e=>{awardState=e.target.value;refreshAwardFilters();};
+ $('#award-type').onchange=e=>{awardType=e.target.value;refreshAwardFilters();};
+ $('#award-search').oninput=e=>{awardQuery=e.target.value;refreshAwardFilters();};
+ renderAwards();
 }
 const awardTypePill=s=>{const label=awardTypeBadgeLabel(s.awardType);return label?`<span class="pill amber">${esc(label)}</span>`:'';};
+function refreshAwardFilters() {
+ awardPage = 1;
+ renderAwards();
+}
+function awardCard(s) {
+ return `<article class="award">
+  <div class="award-body"><div class="eyebrow">${esc(s.id)} <span aria-hidden="true">/</span> ${esc(s.type)}</div><h3>${esc(s.name)}</h3>
+   <p>${esc(s.description)}</p><span class="pill">${esc(s.scope)}</span>${awardRegionBadges(s)}</div>
+  <div class="award-aside">${awardTypePill(s)}<span class="pill ${s.tone}">${esc(s.state)}</span><button class="button secondary" data-award="${s.id}">Read funding record ↗</button></div>
+ </article>`;
+}
 function renderAwards(){
  const filters={regions:awardRegions,eligibility:awardEligibility,status:awardState,type:awardType};
- const q=awardQuery.trim().toLocaleLowerCase();
- const list=scholarships.filter(s=>{
-  const text=`${s.id} ${s.name} ${s.scope} ${s.type} ${s.category||''} ${s.description}`;
-  return matchesAwardFilters(s,filters)&&[text,translate(text,'zh-Hant'),translate(text,'zh-Hans')].some(t=>t.toLocaleLowerCase().includes(q));
- });
+ const list=searchAwards(scholarships.filter(s=>matchesAwardFilters(s,filters)), awardQuery);
+ const {items, current, pages} = paginate(list,awardPage);
+ awardPage = current;
+ const extraCount = Number(awardRegions.length > 0 && awardEligibility !== 'confirmed') + Number(awardState !== 'all') + Number(awardType !== 'all');
+ $('#award-extra-count').textContent = extraCount ? ` (${extraCount})` : '';
  $('#award-count').textContent=`${list.length} of ${scholarships.length} entries`;
- $('#award-results').innerHTML=list.length?list.map(s=>`<article class="award"><div><div class="eyebrow">${s.id} <span aria-hidden="true">/</span> ${s.type}</div><h2>${s.name}</h2><p>${s.description}</p><span class="pill">${s.scope}</span>${awardRegionBadges(s)}</div><div class="award-aside">${awardTypePill(s)}<span class="pill ${s.tone}">${s.state}</span><button class="button secondary" data-award="${s.id}">Read funding record ↗</button></div></article>`).join(''):`<div class="empty"><h2>No matching funding records.</h2><p>Try a broader search or a different status.</p><button class="button secondary" data-reset-awards>Reset filters</button></div>`;
+ $('#award-results').innerHTML=items.length?items.map(awardCard).join(''):`<div class="empty"><h3>No matching funding records.</h3><p>Try a broader search or a different status.</p><button class="button secondary" data-reset-awards>Reset filters</button></div>`;
+ $('#award-pagination').hidden = pages < 2;
+ $('#award-page-label').textContent = `Page ${current} of ${pages}`;
+ $('[data-award-page="-1"]').disabled = current === 1;
+ $('[data-award-page="1"]').disabled = current === pages;
 }
 function showCompare(){
  const list=programs.filter(p=>selected.has(p.id));
@@ -168,20 +192,54 @@ function programDetail(id){
 function awardDetail(id){const s=scholarships.find(s=>s.id===id);if(!s)return;$('#dialog-content').innerHTML=`<article class="dossier"><div class="eyebrow">${s.id} / ${s.type}</div><h2 id="dialog-title">${s.name}</h2><div class="badge-row"><span class="pill ${s.tone}">${s.state}</span><span class="pill">${s.scope}</span>${awardTypePill(s)}</div><p>${s.description}</p>${awardRegionBadges(s)}<h3>Eligibility & program scope</h3><p>${s.eligibility}</p><h3>Award coverage</h3><p>${s.amount}. Renewal and stacking rules require verification.</p><h3>Deadline & application</h3><p>${s.deadline}.</p>${s.id==='SCH-002'?'<p>Applicants who already submitted a KHS application must also apply to their Stanford degree by the earlier of the program’s KHS deadline or 1 December 2026.</p>':''}<div class="notice"><div>Checked ${checked}. This record does not establish an individual applicant’s eligibility or award amount.</div></div><h3>Related program research</h3><div class="inline-actions">${programs.filter(p=>p.scholarships.includes(s.id)).map(p=>`<button class="button secondary" data-program="${p.id}">${p.short} · ${p.kind} ↗</button>`).join('')||'<p>No verified program links in the current collection.</p>'}</div><div class="source-links">${external('Official award source',s.url)}</div><a class="text-link" data-note-link href="#notes/${encodeURIComponent(s.note)}">Read original funding record ↗</a></article>`;openDialog();}
 function openDialog(){if(!$('#detail').open)$('#detail').showModal();$('#detail').scrollTop=0;$('#close-dialog').focus();}
 $('#close-dialog').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',e=>{if(e.target===$('#detail')){const r=$('#detail').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('#detail').close();}});
+const menuButton = $('.nav-toggle');
+function closeMenu() { menuButton.setAttribute('aria-expanded','false'); }
+document.addEventListener('keydown', e => {
+ if (e.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+  closeMenu();
+  menuButton.focus();
+ }
+});
+document.addEventListener('focusin', e => {
+ if (!e.target.closest('.sidebar')) closeMenu();
+});
 document.addEventListener('click',e=>{
+ if (!e.target.closest('.sidebar')) closeMenu();
  const btn=e.target.closest('button,a');if(!btn)return;
+ if (btn.matches('.skip')) {
+  e.preventDefault();
+  $('#main').focus();
+  $('#main').scrollIntoView({block:'start'});
+  return;
+ }
+ if (btn === menuButton) {
+  btn.setAttribute('aria-expanded',String(btn.getAttribute('aria-expanded') !== 'true'));
+  return;
+ }
+ if (btn.matches('#site-nav a,.brand')) {
+  closeMenu();
+  if (btn.hash === location.hash) { window.scrollTo(0,0); $('#main').focus({preventScroll:true}); }
+ }
  if(btn.hasAttribute('data-award-region')){
   const id=btn.dataset.awardRegion;
   awardRegions=id==='all'?[]:awardRegions.includes(id)?awardRegions.filter(r=>r!==id):[...awardRegions,id];
   document.querySelectorAll('[data-award-region]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.awardRegion==='all'?!awardRegions.length:awardRegions.includes(b.dataset.awardRegion)));
-  $('#award-eligibility').disabled=!awardRegions.length;renderAwards();
+  $('#award-eligibility').disabled=!awardRegions.length;refreshAwardFilters();
  }
- if(btn.hasAttribute('data-reset-awards')){awardRegions=[];awardEligibility='confirmed';awardState='all';awardType='all';awardQuery='';showAwards();$('#award-regions button').focus();}
+ if(btn.hasAttribute('data-reset-awards')){awardRegions=[];awardEligibility='confirmed';awardState='all';awardType='all';awardQuery='';awardPage=1;showAwards();$('#award-regions button').focus();}
+ if(btn.hasAttribute('data-award-page')){
+  awardPage += Number(btn.dataset.awardPage);
+  renderAwards();
+  language.flush();
+  const heading = $('#award-results-heading');
+  heading.scrollIntoView({block:'start'});
+  heading.focus({preventScroll:true});
+ }
  if(btn.hasAttribute('data-area')){area=btn.dataset.area;page=1;document.querySelectorAll('[data-area]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.area===area));renderProgramResults();}
  if(btn.hasAttribute('data-reset-programs')){area='All programs';query='';routeFilter='All routes';page=1;showPrograms();}
  if(btn.dataset.page){page=Number(btn.dataset.page);renderProgramResults();$('#programs-heading').scrollIntoView();}
  if(btn.dataset.view){view=btn.dataset.view;document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view));renderProgramResults();}
- if(btn.dataset.requirements){programDetail(btn.dataset.requirements);language.apply();const heading=$('#application-requirements-heading');heading?.scrollIntoView({block:'start'});heading?.focus({preventScroll:true});}
+ if(btn.dataset.requirements){programDetail(btn.dataset.requirements);language.flush();const heading=$('#application-requirements-heading');heading?.scrollIntoView({block:'start'});heading?.focus({preventScroll:true});}
  if(btn.dataset.program)programDetail(btn.dataset.program);
  if(btn.dataset.award)awardDetail(btn.dataset.award);
  if(btn.dataset.remove){selected.delete(btn.dataset.remove);saveSelection();showCompare();}
@@ -189,10 +247,29 @@ document.addEventListener('click',e=>{
  if(btn.hasAttribute('data-note-link'))$('#detail').close();
 });
 document.addEventListener('change',e=>{if(e.target.dataset.compare){const id=e.target.dataset.compare;if(e.target.checked && selected.size >= 4){e.target.checked=false;toast('Compare up to four programs at a time. Remove one to add another.');return;}e.target.checked?selected.add(id):selected.delete(id);saveSelection();toast(`${selected.size} program${selected.size===1?'':'s'} selected for comparison`);}});
-let currentView='programs';
-function route(){const [page,doc]=location.hash.slice(1).split('/');if(doc){try{activeNote=decodeURIComponent(doc);}catch{activeNote='README.md';}}const current=['programs','scholarships','compare','sources','notes'].includes(page)?page:'programs';const noteSwitch=current==='notes'&&currentView==='notes'&&!!doc;document.querySelectorAll('[data-nav]').forEach(a=>{a.classList.toggle('active',a.dataset.nav===current);if(a.dataset.nav===current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});({programs:showPrograms,scholarships:showAwards,compare:showCompare,sources:showSources,notes:showNotes})[current]();document.title=`${{programs:'Explore programs',scholarships:'Scholarship library',compare:'Compare programs',sources:'Sources & methodology',notes:'Research notebook'}[current]} — Fieldnotes`;if(!noteSwitch)window.scrollTo(0,0);currentView=current;}
+let currentView;
+const views = {programs:showPrograms,scholarships:showAwards,compare:showCompare,sources:showSources,notes:showNotes};
+function route(){
+ const [page,doc]=location.hash.slice(1).split('/');
+ if(doc){try{activeNote=decodeURIComponent(doc);}catch{activeNote='README.md';}}
+ const current = Object.hasOwn(views,page) ? page : 'programs';
+ const noteSwitch = current === 'notes' && currentView === 'notes' && !!doc;
+ closeMenu();
+ document.querySelectorAll('[data-nav]').forEach(a=>{
+  const active = a.dataset.nav === current;
+  a.classList.toggle('active',active);
+  if(active) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+ });
+ views[current]();
+ language.flush();
+ updatePageTitle();
+ if(!noteSwitch) {
+  window.scrollTo(0,0);
+  if (currentView) $('#main').focus({preventScroll:true});
+ }
+ currentView=current;
+}
 document.querySelector('[data-nav=programs] .nav-count').textContent=programs.length;
 document.querySelector('[data-nav=scholarships] .nav-count').textContent=scholarships.length;
-window.addEventListener('hashchange',()=>{$('#detail').close();route();});route();
-
 const language = initLanguage();
+window.addEventListener('hashchange',()=>{$('#detail').close();route();});route();

@@ -1040,7 +1040,11 @@ export const dictionaries = {
     "Test alternatives, waiver conditions and document instructions are available within each item. Research details retain their original language.": "各項可展開查看考試替代關係、豁免條件及材料說明；研究細節保留原文。",
     "Test alternatives and waivers: see full requirements.": "考試替代關係及豁免條件：請查看完整要求。",
     "View full requirements ↗": "查看完整申請要求 ↗",
-    "Application requirements ↗": "申請要求 ↗"
+    "Application requirements ↗": "申請要求 ↗",
+    "Menu": "選單",
+    "More filters": "更多篩選條件",
+    "funding records": "筆資助紀錄",
+    "Scholarship result pages": "獎學金結果分頁"
   },
   "zh-Hans": {
     "$31,100 per fall/spring semester. The SCS budget lists $37,374 in additional annual items, including $1,500 in federal loan fees applicable to borrowers. Not every item is mandatory for every student. Full-degree cost is not yet verified.": "秋季／春季每学期 $31,100。SCS 预算另列每年 $37,374 的其他项目，包括适用于借款人的 $1,500 联邦贷款费。并非每项费用都适用于所有学生。整个学位总费用尚未核实。",
@@ -2082,6 +2086,10 @@ export const dictionaries = {
     "Test alternatives, waiver conditions and document instructions are available within each item. Research details retain their original language.": "各项可展开查看考试替代关系、豁免条件及材料说明；研究细节保留原文。",
     "Test alternatives and waivers: see full requirements.": "考试替代关系及豁免条件：请查看完整要求。",
     "View full requirements ↗": "查看完整申请要求 ↗",
-    "Application requirements ↗": "申请要求 ↗"
+    "Application requirements ↗": "申请要求 ↗",
+    "Menu": "菜单",
+    "More filters": "更多筛选条件",
+    "funding records": "条资助记录",
+    "Scholarship result pages": "奖学金结果分页"
   }
 };

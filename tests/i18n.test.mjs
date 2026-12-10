@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { programs, filterPrograms } from '../dist/data.js';
 import { dictionaries } from '../dist/translations.js';
-import { translate, resolveLocale, localizedSearch } from '../dist/i18n.js';
+import { translate, resolveLocale, localizedSearch, createLocalizedSearch } from '../dist/i18n.js';
 test('language links override saved preference and invalid locales fall back safely',()=>{
  assert.equal(resolveLocale('?lang=zh-Hant','zh-Hans'),'zh-Hant');
  assert.equal(resolveLocale('','zh-Hans'),'zh-Hans');
@@ -22,4 +22,16 @@ test('English and both Chinese school names find the same restricted degree',()=
  assert.equal(translate('1 of 105 entries','zh-Hans'),'1 / 105 项资料');
  assert.equal(translate('https://example.edu/2027','zh-Hant'),'https://example.edu/2027');
  assert.equal(translate('Tuition not yet verified','en'),'Tuition not yet verified');
+});
+test('regional toggles skip blank search and reuse the same multilingual record index', () => {
+ let reads = 0;
+ const search = createLocalizedSearch(record => { reads++; return record.name; });
+ const records = [{name:'Scholarship library'}, {name:'Application requirements'}];
+ assert.deepEqual(search(records, '   '), records);
+ assert.equal(reads, 0);
+ for (const term of ['library', '獎學金', '奖学金']) {
+  assert.deepEqual(search(records, term), [records[0]]);
+ }
+ assert.deepEqual(search([records[1]], 'LIBRARY'), []);
+ assert.equal(reads, records.length);
 });

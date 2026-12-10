@@ -16,19 +16,20 @@
     <a class="brand" href="#programs"><span class="brand-mark">f.</span><span>fieldnotes<span class="brand-sub">GRADUATE RESEARCH</span></span></a>
     <div class="edition"><span class="dot"></span> THE FALL 2027 EDITION</div>
     <div class="nav-label">YOUR RESEARCH DESK</div>
-    <nav aria-label="Main navigation">
-      <a href="#programs" data-nav="programs"><span class="nav-icon">▦</span> Explore programs <span class="nav-count">63</span></a>
-      <a href="#scholarships" data-nav="scholarships"><span class="nav-icon">◇</span> Scholarship library <span class="nav-count">4</span></a>
-      <a href="#compare" data-nav="compare"><span class="nav-icon">⇄</span> Compare programs</a>
-      <a href="#sources" data-nav="sources"><span class="nav-icon">⌘</span> Sources & methodology</a>
-      <a href="#notes" data-nav="notes"><span class="nav-icon">▤</span> Research notebook</a>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#programs" data-nav="programs"><span class="nav-icon" aria-hidden="true">▦</span><span class="nav-name">Explore programs</span><span class="nav-count"></span></a>
+      <a href="#scholarships" data-nav="scholarships"><span class="nav-icon" aria-hidden="true">◇</span><span class="nav-name">Scholarship library</span><span class="nav-count"></span></a>
+      <a href="#compare" data-nav="compare"><span class="nav-icon" aria-hidden="true">⇄</span><span class="nav-name">Compare programs</span></a>
+      <a href="#sources" data-nav="sources"><span class="nav-icon" aria-hidden="true">⌘</span><span class="nav-name">Sources &amp; methodology</span></a>
+      <a href="#notes" data-nav="notes"><span class="nav-icon" aria-hidden="true">▤</span><span class="nav-name">Research notebook</span></a>
     </nav>
-    <div class="sidebar-bottom"><div class="tiny-compass">✳</div><h3>A clearer next chapter.</h3><p>Understand the differences.<br>Find your own direction.</p><a href="https://github.com/Cold-ay/us-uni-postgrad-research" target="_blank" rel="noopener noreferrer">View research repository ↗</a></div>
+    <div class="sidebar-bottom"><a href="https://github.com/Cold-ay/us-uni-postgrad-research" target="_blank" rel="noopener noreferrer">View research repository ↗</a></div>
   </aside>
   <div class="workspace">
-    <header class="topbar"><span>United States <span class="slash">/</span> Master’s programs</span><label class="language-picker"><span class="sr-only">Language</span><select id="language" aria-label="Language"><option value="en" lang="en">English</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="zh-Hans" lang="zh-Hans">简体中文</option></select></label><span class="updated"><span class="dot"></span> Research checked 19 Oct 2026</span></header>
-    <p id="original-language-note" class="language-note" hidden>Original research documents and linked external sources retain their original language.</p><main id="main" tabindex="-1"></main>
-    <footer><span>FIELDNOTES <span class="footer-dot">·</span> An independent graduate research reference</span><span>Evidence first. Possibilities next.</span></footer>
+    <header class="topbar"><span>United States <span class="slash">/</span> Master’s programs</span><label class="language-picker"><span class="sr-only">Language</span><select id="language" aria-label="Language"><option value="en" lang="en">English</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="zh-Hans" lang="zh-Hans">简体中文</option></select></label></header>
+    <main id="main" tabindex="-1"></main>
+    <footer><div><span>FIELDNOTES <span class="footer-dot">·</span> An independent graduate research reference</span><p id="original-language-note" class="language-note" hidden>Original research documents and linked external sources retain their original language.</p></div><span class="updated"><span class="dot"></span> Research checked 19 Oct 2026</span></footer>
   </div>
   <dialog id="detail" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span>RESEARCH DOSSIER</span><button id="close-dialog" class="icon-button" aria-label="Close details">×</button></div><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" class="toast" hidden></div>

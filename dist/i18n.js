@@ -23,58 +23,108 @@ export function translate(text, locale = 'en') {
  const result=dynamic.replace(pattern,match=>dictionaries[locale][match]);
  return locale==='zh-Hans' ? result.replaceAll('項','项').replaceAll('資料','资料').replaceAll('頁','页').replaceAll('選擇','选择').replaceAll('課程','课程').replaceAll('進行','进行').replaceAll('比較','比较') : result;
 }
-export function localizedSearch(items, query, locale) {
- const q=query.trim().toLocaleLowerCase();
- return items.filter(p=>{
-  const original=`${p.university} ${p.short} ${p.degree} ${p.area} ${p.kind} ${p.orientation} ${p.academic}`;
-  return [original,translate(original,'zh-Hant'),translate(original,'zh-Hans')].some(s=>s.toLocaleLowerCase().includes(q));
- });
+// Records are immutable for the lifetime of this static catalog.
+export function createLocalizedSearch(textFor) {
+ const index = new WeakMap();
+ return (items, query) => {
+  const term = query.trim().toLocaleLowerCase();
+  if (!term) return items;
+  return items.filter(item => {
+   if (!index.has(item)) {
+    const text = textFor(item);
+    index.set(item, locales.map(locale => translate(text, locale).toLocaleLowerCase()));
+   }
+   return index.get(item).some(text => text.includes(term));
+  });
+ };
 }
+export const localizedSearch = createLocalizedSearch(p =>
+ `${p.university} ${p.short} ${p.degree} ${p.area} ${p.kind} ${p.orientation} ${p.academic}`
+);
+
+export function updatePageTitle() {
+ const name = document.querySelector('[data-nav][aria-current="page"] .nav-name');
+ if (name) document.title = `${name.textContent} — Fieldnotes`;
+}
+
 export function initLanguage() {
  let saved;try{saved=localStorage.getItem('fieldnotes-language');}catch{}
  let language=resolveLocale(location.search,saved);
  const originalText=new WeakMap(),originalAttributes=new WeakMap();
  const select=document.querySelector('#language');
- const observer=new MutationObserver(()=>apply());
- function watch(){observer.observe(document.body,{subtree:true,childList:true,characterData:true});}
- function apply(){
-  observer.disconnect();
-  document.documentElement.lang=language;
-  select.value=language;
-  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
-  let node;
-  while((node=walker.nextNode())){
-   if(node.parentElement.closest('script,style,[translate="no"],#language'))continue;
+ const excluded = 'script,style,[translate="no"],#language option';
+ const attributes = ['placeholder', 'aria-label', 'title'];
+
+ function visit(node) {
+  if (node.nodeType === Node.TEXT_NODE) {
+   if (!node.nodeValue.trim()) return;
    const previous=originalText.get(node);
    const original=previous&&node.nodeValue===previous.output?previous.input:node.nodeValue;
    const output=translate(original,language);
    originalText.set(node,{input:original,output});
    if(node.nodeValue!==output)node.nodeValue=output;
+   return;
   }
-  for(const el of document.querySelectorAll('[placeholder],[aria-label],[title]')){
-   if(el.closest('[translate="no"]'))continue;
-   const saved=originalAttributes.get(el)||{};
-   for(const attribute of ['placeholder','aria-label','title']){
-    if(!el.hasAttribute(attribute))continue;
-    const old=saved[attribute],value=el.getAttribute(attribute);
+  if (node.nodeType !== Node.ELEMENT_NODE || node.matches(excluded)) return;
+  for (const attribute of attributes) {
+    if(!node.hasAttribute(attribute))continue;
+    const saved=originalAttributes.get(node)||{};
+    const old=saved[attribute],value=node.getAttribute(attribute);
     const input=old&&old.output===value?old.input:value;
-    const output=translate(input,language);saved[attribute]={input,output};el.setAttribute(attribute,output);
-   }
-   originalAttributes.set(el,saved);
+    const output=translate(input,language);
+    saved[attribute]={input,output};
+    originalAttributes.set(node,saved);
+    if (value !== output) node.setAttribute(attribute,output);
   }
-  const title=document.querySelector('[data-nav].active')?.textContent.trim().replace(/\s+\d+$/,'')||'Fieldnotes';
-  document.title=`${title} — Fieldnotes`;
+  for (let child=node.firstChild; child; child=child.nextSibling) visit(child);
+ }
+
+ const observer = new MutationObserver(translateChanges);
+ function watch() {
+  if (language !== 'en') observer.observe(document.body,{subtree:true,childList:true,characterData:true});
+ }
+ function translateChanges(records) {
+  if (!records.length) return;
+  const roots = new Set();
+  for (const record of records) {
+   if (record.type === 'characterData') roots.add(record.target);
+   else for (const node of record.addedNodes) roots.add(node);
+  }
+  observer.disconnect();
+  try {
+   for (const node of roots) {
+    if (!node.isConnected || node.parentElement?.closest(excluded)) continue;
+    let parent = node.parentNode;
+    while (parent && !roots.has(parent)) parent = parent.parentNode;
+    if (!parent) visit(node);
+   }
+  } finally { watch(); }
+ }
+ function applyLanguage() {
+  const restoreEnglish = document.documentElement.lang !== 'en';
+  observer.disconnect();
+  document.documentElement.lang=language;
+  select.value=language;
+  if (language !== 'en' || restoreEnglish) visit(document.body);
+  updatePageTitle();
   document.querySelector('#original-language-note').hidden=language==='en';
   watch();
  }
- function setLanguage(value){
+ function setLanguage(value) {
   language=locales.includes(value)?value:'en';
   try{localStorage.setItem('fieldnotes-language',language);}catch{}
-  const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);
-  apply();document.dispatchEvent(new CustomEvent('languagechange',{detail:language}));
+  const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(history.state,'',url);
+  applyLanguage();document.dispatchEvent(new CustomEvent('languagechange',{detail:language}));
  }
  select.addEventListener('change',()=>setLanguage(select.value));
- window.addEventListener('popstate',()=>{language=resolveLocale(location.search,language);apply();});
- apply();
- return {get locale(){return language;},apply};
+ window.addEventListener('popstate',()=>{
+  const next = resolveLocale(location.search, language);
+  if (next !== language) {
+   language = next;
+   applyLanguage();
+  }
+ });
+ applyLanguage();
+ const flush = () => translateChanges(observer.takeRecords());
+ return { get locale(){ return language; }, flush, apply: applyLanguage };
 }
