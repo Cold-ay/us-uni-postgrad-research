@@ -1,4 +1,5 @@
 // Selected campus programs, checked against university sources on 10 December 2026.
+import { curricula } from './curricula.js';
 const pennAdmissions = 'https://gradadm.engineering.upenn.edu/how-to-apply/';
 const pennFees = 'https://srfs.upenn.edu/costs-budgeting/seas';
 const pennAid = 'https://gradadm.engineering.upenn.edu/funding-your-education/';
@@ -57,15 +58,15 @@ const rows = [
     orientation:'Hardware, communications and energy',academic:'Choose a concentration when applying. Boston offers the full set, including microsystems, power and signal processing.',faculty:'Matteo Rinaldi studies semiconductor devices and microsystems.',facultyUrl:'https://coe.northeastern.edu/people/rinaldi-matteo/'},
   {...penn,id:'penn-me',short:'Penn · MEAM',area:me,degree:'MSE in Mechanical Engineering and Applied Mechanics',programUrl:'https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/',
     orientation:'Applied mechanics and design',academic:'Choose among five concentrations spanning manufacturing, thermal and fluid systems, materials mechanics, robotics and microsystems.',faculty:'Mark Yim studies modular robots, locomotion and mechanical design.',facultyUrl:'https://healthtech.upenn.edu/bios/mark-yim'},
-  {...engineering,id:'neu-me',short:'Northeastern · Mechanical',area:me,degree:'MS in Mechanical Engineering',programUrl:'https://graduate.northeastern.edu/programs/msme-mechanical-engineering/master-of-science-in-mechanical-engineering/',
+  {...engineering,id:'neu-me',short:'Northeastern · ME',area:me,degree:'MS in Mechanical Engineering',programUrl:'https://graduate.northeastern.edu/programs/msme-mechanical-engineering/master-of-science-in-mechanical-engineering/',
     orientation:'Mechanical design and thermofluids',academic:'Follow a general plan or specialize in materials, mechanics and design, mechatronics or thermofluids.',faculty:'Sandra Shefelbine studies how bone structure and loading affect mechanical behavior.',facultyUrl:'https://coe.northeastern.edu/people/shefelbine-sandra/'},
-  {...penn,id:'penn-bioe',short:'Penn · Bioengineering',area:bio,degree:'MSE in Bioengineering',programUrl:'https://catalog.upenn.edu/graduate/programs/bioengineering-mse/',
+  {...penn,id:'penn-bioe',short:'Penn · BioE',area:bio,degree:'MSE in Bioengineering',programUrl:'https://catalog.upenn.edu/graduate/programs/bioengineering-mse/',
     orientation:'Biomedical imaging and neuroengineering',academic:'Combine engineering mathematics with biomedical science across ten course units. Choose either electives or a supervised two-unit thesis.',faculty:'Brian Litt studies implantable medical devices and algorithms for neurological care.',facultyUrl:'https://healthtech.upenn.edu/bios/brian-litt'},
-  {...engineering,id:'neu-bioe',short:'Northeastern · Bioengineering',area:bio,degree:'MS in Bioengineering',programUrl:'https://catalog.northeastern.edu/graduate/engineering/bioengineering/bioengineering-msbioe/',
+  {...engineering,id:'neu-bioe',short:'Northeastern · BioE',area:bio,degree:'MS in Bioengineering',programUrl:'https://catalog.northeastern.edu/graduate/engineering/bioengineering/bioengineering-msbioe/',
     orientation:'Biomechanics and medical technology',academic:'The Boston degree requires a concentration. Biomechanics and mechanobiology is one route, with an optional co-op available.',faculty:'Harikrishnan Parameswaran studies airway mechanics and smooth muscle in asthma.',facultyUrl:'https://coe.northeastern.edu/people/parameswaran-hari/'},
   {...penn,id:'penn-ds',short:'Penn · DSAI',area:ds,relatedAreas:[ai],degree:'MSE in Data Science and Artificial Intelligence',programUrl:'https://almanac.upenn.edu/articles/penn-engineering-launches-master-of-science-in-data-science-artificial-intelligence-degree-program',
     orientation:'Data management, machine learning and AI systems',academic:'The first on-campus cohort starts in Fall 2027. Statistics and algorithms underpin electives in databases, language technology and trustworthy AI.',faculty:'Program co-director Susan Davidson studies scientific data management and data provenance.',facultyUrl:'https://db.cis.upenn.edu/'},
-  {...computing,id:'neu-ds',short:'Northeastern · Data Science',area:ds,degree:'MS in Data Science',programUrl:'https://graduate.northeastern.edu/programs/ms-data-science/master-of-science-in-data-science-boston/',
+  {...computing,id:'neu-ds',short:'Northeastern · DS',area:ds,degree:'MS in Data Science',programUrl:'https://graduate.northeastern.edu/programs/ms-data-science/master-of-science-in-data-science-boston/',
     orientation:'Data systems, modeling and visualization',academic:'The Boston campus offers three concentrations. The computer science route emphasizes databases and distributed infrastructure, while the design route emphasizes visual communication.',faculty:'Michelle Borkin develops visualization methods for exploring scientific data.',facultyUrl:'https://www.khoury.northeastern.edu/people/michelle-borkin/',applicationRequirements:{...khouryRequirements,gre:{status:'optional'}}},
   {...computing,id:'neu-aiml',short:'Northeastern · AI',area:ai,degree:'MS in Artificial Intelligence',programUrl:'https://graduate.northeastern.edu/programs/ms-artificial-intelligence/master-of-science-in-artificial-intelligence/',
     orientation:'Applied AI and machine learning',academic:'The Boston program offers concentrations including machine learning, computer vision and human–AI collaboration. Direct-entry applicants need programming and mathematics preparation.',faculty:'Byron Wallace studies language processing and machine learning for health informatics.',facultyUrl:'https://www.khoury.northeastern.edu/people/byron-wallace/',applicationRequirements:{...khouryRequirements,gre:{status:'unknown',detail:'Policy varies by concentration. The program lists a waiver request for applicants with at least ten years of relevant experience.'},other:[...khouryRequirements.other,'Document high-level programming experience and the required mathematics or statistics preparation.']}},
@@ -77,6 +78,6 @@ const rows = [
 ];
 export const engineeringPrograms = rows.map(({facultyUrl,...p}) => ({
   rank:null, checked:reviewed, period:'2026–27',costNote:'2026–27 published rate. Fall 2027 pricing is unverified.',
-  ...p, sources:[...p.sources,['Faculty research',facultyUrl]],
+  ...p, curriculum:curricula[p.id], sources:[...p.sources,['Faculty research',facultyUrl]],
   applicationRequirements:{...p.applicationRequirements,sources:p.applicationRequirements.sources ?? [['Program admissions',p.programUrl]]},
 }));

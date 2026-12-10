@@ -138,3 +138,23 @@ footer .updated { font-size: 10px; flex-shrink: 0; }
   .topbar > span:first-child { font-size: 11px; }
   footer { gap: 8px; }
 }
+
+.tabs abbr, .category-row abbr, .dossier abbr, .table-wrap abbr { text-decoration: none; }
+.program-links { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.curriculum {
+  margin: 1.5rem 0; padding: clamp(1rem, 4vw, 1.5rem); border: 1px solid #cbd5c7;
+  border-inline-start: 3px solid #668574; border-radius: 10px; background: #fcfcf8;
+}
+.dossier .curriculum h3 { margin: 0 0 .6rem; scroll-margin-top: 1rem; }
+.course-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; color: var(--muted); font-size: .8rem; }
+.course-meta strong { color: #315a49; }
+.course-group { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: .9rem; }
+.course-group h4 { margin: 0 0 .3rem; font-size: .94rem; }
+.course-group p { margin: 0; }
+.course-group ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .35rem 1rem; padding: 0; margin: .6rem 0 0; list-style: none; }
+.course-group li, .course-compare li { overflow-wrap: anywhere; }
+.course-group code, .course-compare code { color: #315a49; font-weight: 600; font-size: .75rem; white-space: nowrap; }
+.curriculum .source-links { margin-top: 1rem; }
+.dossier .course-evidence { margin: .6rem 0 0; color: var(--muted); font-size: .73rem; }
+.course-compare { list-style: none; padding: 0; margin: .65rem 0; }
+.course-compare li + li { margin-top: .5rem; }

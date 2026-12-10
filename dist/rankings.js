@@ -41,8 +41,8 @@ export function paginate(list, page = 1, size = 12) {
 export function programRanking(p) {
   if (p.ranking === null) return { key:p.area, title:p.area, label:'Rank not researched', publisher:'University program research', edition:p.checked };
   if (p.track === 'quant-mfe') return { key: 'quant-mfe', publisher: 'QuantNet', edition: '2026', label: p.quantNetRank2026 == null ? 'Unranked' : `#${p.quantNetRank2026}`, title: 'Quantitative finance / financial engineering' };
-  if (p.area === 'Finance') return { key: 'finance', publisher: 'TFE Times', edition: '2026', label: rankLabel(p), title: 'Master of Finance (MSF) programs' };
-  return { key: p.area, publisher: 'U.S. News', edition: rankingEdition, label: rankLabel(p), title: p.area === 'Business' ? 'Full-time MBA' : 'Graduate computer science departments' };
+  if (p.area === 'Finance') return { key: 'finance', publisher: 'TFE Times', edition: '2026', label: rankLabel(p), title: 'MSF programs' };
+  return { key: p.area, publisher: 'U.S. News', edition: rankingEdition, label: rankLabel(p), title: p.area === 'Business' ? 'Full-time MBA' : 'Graduate CS departments' };
 }
 export function rankingDisplayPrograms(list) {
   const order = new Map(['Business','Computer science','finance','quant-mfe',...additionalAreas.map(a => a.area)].map((key,i)=>[key,i]));

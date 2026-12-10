@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { programs, checked } from '../dist/data.js';
+import { curriculumReviewDate, curriculumScheduleNote } from '../dist/curricula.js';
 import { rankingSources, rankingEdition, rankingCaveat, rankLabel, formatTuition } from '../dist/rankings.js';
 import { programAreaByName } from '../dist/areas.js';
 const root = path.resolve(import.meta.dirname, '..');
@@ -51,13 +52,23 @@ function applicationRequirementsMarkdown(req) {
   lines.push('');
   return `${lines.join('\n')}\n`;
 }
+function curriculumMarkdown(c) {
+  if (!c) return '';
+  const lines = ['## Courses & curriculum', '', `${c.load} · ${c.basis}.`, ''];
+  for (const group of c.groups) {
+    lines.push(`### ${group.label}`, '', group.rule, '', ...group.courses.map(([code, subject]) => `- ${code} — ${subject}`), '');
+  }
+  lines.push('### Graduation options', '', c.completion, '', `Curriculum checked ${curriculumReviewDate}. ${curriculumScheduleNote}`, '',
+    ...c.sources.map(([label, url]) => `- [${label}](${url})`), '', '');
+  return lines.join('\n');
+}
 export async function generateResearch() {
   for (const p of programs) {
     const shownRank = p.track === 'quant-mfe' ? financeRankLabel(p) : rankLabel(p);
     const rankingBlock = !p.ranking ? 'Selected from official university program sources. A subject ranking has not been researched.' : p.area === 'Finance'
       ? `${shownRank} in ${p.ranking.category} (as of 2026-10-26).\n\n${p.ranking.note}\n\nRanking provenance: [${p.ranking.reproductionName}](${p.ranking.reproduction}).`
       : `${rankLabel(p)} in U.S. News ${p.ranking.category}, ${rankingEdition}.\n\n${p.ranking.note}\n\nRanking provenance: [${p.ranking.reproductionName}](${p.ranking.reproduction}). The publisher’s direct table was inaccessible; the position is secondary-source reported.`;
-    const content = `# ${p.short} — ${p.kind}\n\nChecked: ${p.checked ?? checked}. Preliminary program research.\n\n## Ranking and degree route\n\n${rankingBlock}\n\nUniversity: ${p.university}\n\nDegree route: ${p.degree}\n\nApplication status: ${p.availability}\n\n## Academic direction\n\n${p.academic}\n\nOrientation: ${p.orientation}\n\nFaculty and supervision: ${p.faculty}\n\n## Tuition and application timing\n\n${formatTuition(p.tuition)} — ${p.tuitionLabel}; ${p.period}.\n\n${p.costNote}\n\n${p.costDetail}\n\nApplication timing: ${p.deadline}. Confirm deadline time zone and personal requirements on the official page.\n\n${applicationRequirementsMarkdown(p.applicationRequirements)}## Internships\n\n${p.internship}\n\n## Funding\n\n${p.funding}\n\nShared scholarship IDs: ${p.scholarships.join(', ') || 'No verified award links yet'}. See the [scholarship library](${path.posix.relative(path.posix.dirname(p.note),'04-scholarships/README.md')}).\n\n## Sources\n\n${p.sources.map(([label,url]) => `- [${label}](${url})`).join('\n')}\n\n## Outstanding evidence\n\n- Fall 2027 tuition, mandatory fees and total degree budget\n- Individual faculty fit and availability for master’s supervision\n- Internship outcomes with cohort, denominator and international-student breakdown\n- Personal scholarship eligibility and deadlines\n- THE / QS comparison in the correct category\n`;
+    const content = `# ${p.short} — ${p.kind}\n\nChecked: ${p.checked ?? checked}. Preliminary program research.\n\n## Ranking and degree route\n\n${rankingBlock}\n\nUniversity: ${p.university}\n\nDegree route: ${p.degree}\n\nApplication status: ${p.availability}\n\n## Academic direction\n\n${p.academic}\n\nOrientation: ${p.orientation}\n\nFaculty and supervision: ${p.faculty}\n\n${curriculumMarkdown(p.curriculum)}## Tuition and application timing\n\n${formatTuition(p.tuition)} — ${p.tuitionLabel}; ${p.period}.\n\n${p.costNote}\n\n${p.costDetail}\n\nApplication timing: ${p.deadline}. Confirm deadline time zone and personal requirements on the official page.\n\n${applicationRequirementsMarkdown(p.applicationRequirements)}## Internships\n\n${p.internship}\n\n## Funding\n\n${p.funding}\n\nShared scholarship IDs: ${p.scholarships.join(', ') || 'No verified award links yet'}. See the [scholarship library](${path.posix.relative(path.posix.dirname(p.note),'04-scholarships/README.md')}).\n\n## Sources\n\n${p.sources.map(([label,url]) => `- [${label}](${url})`).join('\n')}\n\n## Outstanding evidence\n\n- Fall 2027 tuition, mandatory fees and total degree budget\n- Individual faculty fit and availability for master’s supervision\n- Internship outcomes with cohort, denominator and international-student breakdown\n- Personal scholarship eligibility and deadlines\n- THE / QS comparison in the correct category\n`;
     await mkdir(path.dirname(path.join(root,p.note)), { recursive: true });
     await writeFile(path.join(root,p.note), content);
   }

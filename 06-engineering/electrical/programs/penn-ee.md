@@ -20,6 +20,32 @@ Orientation: Circuits, photonics and embedded systems
 
 Faculty and supervision: Nader Engheta studies optics, metamaterials and electrodynamics.
 
+## Courses & curriculum
+
+10 Penn course units · Penn catalog · entering Fall 2026 onward.
+
+### EE core choices
+
+Choose five units from the three EE core lists. The remaining five units include two departmental electives, one engineering elective and two approved open electives.
+
+- ESE 5100 — Electromagnetics and optics
+- ESE 5310 — Digital signal processing
+
+### Embedded systems concentration
+
+This optional concentration requires both courses below and two electives from its list.
+
+- ESE 5190 — Smart devices
+- CIS 5710 — Computer organization and design
+
+### Graduation options
+
+Complete the degree through courses or count a two-unit thesis (ESE 9990) toward the total.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [EE degree requirements](https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/)
+
 ## Tuition and application timing
 
 $8,825 — Tuition per course unit; 2026–27.
@@ -56,7 +82,7 @@ Shared scholarship IDs: SCH-156. See the [scholarship library](../../../04-schol
 
 ## Sources
 
-- [Program / academic source](https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/)
+- [EE degree requirements](https://catalog.upenn.edu/graduate/programs/electrical-engineering-mse/)
 - [Graduate admissions](https://gradadm.engineering.upenn.edu/how-to-apply/)
 - [Tuition schedule](https://srfs.upenn.edu/costs-budgeting/seas)
 - [Graduate funding](https://gradadm.engineering.upenn.edu/funding-your-education/)

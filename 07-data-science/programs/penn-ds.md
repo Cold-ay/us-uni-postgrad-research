@@ -20,6 +20,43 @@ Orientation: Data management, machine learning and AI systems
 
 Faculty and supervision: Program co-director Susan Davidson studies scientific data management and data provenance.
 
+## Courses & curriculum
+
+10 Penn course units · Penn DSAI · first intake Fall 2027.
+
+### Shared DS and AI core
+
+Choose one unit in each of four areas. The courses below are examples for linear algebra or optimization, statistics, machine learning and algorithms, respectively.
+
+- CIS 5150 — Linear algebra
+- ESE 5420 — Statistics for data science
+- CIS 5200 — Machine learning
+- CIS 5020 — Algorithms
+
+### DS concentration
+
+Take CIS 5450 and choose databases (CIS 5500) or data mining (STAT 5710). Choose four elective units from any approved group.
+
+- CIS 5450 — Big data analytics
+- CIS 5500 — Databases
+- STAT 5710 — Data mining
+
+### AI concentration
+
+Take CIS 5210 and one approved vision or language course. Two of the four elective units should come from the machine learning and multimodal AI group.
+
+- CIS 5210 — Artificial intelligence
+- CIS 5810 — Computer vision
+- CIS 5300 — Natural language processing
+
+### Graduation options
+
+Elective options include a two-unit thesis (DATS 9990), independent study (DATS 5990-001) or an industry capstone (DATS 5990-002). The latter two can carry one or two units.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [DSAI curriculum and elective options](https://dsai.engineering.upenn.edu/curriculum/)
+
 ## Tuition and application timing
 
 $8,825 — Tuition per course unit; 2026–27.
@@ -62,6 +99,7 @@ Shared scholarship IDs: SCH-156. See the [scholarship library](../../04-scholars
 - [Graduate funding](https://gradadm.engineering.upenn.edu/funding-your-education/)
 - [Career services for master’s students](https://careerservices.upenn.edu/channels/masters/)
 - [Faculty research](https://db.cis.upenn.edu/)
+- [DSAI curriculum and elective options](https://dsai.engineering.upenn.edu/curriculum/)
 
 ## Outstanding evidence
 

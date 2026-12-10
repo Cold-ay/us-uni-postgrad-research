@@ -1,4 +1,4 @@
-# Northeastern · Bioengineering — MS
+# Northeastern · BioE — MS
 
 Checked: 2026-12-10. Preliminary program research.
 
@@ -19,6 +19,32 @@ The Boston degree requires a concentration. Biomechanics and mechanobiology is o
 Orientation: Biomechanics and medical technology
 
 Faculty and supervision: Harikrishnan Parameswaran studies airway mechanics and smooth muscle in asthma.
+
+## Courses & curriculum
+
+32 semester hours · Boston · 2026–27 catalog.
+
+### Direct-entry BioE core
+
+External entrants take the two core subjects below and the zero-credit seminar BIOE 7390. Each student also chooses a concentration.
+
+- BIOE 6000 — Principles of bioengineering
+- BIOE 6100 — Medical physiology
+
+### Biomechanics and mechanobiology concentration
+
+Choose two subjects from the concentration list. These examples focus on computational models and the movement of bones and muscles.
+
+- BIOE 5640 — Computational biomechanics
+- ME 5665 — Musculoskeletal biomechanics
+
+### Graduation options
+
+This concentration offers coursework, a project (BIOE 7945), or a project plus thesis (BIOE 7990). Optional co-op brings the catalog total to 33 hours. Some concentration choices can require additional hours.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [Boston BioE curriculum](https://catalog.northeastern.edu/graduate/engineering/bioengineering/bioengineering-msbioe/)
 
 ## Tuition and application timing
 
@@ -57,7 +83,7 @@ Shared scholarship IDs: SCH-155, SCH-157. See the [scholarship library](../../..
 
 ## Sources
 
-- [Program / academic source](https://catalog.northeastern.edu/graduate/engineering/bioengineering/bioengineering-msbioe/)
+- [Boston BioE curriculum](https://catalog.northeastern.edu/graduate/engineering/bioengineering/bioengineering-msbioe/)
 - [Graduate admissions](https://coe.northeastern.edu/academics-experiential-learning/graduate-school-of-engineering/graduate-admissions/)
 - [Tuition schedule](https://studentfinance.northeastern.edu/billing-payments/tuition-and-fees/)
 - [Graduate co-op](https://coe.northeastern.edu/academics-experiential-learning/co-op-experiential-learning/co-op/graduate-co-op/)

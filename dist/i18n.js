@@ -1,4 +1,5 @@
 import { dictionaries } from './translations.js';
+import { areaFromCode, hasProgramArea, normalizeCourseQuery, programSearchText } from './program-search.js';
 export const locales = ['en','zh-Hant','zh-Hans'];
 const escapeRE = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const keys = Object.keys(dictionaries['zh-Hant']).sort((a,b)=>b.length-a.length);
@@ -38,9 +39,11 @@ export function createLocalizedSearch(textFor) {
   });
  };
 }
-export const localizedSearch = createLocalizedSearch(p =>
- `${p.university} ${p.short} ${p.degree} ${p.area} ${p.kind} ${p.orientation} ${p.academic}`
-);
+const searchProgramText = createLocalizedSearch(programSearchText);
+export function localizedSearch(items, query) {
+ const area = areaFromCode(query);
+ return area ? items.filter(p => hasProgramArea(p, area)) : searchProgramText(items, normalizeCourseQuery(query));
+}
 
 export function updatePageTitle() {
  const name = document.querySelector('[data-nav][aria-current="page"] .nav-name');

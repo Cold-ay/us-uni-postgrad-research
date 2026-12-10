@@ -1,4 +1,4 @@
-# Northeastern · Mechanical — MS
+# Northeastern · ME — MS
 
 Checked: 2026-12-10. Preliminary program research.
 
@@ -19,6 +19,32 @@ Follow a general plan or specialize in materials, mechanics and design, mechatro
 Orientation: Mechanical design and thermofluids
 
 Faculty and supervision: Sandra Shefelbine studies how bone structure and loading affect mechanical behavior.
+
+## Courses & curriculum
+
+32 semester hours · Boston · 2026–27 catalog.
+
+### General ME concentration
+
+ME 6200 is required. Add four hours each in thermofluids, mechanics or mechatronics, and materials. ME 5685 is one thermofluids choice.
+
+- ME 6200 — Mathematical methods for mechanical engineers
+- ME 5685 — Solar thermal engineering
+
+### Mechanics and materials choices
+
+ME 5655 counts toward mechanics or mechatronics. MATL 6250 is a materials option. Each fills a different part of the core.
+
+- ME 5655 — Dynamics and vibration
+- MATL 6250 — Soft matter
+
+### Graduation options
+
+Choose coursework, a project (ME 7945), or a project plus thesis (ME 7990). Students receiving a university research, teaching or tuition assistantship must take the thesis route.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [General ME degree requirements](https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/mechanical-engineering-concentration-general-msme/)
 
 ## Tuition and application timing
 
@@ -63,6 +89,7 @@ Shared scholarship IDs: SCH-155, SCH-157. See the [scholarship library](../../..
 - [Graduate co-op](https://coe.northeastern.edu/academics-experiential-learning/co-op-experiential-learning/co-op/graduate-co-op/)
 - [Graduate funding](https://coe.northeastern.edu/academics-experiential-learning/graduate-school-of-engineering/graduate-tuition-financial-aid/)
 - [Faculty research](https://coe.northeastern.edu/people/shefelbine-sandra/)
+- [General ME degree requirements](https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/mechanical-engineering-concentration-general-msme/)
 
 ## Outstanding evidence
 

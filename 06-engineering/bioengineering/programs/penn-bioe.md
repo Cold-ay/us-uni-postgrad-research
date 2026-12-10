@@ -1,4 +1,4 @@
-# Penn · Bioengineering — MSE
+# Penn · BioE — MSE
 
 Checked: 2026-12-10. Preliminary program research.
 
@@ -19,6 +19,32 @@ Combine engineering mathematics with biomedical science across ten course units.
 Orientation: Biomedical imaging and neuroengineering
 
 Faculty and supervision: Brian Litt studies implantable medical devices and algorithms for neurological care.
+
+## Courses & curriculum
+
+10 Penn course units · Penn catalog · entering Fall 2026 onward.
+
+### BioE core choices
+
+Choose two graduate courses each in mathematics, biological science and bioengineering. Add an engineering or biological science elective and a general elective.
+
+- BE 5100 — Biomechanics and biotransport
+- BE 5370 — Biomedical image analysis
+
+### Computational medicine electives
+
+The biomedical data science and computational medicine concentration lists these options for its four units.
+
+- BE 5210 — Brain–computer interfaces
+- BE 5300 — Computational neuroscience
+
+### Graduation options
+
+Use the final two units for a supervised thesis (BE 9990) or two additional engineering or biological science electives.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [BioE degree requirements](https://catalog.upenn.edu/graduate/programs/bioengineering-mse/)
 
 ## Tuition and application timing
 
@@ -56,7 +82,7 @@ Shared scholarship IDs: SCH-156. See the [scholarship library](../../../04-schol
 
 ## Sources
 
-- [Program / academic source](https://catalog.upenn.edu/graduate/programs/bioengineering-mse/)
+- [BioE degree requirements](https://catalog.upenn.edu/graduate/programs/bioengineering-mse/)
 - [Graduate admissions](https://gradadm.engineering.upenn.edu/how-to-apply/)
 - [Tuition schedule](https://srfs.upenn.edu/costs-budgeting/seas)
 - [Graduate funding](https://gradadm.engineering.upenn.edu/funding-your-education/)

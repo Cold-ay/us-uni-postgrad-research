@@ -20,6 +20,34 @@ Orientation: Statistical learning and computational methods
 
 Faculty and supervision: Aarti Singh researches machine learning for decision-making.
 
+## Courses & curriculum
+
+9 courses + 1 full-time practicum · CMU · standard MSML curriculum.
+
+### Six ML core courses
+
+The three courses below are required. Fill the other three core slots with one approved course each in introductory ML, deep learning and statistics.
+
+- 10-708 — Probabilistic graphical models
+- 10-718 — Machine learning in practice
+- 10-725 — Optimization for machine learning
+
+### Three ML electives
+
+Choose three electives from different entries on the department list. Independent study with an ML faculty member can count toward this requirement.
+
+- 10-714 — Deep learning systems
+- 11-777 — Multimodal machine learning
+- 16-720 — Computer vision
+
+### Graduation options
+
+Complete one full-time semester of ML practice, usually in summer. A machine learning internship or a research project can fulfill the practicum.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [MSML curriculum and practicum](https://ml.cmu.edu/academics/machine-learning-masters-curriculum)
+
 ## Tuition and application timing
 
 $31,100 — Tuition per fall or spring semester; 2026–27.
@@ -61,6 +89,7 @@ Shared scholarship IDs: No verified award links yet. See the [scholarship librar
 - [Tuition and funding](https://ml.cmu.edu/academics/ms-finance)
 - [Graduate admissions](https://www.cs.cmu.edu/education/graduate-admissions)
 - [Faculty research](https://www.cmu.edu/news/experts/aarti.singh)
+- [MSML curriculum and practicum](https://ml.cmu.edu/academics/machine-learning-masters-curriculum)
 
 ## Outstanding evidence
 

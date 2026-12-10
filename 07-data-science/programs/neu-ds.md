@@ -1,4 +1,4 @@
-# Northeastern · Data Science — MS
+# Northeastern · DS — MS
 
 Checked: 2026-12-10. Preliminary program research.
 
@@ -19,6 +19,34 @@ The Boston campus offers three concentrations. The computer science route emphas
 Orientation: Data systems, modeling and visualization
 
 Faculty and supervision: Michelle Borkin develops visualization methods for exploring scientific data.
+
+## Courses & curriculum
+
+32 semester hours · Boston · 2026–27 catalog.
+
+### Shared DS core
+
+All concentrations include data programming, an algorithms or computer engineering choice, a machine learning choice and a capstone. CS 5800 and CS 6140 are options within the core.
+
+- DS 5110 — Data science essentials
+- CS 5800 — Algorithms
+- CS 6140 — Machine learning
+
+### DS concentration choices
+
+Half of the degree is in one concentration. For example, CS students can choose CS 5200, visualization students can choose ARTG 5150, and engineering students can choose EECE 7323.
+
+- CS 5200 — Database management
+- ARTG 5150 — Information visualization
+- EECE 7323 — Numerical optimization
+
+### Graduation options
+
+All three concentrations require the four-hour interdisciplinary capstone (DS 5500). The CS concentration also lists a thesis and a project among its electives.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [Boston DS curriculum](https://catalog.northeastern.edu/graduate/university-interdisciplinary-programs/science-data-ms-bos/)
 
 ## Tuition and application timing
 
@@ -59,6 +87,7 @@ Shared scholarship IDs: SCH-157. See the [scholarship library](../../04-scholars
 - [Tuition schedule](https://studentfinance.northeastern.edu/billing-payments/tuition-and-fees/)
 - [Co-op and financial support](https://www.khoury.northeastern.edu/apply/masters-apply/masters-admissions-questions/)
 - [Faculty research](https://www.khoury.northeastern.edu/people/michelle-borkin/)
+- [Boston DS curriculum](https://catalog.northeastern.edu/graduate/university-interdisciplinary-programs/science-data-ms-bos/)
 
 ## Outstanding evidence
 

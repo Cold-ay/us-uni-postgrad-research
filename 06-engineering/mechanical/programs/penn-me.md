@@ -20,6 +20,33 @@ Orientation: Applied mechanics and design
 
 Faculty and supervision: Mark Yim studies modular robots, locomotion and mechanical design.
 
+## Courses & curriculum
+
+10 Penn course units · Penn catalog · entering Fall 2026 onward.
+
+### Engineering mathematics
+
+Choose two mathematics units. The degree also includes three concentration units, two MEAM electives, three general electives and a two-semester seminar requirement.
+
+- ENM 5020 — Numerical methods and modeling
+- MEAM 5270 — Finite element analysis
+
+### Design and manufacturing concentration
+
+MEAM 5140 is required for this concentration. Choose two more subjects from its list, which includes MEAM 5080.
+
+- MEAM 5140 — Design for manufacturability
+- MEAM 5080 — Materials and manufacturing for design
+
+### Graduation options
+
+The standard course plan can include a thesis when a faculty adviser and a suitable research project are available.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [MEAM degree requirements](https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/)
+- [MEAM research options](https://www.me.upenn.edu/masters/)
+
 ## Tuition and application timing
 
 $8,825 — Tuition per course unit; 2026–27.
@@ -56,12 +83,13 @@ Shared scholarship IDs: SCH-156. See the [scholarship library](../../../04-schol
 
 ## Sources
 
-- [Program / academic source](https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/)
+- [MEAM degree requirements](https://catalog.upenn.edu/graduate/programs/mechanical-engineering-applied-mechanics-mse/)
 - [Graduate admissions](https://gradadm.engineering.upenn.edu/how-to-apply/)
 - [Tuition schedule](https://srfs.upenn.edu/costs-budgeting/seas)
 - [Graduate funding](https://gradadm.engineering.upenn.edu/funding-your-education/)
 - [Career services for master’s students](https://careerservices.upenn.edu/channels/masters/)
 - [Faculty research](https://healthtech.upenn.edu/bios/mark-yim)
+- [MEAM research options](https://www.me.upenn.edu/masters/)
 
 ## Outstanding evidence
 

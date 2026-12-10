@@ -20,6 +20,32 @@ Orientation: Hardware, communications and energy
 
 Faculty and supervision: Matteo Rinaldi studies semiconductor devices and microsystems.
 
+## Courses & curriculum
+
+32 semester hours · Boston · 2026–27 catalog.
+
+### Power systems fundamentals
+
+In the power systems concentration, choose at least eight semester hours from four fundamentals. These are two of the choices.
+
+- EECE 5682 — Power system analysis
+- EECE 5684 — Power electronics
+
+### Power systems electives
+
+The coursework route allocates 16 hours to concentration courses and eight more to approved choices. Project and thesis routes reserve part of that space for research.
+
+- EECE 5688 — Unbalanced power grids
+- EECE 5690 — Electric vehicle powertrains
+
+### Graduation options
+
+Power systems offers three routes. Choose coursework, a four-hour project (EECE 7945), or the project followed by a four-hour thesis (EECE 7990).
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [Power systems concentration](https://catalog.northeastern.edu/graduate/engineering/electrical-computer/electrical-computer-engineering-concentration-power-systems-msece/)
+
 ## Tuition and application timing
 
 $1,977 — Tuition per semester hour; 2026–27.
@@ -63,6 +89,7 @@ Shared scholarship IDs: SCH-155, SCH-157. See the [scholarship library](../../..
 - [Graduate co-op](https://coe.northeastern.edu/academics-experiential-learning/co-op-experiential-learning/co-op/graduate-co-op/)
 - [Graduate funding](https://coe.northeastern.edu/academics-experiential-learning/graduate-school-of-engineering/graduate-tuition-financial-aid/)
 - [Faculty research](https://coe.northeastern.edu/people/rinaldi-matteo/)
+- [Power systems concentration](https://catalog.northeastern.edu/graduate/engineering/electrical-computer/electrical-computer-engineering-concentration-power-systems-msece/)
 
 ## Outstanding evidence
 

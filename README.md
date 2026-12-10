@@ -11,7 +11,17 @@ The website covers **30 MBA schools and 33 graduate CS departments** in the U.S.
 - [Shared scholarship library](04-scholarships/README.md)
 - [Research methodology and other sources](01-sources/source-guide.md)
 
-The 10 December 2026 research adds 10 campus-based degrees across five subjects. Compare Penn and Northeastern in [electrical](06-engineering/electrical/programs/penn-ee.md), [mechanical](06-engineering/mechanical/programs/penn-me.md) and [bioengineering](06-engineering/bioengineering/programs/penn-bioe.md), then explore [data science](07-data-science/programs/neu-ds.md) and [AI and machine learning](08-ai-machine-learning/programs/cmu-msml.md). Penn’s joint DSAI degree has one dossier and appears under both subjects. Each profile lists its tuition billing unit and reference year, admissions evidence, faculty example, internship route and funding sources.
+The 10 December 2026 research covers 10 campus degrees across five fields. Each dossier identifies core and elective subjects by course code, explains the graduation options and links to the official curriculum. The website’s **With course research** filter shows all ten. Search accepts field abbreviations, course codes and subject names.
+
+| Field | Program dossiers |
+| --- | --- |
+| EE · Electrical engineering | [Penn](06-engineering/electrical/programs/penn-ee.md), [Northeastern](06-engineering/electrical/programs/neu-ee.md) |
+| ME · Mechanical engineering | [Penn](06-engineering/mechanical/programs/penn-me.md), [Northeastern](06-engineering/mechanical/programs/neu-me.md) |
+| BioE · Bioengineering | [Penn](06-engineering/bioengineering/programs/penn-bioe.md), [Northeastern](06-engineering/bioengineering/programs/neu-bioe.md) |
+| DS · Data science | [Penn DSAI](07-data-science/programs/penn-ds.md), [Northeastern](07-data-science/programs/neu-ds.md) |
+| AI/ML · Artificial intelligence and machine learning | [Penn DSAI](07-data-science/programs/penn-ds.md), [Northeastern AI](08-ai-machine-learning/programs/neu-aiml.md), [Carnegie Mellon ML](08-ai-machine-learning/programs/cmu-msml.md) |
+
+Penn’s joint DSAI degree shares one dossier across DS and AI/ML. Each profile also lists tuition and its billing period, admissions evidence, a faculty research example, internship options and funding sources.
 
 The direct U.S. News tables were inaccessible. Positions are reported from Clear Admit (MBA) and IvyPath Advisory (CS), with selected university cross-checks. Every profile carries a source link; the source note explains the verification limit.
 

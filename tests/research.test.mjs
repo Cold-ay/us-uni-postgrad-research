@@ -267,3 +267,22 @@ test('each researched field has comparable programs, official sources and a sing
   }
   assert.equal(programs.find(p=>p.id==='cmu-msml').availabilityType,'closed');
 });
+test('course research links each listed subject to a degree, university source and published note', () => {
+  const courses = filterPrograms('','All programs','With course research');
+  assert.equal(courses.length,10);
+  assert.equal(filterPrograms('','DS','With course research').length,2);
+  for (const p of courses) {
+    const {groups,sources,completion,basis} = p.curriculum;
+    const {body} = notes.find(n=>n.path===p.note);
+    for (const text of [completion,basis,'## Courses & curriculum']) assert.ok(body.includes(text),p.id);
+    assert.ok(sources.length && groups.length >= 2,p.id);
+    for (const [,url] of sources) {
+      assert.match(new URL(url).hostname,/\.edu$/);
+      assert.ok(body.includes(url),p.id);
+    }
+    for (const group of groups) {
+      assert.ok(group.rule && group.courses.length,p.id);
+      for (const [code,subject] of group.courses) assert.ok(body.includes(code+' — '+subject),p.id);
+    }
+  }
+});

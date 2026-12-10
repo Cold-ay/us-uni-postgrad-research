@@ -17,14 +17,14 @@ export const QUANT_MFE_CATALOG_IDS = [
 ];
 
 export const additionalAreas = [
-  ['Electrical engineering', '-ee', '06-engineering/electrical'],
-  ['Mechanical engineering', '-me', '06-engineering/mechanical'],
-  ['Bioengineering', '-bioe', '06-engineering/bioengineering'],
-  ['Data science', '-ds', '07-data-science'],
-  ['AI & machine learning', '-aiml', '08-ai-machine-learning'],
-].map(([area, catalogIdSuffix, folder]) => ({
-  area, catalogIdSuffix, folder, kind:'MS', tabShort:area, color:'sage',
-  statTitle:area, statSubtitle:'University program research', csvCategory:area,
+  ['Electrical engineering', 'EE', '-ee', '06-engineering/electrical'],
+  ['Mechanical engineering', 'ME', '-me', '06-engineering/mechanical'],
+  ['Bioengineering', 'BioE', '-bioe', '06-engineering/bioengineering'],
+  ['Data science', 'DS', '-ds', '07-data-science'],
+  ['AI & machine learning', 'AI/ML', '-aiml', '08-ai-machine-learning'],
+].map(([area, tabShort, catalogIdSuffix, folder]) => ({
+  area, tabShort, catalogIdSuffix, folder, kind:'MS', color:'sage',
+  statTitle:tabShort, statSubtitle:'University program research', csvCategory:area,
 }));
 
 export const PROGRAM_AREAS = [
@@ -38,7 +38,6 @@ export const PROGRAM_AREAS = [
     statTitle: 'CS departments',
     statSubtitle: 'Top 30, with cutoff ties',
     tableSectionTitle: 'Graduate computer science departments',
-    detailEyebrow: 'Computer science',
     csvCategory: 'Graduate CS department',
     sortOrder: 1,
   },
@@ -52,7 +51,6 @@ export const PROGRAM_AREAS = [
     statTitle: 'MBA schools',
     statSubtitle: 'Full-time ranking',
     tableSectionTitle: 'Full-time MBA',
-    detailEyebrow: 'MBA',
     csvCategory: 'Full-time MBA',
     sortOrder: 2,
   },
@@ -66,7 +64,6 @@ export const PROGRAM_AREAS = [
     statTitle: 'MSF programs',
     statSubtitle: 'TFE Times 2026 · ranks 1–30 · QuantNet track separate',
     tableSectionTitle: 'Master of Finance (MSF) programs',
-    detailEyebrow: 'MSF',
     csvCategory: 'Master of Finance (MSF)',
     sortOrder: 3,
   },

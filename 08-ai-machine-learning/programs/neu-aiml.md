@@ -20,6 +20,34 @@ Orientation: Applied AI and machine learning
 
 Faculty and supervision: Byron Wallace studies language processing and machine learning for health informatics.
 
+## Courses & curriculum
+
+32 semester hours · Boston · 2026–27 catalog.
+
+### Direct-entry AI core
+
+Take AI foundations and applied programming with its recitation. Complete the mathematics and machine learning requirements from their respective lists.
+
+- CS 5100 — Foundations of AI
+- CS 5130 — Programming and data processing for AI
+- CS 5131 — Programming recitation
+
+### ML concentration
+
+Algorithms is required in this concentration. Choose eight additional hours from its subject list, which includes language processing and deep learning.
+
+- CS 5800 — Algorithms
+- CS 6120 — Natural language processing
+- CS 7150 — Deep learning
+
+### Graduation options
+
+For the ML concentration, choose the four-hour AI capstone (CS 6170) or the master’s project (CS 8674). Co-op is optional.
+
+Curriculum checked 2026-12-10. Course examples come from the published curriculum. Check the Fall 2027 timetable for availability.
+
+- [Boston AI curriculum](https://catalog.northeastern.edu/graduate/university-interdisciplinary-programs/artificial-intelligence-ms-bos/)
+
 ## Tuition and application timing
 
 $1,922 — Tuition per semester hour · Khoury / Engineering; 2026–27.
@@ -60,6 +88,7 @@ Shared scholarship IDs: SCH-157. See the [scholarship library](../../04-scholars
 - [Tuition schedule](https://studentfinance.northeastern.edu/billing-payments/tuition-and-fees/)
 - [Co-op and financial support](https://www.khoury.northeastern.edu/apply/masters-apply/masters-admissions-questions/)
 - [Faculty research](https://www.khoury.northeastern.edu/people/byron-wallace/)
+- [Boston AI curriculum](https://catalog.northeastern.edu/graduate/university-interdisciplinary-programs/artificial-intelligence-ms-bos/)
 
 ## Outstanding evidence
 

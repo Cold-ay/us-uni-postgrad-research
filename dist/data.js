@@ -1,4 +1,5 @@
 import { engineeringPrograms } from './engineering-programs.js';
+import { areaFromCode, hasProgramArea, normalizeCourseQuery, programSearchText } from './program-search.js';
 import { engineeringAwards } from './engineering-awards.js';
 import { rankedSchools } from './catalog.js';
 import { rankingSources, rankingEdition } from './rankings.js';
@@ -83,6 +84,7 @@ export const programs = [...rankedSchools, ...engineeringPrograms].map(row => {
     sources: [...new Map([
       ['Program / academic source', detail.programUrl || row.programUrl],
       ...(seed.sources || []), ...(row.sources || []), ...(detail.sources || []),
+      ...(row.curriculum?.sources ?? []),
       ...(!ranking ? [] : detail.track === 'quant-mfe'
         ? [[`QuantNet 2026 MFE ranking via ${ranking.reproductionName}`, ranking.reproduction]]
         : row.area === 'Finance'
@@ -229,8 +231,13 @@ export const sources = [
   { name: 'EducationUSA', tag: 'FUNDING GUIDANCE', initials: 'Ed', text: 'Graduate financing guidance and assistantship leads for international applicants.', limit: 'Award providers determine actual eligibility, coverage and current deadlines.', url: 'https://educationusa.state.gov/your-5-steps-us-study/finance-your-studies/graduate' }
 ];
 export function filterPrograms(query = '', area = 'All programs', status = 'All routes') {
-  const q = query.trim().toLowerCase();
-  return programs.filter(p => (area === 'All programs' || p.area === area || p.relatedAreas?.includes(area))
-    && (status === 'All routes' || (status === 'Restrictions & exceptions' ? p.availabilityType !== 'verify' : Number.isFinite(p.tuition)))
-    && `${p.university} ${p.short} ${p.degree} ${p.area} ${p.kind} ${p.orientation} ${p.academic}`.toLowerCase().includes(q));
+  const q = normalizeCourseQuery(query).toLowerCase();
+  const searchArea = areaFromCode(q);
+  const field = areaFromCode(area) ?? area;
+  return programs.filter(p =>
+    (field === 'All programs' || hasProgramArea(p, field))
+    && (status !== 'Restrictions & exceptions' || p.availabilityType !== 'verify')
+    && (status !== 'With tuition reference' || Number.isFinite(p.tuition))
+    && (status !== 'With course research' || p.curriculum)
+    && (!q || (searchArea ? hasProgramArea(p, searchArea) : programSearchText(p).toLowerCase().includes(q))));
 }
