@@ -267,6 +267,42 @@ test('each researched field has comparable programs, official sources and a sing
   }
   assert.equal(programs.find(p=>p.id==='cmu-msml').availabilityType,'closed');
 });
+test('preliminary UC 2027-28 systemwide schedule is a note for berkeley-cs, berkeley-mba, and ucsd-cs only', () => {
+  const catalogTuition = {
+    'berkeley-cs': 73766.5,
+    'berkeley-mba': 92755,
+    'ucsd-cs': 38087.17,
+  };
+  const marker = /Preliminary UC 2027–28 systemwide tuition and fee schedule/;
+  const noted = programs.filter(p => marker.test(p.costNote)).map(p => p.id).sort();
+  assert.deepEqual(noted, Object.keys(catalogTuition).sort());
+  const pdf = 'https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf';
+  for (const [id, tuition] of Object.entries(catalogTuition)) {
+    const p = programs.find(row => row.id === id);
+    assert.equal(p.tuition, tuition);
+    assert.equal(p.period, '2026–27');
+    assert.match(p.costNote, /may not be final/);
+    assert.match(p.costNote, /not a complete 2027–28 program total/);
+    assert.ok(p.sources.some(([, url]) => url === pdf));
+    assert.ok(p.sources.some(([, url]) => url === 'https://www.ucop.edu/operating-budget/fees-and-enrollments/'));
+    assert.ok(p.sources.some(([, url]) => url === 'https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf'));
+    assert.match(notes.find(n => n.path === p.note).body, marker);
+  }
+  assert.match(programs.find(p => p.id === 'ucsd-cs').costNote, /\$30,168 \(2026–27\) → \$30,840/);
+  assert.match(programs.find(p => p.id === 'berkeley-cs').costNote, /\$13,676\.50 \(2026–27\) → \$13,991\.50/);
+  assert.match(programs.find(p => p.id === 'berkeley-mba').costNote, /\$15,066 \(2026–27\) → \$15,738/);
+  for (const id of ['ucla-cs', 'uci-cs', 'ucsb-cs', 'ucla-mba', 'uci-msf', 'ucsd-msf', 'berkeley-mfe']) {
+    const p = programs.find(row => row.id === id);
+    assert.ok(p, id);
+    assert.doesNotMatch(p.costNote, marker);
+    assert.ok(!p.sources.some(([, url]) => url.includes('/fees/202728/')));
+  }
+  assert.equal(
+    scholarships.find(s => s.id === 'SCH-066').amount,
+    '$20,000 (per indexed official Haas supplemental-scholarships page; direct fetch failed — re-verify)'
+  );
+  assert.ok(programs.find(p => p.id === 'berkeley-mba').scholarships.includes('SCH-066'));
+});
 test('course research links each listed subject to a degree, university source and published note', () => {
   const courses = filterPrograms('','All programs','With course research');
   assert.equal(courses.length,10);
