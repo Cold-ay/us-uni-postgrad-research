@@ -28,7 +28,7 @@ Faculty and supervision: Individual faculty specialties and master’s supervisi
 
 $38,087 — Academic-year registration fees total (graduate nonresident); 2026–27.
 
-2026–27 reference, not a Fall 2027 quote or full-degree total.
+2026–27 reference, not a Fall 2027 quote or full-degree total. Preliminary UC 2027–28 systemwide tuition and fee schedule (Office of the President, Budget Analysis and Planning, 12/8/2026; PDF title 2027-28 Fee Schedule (Preliminary)). Figures represent currently approved or proposed amounts and may not be final. Campus 2027–28 fees are not posted, so this is not a complete 2027–28 program total. Graduate Tuition $14,334/yr (2026–27 $13,722; $7,167 per semester). Graduate Student Services Fee $1,404/yr (2026–27 $1,344; $702 per semester). Graduate Academic NRST $15,102 unchanged. Graduate Professional NRST $12,245 unchanged. Nonresident systemwide Tuition + Student Services Fee + academic NRST $30,168 (2026–27) → $30,840 (2027–28 preliminary), +$672. Catalog 2026–27 nonresident annual total $38,087.17 unchanged.
 
 UCSD Graduate Registration Fees 2026–27: California Nonresidents annual total $38,087.17 (includes systemwide tuition $13,722, Student Services Fee $1,344, campus fees, mandatory health insurance $6,660, and Nonresident Supplemental Tuition $15,102). California Residents annual total $22,985.17. CSE MS uses the standard graduate schedule (not self-supporting). One-time Enrollment Services Fee $115 is included in the published Fall/annual nonresident total. International visa administration fee $200 is separate.
 
@@ -75,6 +75,9 @@ Shared scholarship IDs: SCH-015, SCH-016, SCH-017, SCH-018, SCH-019, SCH-020, SC
 
 - [MS program](https://cse.ucsd.edu/graduate/degree-programs/ms-program)
 - [Official tuition / budget](https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html)
+- [UCOP fees and enrollments](https://www.ucop.edu/operating-budget/fees-and-enrollments/)
+- [2027–28 systemwide tuition and fee levels (preliminary)](https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf)
+- [2026–27 systemwide tuition and fee levels](https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf)
 - [CSE Financial Opportunities](https://cse.ucsd.edu/graduate/financial-opportunities)
 - [CSE graduate admissions](https://cse.ucsd.edu/graduate/admissions)
 - [UCSD Grad application portal note](https://connect.grad.ucsd.edu/apply/)

@@ -1,0 +1,139 @@
+{
+  "asOf": "2026-12-14",
+  "scan": "tuition-award-change-scan",
+  "material": true,
+  "changedProgramIds": [
+    "berkeley-cs",
+    "berkeley-mba",
+    "ucsd-cs"
+  ],
+  "changedScholarshipIds": [],
+  "costs": {
+    "ucsd-cs": {
+      "before": {
+        "schedule": "No 2027-28 schedule published; campus pages 2026-27 only",
+        "graduateTuitionAnnual": 13722,
+        "graduateStudentServicesFeeAnnual": 1344,
+        "asOf": "2026-12-07",
+        "systemwideNonresidentAnnual": 30168,
+        "catalogTuition": 38087.17,
+        "catalogPeriod": "2026–27"
+      },
+      "after": {
+        "schedule": "UC 2027-28 Systemwide Tuition and Fee Levels (Preliminary; BAP 12/8/2026; PDF created 2026-12-09 HKT)",
+        "graduateTuitionAnnual": 14334,
+        "graduateStudentServicesFeeAnnual": 1404,
+        "graduateAcademicNRSTAnnual": 15102,
+        "graduateProfessionalNRSTAnnual": 12245,
+        "preliminary": true,
+        "systemwideNonresidentAnnual": 30840,
+        "catalogTuition": 38087.17,
+        "catalogPeriod": "2026–27 (unchanged)",
+        "campus2027_28Posted": false
+      },
+      "deltaSystemwide": 672,
+      "detail": "Graduate academic nonresident: systemwide Tuition + SSF + NRST 13,722 + 1,344 + 15,102 = $30,168 (2026–27) → 14,334 + 1,404 + 15,102 = $30,840 (2027–28 preliminary). UCSD campus charges for 2027–28 not posted (/2027-28/graduate.html 404). Catalog 2026–27 nonresident annual total $38,087.17 unchanged.",
+      "sourceUrls": [
+        "https://www.ucop.edu/operating-budget/fees-and-enrollments/",
+        "https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf",
+        "https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf",
+        "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+      ],
+      "referenceCostPatch": null
+    },
+    "berkeley-cs": {
+      "before": {
+        "schedule": "No 2027-28 schedule published; campus pages 2026-27 only",
+        "graduateTuitionAnnual": 13722,
+        "graduateStudentServicesFeeAnnual": 1344,
+        "asOf": "2026-12-07",
+        "systemwideNonresidentSemester": 13676.5,
+        "catalogTuition": 73766.5,
+        "catalogPeriod": "2026–27"
+      },
+      "after": {
+        "schedule": "UC 2027-28 Systemwide Tuition and Fee Levels (Preliminary; BAP 12/8/2026; PDF created 2026-12-09 HKT)",
+        "graduateTuitionAnnual": 14334,
+        "graduateStudentServicesFeeAnnual": 1404,
+        "graduateAcademicNRSTAnnual": 15102,
+        "graduateProfessionalNRSTAnnual": 12245,
+        "preliminary": true,
+        "systemwideNonresidentSemester": 13991.5,
+        "mengNonresidentPDSTMax2027_28Annual": 37114,
+        "catalogTuition": 73766.5,
+        "catalogPeriod": "2026–27 (unchanged)",
+        "campus2027_28Posted": false
+      },
+      "deltaSystemwidePerSemester": 315,
+      "detail": "MEng nonresident continuing: per-semester Tuition + SSF + professional NRST 6,861 + 693 + 6,122.50 = $13,676.50 (2026–27) → 7,167 + 702 + 6,122.50 = $13,991.50 (2027–28 preliminary), +$315/semester. Nonresident MEng PDST 2027–28 maximum $37,114/yr ($18,557/semester; maximum already listed in June 2026 schedule). Campus fees, IREF, SHIP for 2027–28 not posted; Berkeley Registrar still 2026-27. Catalog figure unchanged.",
+      "sourceUrls": [
+        "https://www.ucop.edu/operating-budget/fees-and-enrollments/",
+        "https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf",
+        "https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf",
+        "https://registrar.berkeley.edu/tuition-fees/fee-schedule/"
+      ],
+      "referenceCostPatch": null
+    },
+    "berkeley-mba": {
+      "before": {
+        "schedule": "No 2027-28 schedule published; campus pages 2026-27 only",
+        "graduateTuitionAnnual": 13722,
+        "graduateStudentServicesFeeAnnual": 1344,
+        "asOf": "2026-12-07",
+        "systemwideTuitionLineAnnual": 15066,
+        "catalogTuition": 92755,
+        "catalogPeriod": "2026–27"
+      },
+      "after": {
+        "schedule": "UC 2027-28 Systemwide Tuition and Fee Levels (Preliminary; BAP 12/8/2026; PDF created 2026-12-09 HKT)",
+        "graduateTuitionAnnual": 14334,
+        "graduateStudentServicesFeeAnnual": 1404,
+        "graduateAcademicNRSTAnnual": 15102,
+        "graduateProfessionalNRSTAnnual": 12245,
+        "preliminary": true,
+        "systemwideTuitionLineAnnual": 15738,
+        "haasPDSTMax2027_28Annual": 66024,
+        "catalogTuition": 92755,
+        "catalogPeriod": "2026–27 (unchanged)",
+        "campus2027_28Posted": false
+      },
+      "deltaSystemwide": 672,
+      "detail": "Haas FTMBA nonresident: annual 'Tuition' line (Tuition + SSF) $15,066 (2026–27) → $15,738 (2027–28 preliminary), +$672; professional NRST $12,245 unchanged; Haas PDST 2027–28 maximum $66,024 (already listed in June 2026 schedule). Haas COA still '2026-27 Estimated Cost of Attendance'. Catalog nonresident Tuition & Fees $92,755 / COA $138,921 unchanged.",
+      "sourceUrls": [
+        "https://www.ucop.edu/operating-budget/fees-and-enrollments/",
+        "https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf",
+        "https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf",
+        "https://haas.berkeley.edu/financial-aid/full-time-mba/cost/"
+      ],
+      "referenceCostPatch": null
+    }
+  },
+  "awards": {},
+  "counts": {
+    "costsChecked": 18,
+    "costsUnchanged": 15,
+    "costsChanged": 3,
+    "awardsChecked": 17,
+    "awardsUnchanged": 16,
+    "awardsUnresolved": 1,
+    "awardsChanged": 0
+  },
+  "unresolvedNotes": [
+    {
+      "id": "SCH-066",
+      "note": "Haas CRB Fellowship: official Haas pages still publish no dollar amount; $20k is third-party only. Automatic consideration with FTMBA admission; 2026-2028 CRB Fellow Jacqueline Tran listed. Supplemental R1 Nov 6, 2026 past / R2 Feb 26, 2027 / R3 Apr 9, 2027 are for other Haas supplemental awards. $10,000 on the entering-students page is the Berkeley MBA Need-Based Grant, not CRB. No amount patch."
+    }
+  ],
+  "quietWatches": [
+    "UC 2027-28 systemwide schedule is preliminary; campus 2027-28 fee schedules (Berkeley Registrar, UCSD, Haas) not yet posted; do not overwrite 2026-27 catalog tuition figures",
+    "15/18 other batch1 CS/MBA programs: 0 tuition/fee deltas; no Class-of-2029 / Fall 2027 entry schedules",
+    "texas-mba table heading changed 'Full-Time MBA Class of 2027' → 'Full-Time MBA Class of 2028' with identical amounts (Non-Texas $61,214/yr); label only, not material",
+    "texas-cs catalog PDF regenerated (footer 12/10/26); still Fall 2026–Spring 2027; NR Natural Sciences 9-hr $9,081 unchanged",
+    "gatech bursar index curl 200 again (404 on 2026-12-07); lists Fall 2026 / Spring 2027 / Summer 2027 only; Fall 2027 not posted — fetch-path only",
+    "cornell-cs MS apply page TOEFL Speaking minimum 5.5 → 6.5 — admissions, not tuition; out of scope",
+    "SCH-080 Jane Street page now visibly says 2027 GRF applications closed — already CLOSED 2026-11-16, not re-flagged",
+    "Already-closed, not re-flagged: SCH-038 Soros, SCH-043 NVIDIA, SCH-045 QIF, SCH-072 Knight-Hennessy, SCH-016 Croucher, SCH-070 CSC",
+    "Still open: PEO IPS Dec 15 (closes tomorrow); HKSES Dec 31 6pm HKT; MMEG Jan 15 11:59pm ET; SWE Feb 1, 2027; Toigo Mar 15, 2027; JJ/WBGSP windows Jan 18–Feb 26 and Mar 29–May 21, 2027"
+  ],
+  "workspace": "/workspace/aid-scan-2026-12-14/"
+}

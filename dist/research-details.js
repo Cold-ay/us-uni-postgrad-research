@@ -9,6 +9,15 @@ const referenceCost = (tuition, url, detail, label = 'Academic-year tuition') =>
   costDetail: detail,
   sources: [['Official tuition / budget', url]]
 });
+// Preliminary systemwide schedule only (UCOP 12/8/2026). Campus 2027–28 fees are not posted.
+// Do not replace a 2026–27 tuition figure with a computed 2027–28 program total.
+const uc202728PreliminarySystemwide =
+  'Preliminary UC 2027–28 systemwide tuition and fee schedule (Office of the President, Budget Analysis and Planning, 12/8/2026; PDF title 2027-28 Fee Schedule (Preliminary)). Figures represent currently approved or proposed amounts and may not be final. Campus 2027–28 fees are not posted, so this is not a complete 2027–28 program total. Graduate Tuition $14,334/yr (2026–27 $13,722; $7,167 per semester). Graduate Student Services Fee $1,404/yr (2026–27 $1,344; $702 per semester). Graduate Academic NRST $15,102 unchanged. Graduate Professional NRST $12,245 unchanged.';
+const uc202728PreliminarySources = [
+  ['UCOP fees and enrollments', 'https://www.ucop.edu/operating-budget/fees-and-enrollments/'],
+  ['2027–28 systemwide tuition and fee levels (preliminary)', 'https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf'],
+  ['2026–27 systemwide tuition and fee levels', 'https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf'],
+];
 export const researchDetails = {
   'mit-cs': {
     kind: 'PhD route',
@@ -863,11 +872,12 @@ export const researchDetails = {
     tuition: 73766.5,
     tuitionLabel: 'Academic-year tuition and mandatory fees (MEng nonresident, continuing)',
     period: '2026–27',
-    costNote: '2026–27 reference, not a Fall 2027 quote or full-degree total.',
+    costNote: '2026–27 reference, not a Fall 2027 quote or full-degree total. ' + uc202728PreliminarySystemwide + ' MEng nonresident continuing, per semester Tuition + Student Services Fee + professional NRST $13,676.50 (2026–27) → $13,991.50 (2027–28 preliminary), +$315 per semester. Nonresident MEng PDST 2027–28 maximum $37,114/yr is a maximum already listed for outlying years, not a finalized campus total. Catalog 2026–27 AY $73,766.50 unchanged.',
     costDetail: 'Registrar Master of Engineering (All M.Eng Degrees) per-semester continuing totals: residents $29,767.75; nonresidents $36,883.25 (includes tuition, Student Services Fee, campus/transit fees, PDST $16,850 resident / $17,843 nonresident, NRST $6,122.50 for nonresidents, IREF, and health insurance $4,103). Program is Fall+Spring only → nonresident AY $73,766.50. New students add $119 document fee in first semester ($37,002.25 first-semester nonresident total).',
     sources: [
       ['Official tuition / budget', 'https://registrar.berkeley.edu/tuition-fees/fee-schedule/'],
       ['Master of Engineering (MEng) EECS', 'https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/'],
+      ...uc202728PreliminarySources,
     ],
     kind: 'MEng',
     orientation: 'Professional MEng · 1 year · Capstone · Leadership',
@@ -1533,10 +1543,11 @@ export const researchDetails = {
     tuition: 38087.17,
     tuitionLabel: 'Academic-year registration fees total (graduate nonresident)',
     period: '2026–27',
-    costNote: '2026–27 reference, not a Fall 2027 quote or full-degree total.',
+    costNote: '2026–27 reference, not a Fall 2027 quote or full-degree total. ' + uc202728PreliminarySystemwide + ' Nonresident systemwide Tuition + Student Services Fee + academic NRST $30,168 (2026–27) → $30,840 (2027–28 preliminary), +$672. Catalog 2026–27 nonresident annual total $38,087.17 unchanged.',
     costDetail: 'UCSD Graduate Registration Fees 2026–27: California Nonresidents annual total $38,087.17 (includes systemwide tuition $13,722, Student Services Fee $1,344, campus fees, mandatory health insurance $6,660, and Nonresident Supplemental Tuition $15,102). California Residents annual total $22,985.17. CSE MS uses the standard graduate schedule (not self-supporting). One-time Enrollment Services Fee $115 is included in the published Fall/annual nonresident total. International visa administration fee $200 is separate.',
     sources: [
       ['Official tuition / budget', 'https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html'],
+      ...uc202728PreliminarySources,
       ['MS program', 'https://cse.ucsd.edu/graduate/degree-programs/ms-program'],
       ['CSE Financial Opportunities', 'https://cse.ucsd.edu/graduate/financial-opportunities'],
       ['CSE graduate admissions', 'https://cse.ucsd.edu/graduate/admissions'],
@@ -2918,11 +2929,12 @@ export const researchDetails = {
     tuition: 92755,
     tuitionLabel: 'Academic-year tuition and fees (Full-Time MBA, nonresident, excl. SHIP)',
     period: '2026–27',
-    costNote: '2026–27 reference, not a Fall 2027 quote or full-degree total.',
+    costNote: '2026–27 reference, not a Fall 2027 quote or full-degree total. ' + uc202728PreliminarySystemwide + ' Systemwide Tuition line (Tuition + Student Services Fee) $15,066 (2026–27) → $15,738 (2027–28 preliminary), +$672. Haas PDST 2027–28 maximum $66,024 is a maximum for outlying years, not a finalized campus total. Catalog 2026–27 nonresident Tuition and Fees $92,755 unchanged.',
     costDetail: 'Haas Financial Aid 2026–27 Estimated Cost of Attendance (Full-Time MBA): Nonresident Year 1 Tuition & Fees Subtotal $92,755 (Fall+Spring; includes systemwide tuition, campus/class pass fees, Nonresident Supplemental Tuition $12,245, PDST $62,880, IREF). Resident Tuition & Fees Subtotal $80,510. Mandatory SHIP health insurance $8,206 AY is billed separately (waivable with comparable coverage); Direct billable with SHIP ≈ $100,881 nonresident / $88,716 resident. One-time Document Management Fee $119 for new students is not in COA. Registrar 2026–27 Fee Schedule Full-time MBA continuing semester totals align ($50,480.25 nonresident / $44,357.75 resident including SHIP). Haas marketing costs page still shows 2025–26 estimates — use FAO/registrar 2026–27 figures. Full-time MBA only — not EMBA/evening/online.',
     sources: [
       ['Official tuition / budget', 'https://haas.berkeley.edu/financial-aid/full-time-mba/cost/'],
       ['UC Berkeley Registrar Fee Schedule', 'https://registrar.berkeley.edu/tuition-fees/fee-schedule/'],
+      ...uc202728PreliminarySources,
       ['Full-time MBA Academics', 'https://mba.haas.berkeley.edu/academics'],
       ['Haas Full-time MBA Admissions (2026–2027 deadlines)', 'https://mba.haas.berkeley.edu/admissions'],
       ['Application requirements', 'https://mba.haas.berkeley.edu/admissions/application'],

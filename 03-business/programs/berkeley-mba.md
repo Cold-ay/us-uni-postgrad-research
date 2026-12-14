@@ -28,7 +28,7 @@ Faculty and supervision: Individual faculty specialties and master’s supervisi
 
 $92,755 — Academic-year tuition and fees (Full-Time MBA, nonresident, excl. SHIP); 2026–27.
 
-2026–27 reference, not a Fall 2027 quote or full-degree total.
+2026–27 reference, not a Fall 2027 quote or full-degree total. Preliminary UC 2027–28 systemwide tuition and fee schedule (Office of the President, Budget Analysis and Planning, 12/8/2026; PDF title 2027-28 Fee Schedule (Preliminary)). Figures represent currently approved or proposed amounts and may not be final. Campus 2027–28 fees are not posted, so this is not a complete 2027–28 program total. Graduate Tuition $14,334/yr (2026–27 $13,722; $7,167 per semester). Graduate Student Services Fee $1,404/yr (2026–27 $1,344; $702 per semester). Graduate Academic NRST $15,102 unchanged. Graduate Professional NRST $12,245 unchanged. Systemwide Tuition line (Tuition + Student Services Fee) $15,066 (2026–27) → $15,738 (2027–28 preliminary), +$672. Haas PDST 2027–28 maximum $66,024 is a maximum for outlying years, not a finalized campus total. Catalog 2026–27 nonresident Tuition and Fees $92,755 unchanged.
 
 Haas Financial Aid 2026–27 Estimated Cost of Attendance (Full-Time MBA): Nonresident Year 1 Tuition & Fees Subtotal $92,755 (Fall+Spring; includes systemwide tuition, campus/class pass fees, Nonresident Supplemental Tuition $12,245, PDST $62,880, IREF). Resident Tuition & Fees Subtotal $80,510. Mandatory SHIP health insurance $8,206 AY is billed separately (waivable with comparable coverage); Direct billable with SHIP ≈ $100,881 nonresident / $88,716 resident. One-time Document Management Fee $119 for new students is not in COA. Registrar 2026–27 Fee Schedule Full-time MBA continuing semester totals align ($50,480.25 nonresident / $44,357.75 resident including SHIP). Haas marketing costs page still shows 2025–26 estimates — use FAO/registrar 2026–27 figures. Full-time MBA only — not EMBA/evening/online.
 
@@ -76,6 +76,9 @@ Shared scholarship IDs: SCH-015, SCH-017, SCH-019, SCH-020, SCH-027, SCH-034, SC
 - [Full-time MBA Academics](https://mba.haas.berkeley.edu/academics)
 - [Official tuition / budget](https://haas.berkeley.edu/financial-aid/full-time-mba/cost/)
 - [UC Berkeley Registrar Fee Schedule](https://registrar.berkeley.edu/tuition-fees/fee-schedule/)
+- [UCOP fees and enrollments](https://www.ucop.edu/operating-budget/fees-and-enrollments/)
+- [2027–28 systemwide tuition and fee levels (preliminary)](https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf)
+- [2026–27 systemwide tuition and fee levels](https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf)
 - [Haas Full-time MBA Admissions (2026–2027 deadlines)](https://mba.haas.berkeley.edu/admissions)
 - [Application requirements](https://mba.haas.berkeley.edu/admissions/application)
 - [Curriculum outline](https://haas.berkeley.edu/mba/academics/course-planning/curriculum-outline/)

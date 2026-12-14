@@ -28,7 +28,7 @@ Faculty and supervision: Individual faculty specialties and master’s supervisi
 
 $73,767 — Academic-year tuition and mandatory fees (MEng nonresident, continuing); 2026–27.
 
-2026–27 reference, not a Fall 2027 quote or full-degree total.
+2026–27 reference, not a Fall 2027 quote or full-degree total. Preliminary UC 2027–28 systemwide tuition and fee schedule (Office of the President, Budget Analysis and Planning, 12/8/2026; PDF title 2027-28 Fee Schedule (Preliminary)). Figures represent currently approved or proposed amounts and may not be final. Campus 2027–28 fees are not posted, so this is not a complete 2027–28 program total. Graduate Tuition $14,334/yr (2026–27 $13,722; $7,167 per semester). Graduate Student Services Fee $1,404/yr (2026–27 $1,344; $702 per semester). Graduate Academic NRST $15,102 unchanged. Graduate Professional NRST $12,245 unchanged. MEng nonresident continuing, per semester Tuition + Student Services Fee + professional NRST $13,676.50 (2026–27) → $13,991.50 (2027–28 preliminary), +$315 per semester. Nonresident MEng PDST 2027–28 maximum $37,114/yr is a maximum already listed for outlying years, not a finalized campus total. Catalog 2026–27 AY $73,766.50 unchanged.
 
 Registrar Master of Engineering (All M.Eng Degrees) per-semester continuing totals: residents $29,767.75; nonresidents $36,883.25 (includes tuition, Student Services Fee, campus/transit fees, PDST $16,850 resident / $17,843 nonresident, NRST $6,122.50 for nonresidents, IREF, and health insurance $4,103). Program is Fall+Spring only → nonresident AY $73,766.50. New students add $119 document fee in first semester ($37,002.25 first-semester nonresident total).
 
@@ -76,6 +76,9 @@ Shared scholarship IDs: SCH-015, SCH-016, SCH-017, SCH-018, SCH-019, SCH-020, SC
 
 - [Master of Engineering (MEng) EECS](https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/)
 - [Official tuition / budget](https://registrar.berkeley.edu/tuition-fees/fee-schedule/)
+- [UCOP fees and enrollments](https://www.ucop.edu/operating-budget/fees-and-enrollments/)
+- [2027–28 systemwide tuition and fee levels (preliminary)](https://www.ucop.edu/operating-budget/_files/fees/202728/2027-28.pdf)
+- [2026–27 systemwide tuition and fee levels](https://www.ucop.edu/operating-budget/_files/fees/202627/2026-27.pdf)
 - [U.S. News positions via IvyPath Advisory](https://www.ivypath-advisory.com/ranking/major-cs-us/)
 
 ## Outstanding evidence
