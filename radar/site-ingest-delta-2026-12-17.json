@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-17",
+  "quiet": false,
+  "scan_type": "delta",
+  "not_legal_advice": true,
+  "items": [
+    {
+      "id": "eo-14442-visa-screening",
+      "title": "EO 14442 directs consular officers to weigh listed conduct and views when adjudicating visas",
+      "summary": "Executive Order 14442, 'Protecting Americans From Foreign Extremism', was signed Dec 9, 2026 and published in the Federal Register on Dec 15, 2026 (91 FR 82959). Section 3(a) directs that, in adjudicating applications for visas to enter the United States, consular officers consider whether an applicant has engaged in, encouraged, advocated, endorsed, promoted, or expressed support for eight listed things, including false statements to obtain government benefits, a belief in entitlement to taxpayer-funded support, and hostility to Americans as a group. Section 3(b), on animus toward US citizens, culture, government, institutions, or founding principles, applies only to immigrant visas. The order sets no implementation date and does not itself create a new ground of ineligibility. A Dec 16 secondary report (The PIE News) says State confirmed F-1, M-1 and J-1 visas are affected and expects longer processing. That statement was not independently verified because travel.state.gov was blocked. Not legal advice.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+        "https://www.whitehouse.gov/presidential-actions/",
+        "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visas-news-archive/announcement-of-expanded-screening-and-vetting-for-visa-applicants.html"
+      ],
+      "affected": [
+        "applicants",
+        "current F-1"
+      ],
+      "slate_impact": "Moderate for Fall 2027 applicants across CS/MBA/MSF and the EE/ME/BioE/DS/AI/ML sets: added consular screening considerations on visa applications generally. Effect on interview or processing times is unknown until State issues operational guidance. MSF: same as CS/MBA.",
+      "school_specific": false,
+      "confidence": "developing"
+    },
+    {
+      "id": "uscis-premium-processing-timeframe-nprm",
+      "title": "DHS proposes changes to premium-processing timeframes, including OPT/STEM OPT I-765",
+      "summary": "On Dec 15, 2026 DHS published a proposed rule, 'Amending the Premium Processing Timeframe' (FR Doc. 2026-25482, 91 FR 82691). Comments are due Feb 16, 2027. It proposes that the premium clock start only after all prerequisites are received, that the clock stop when biometrics or an interview are scheduled and restart afterward, that EB-1A/EB-1B timeframes go from 15 to 30 business days, and that USCIS may keep the premium fee in listed investigation or litigation cases. It discusses Form I-765 premium processing for F-1 OPT and STEM OPT. Nothing changes unless a final rule is issued. Not legal advice.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe"
+      ],
+      "affected": [
+        "current F-1",
+        "OPT"
+      ],
+      "slate_impact": "Low for now (proposal only). If finalized, OPT/STEM OPT premium processing could take longer when biometrics or interviews are required. MSF: same in kind; STEM-extension filings are less common for non-STEM MSF. STEM-heavy EE/ME/DS/AI/ML sets: STEM OPT extension premium filings more relevant.",
+      "school_specific": false,
+      "confidence": "confirmed"
+    }
+  ]
+}

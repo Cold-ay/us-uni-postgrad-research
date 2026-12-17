@@ -71,9 +71,9 @@ test('program sources, funding and original notebook files resolve', async () =>
 });
 test('policy radar brief merges baseline and delta items by id on Fall 2027 context', () => {
   assert.equal(policy.scanType, 'initial_baseline+delta');
-  assert.equal(policy.asOf, '2026-12-03');
-  assert.equal(policy.items.length, 11);
-  assert.equal(new Set(policy.items.map(i => i.id)).size, 11);
+  assert.equal(policy.asOf, '2026-12-17');
+  assert.equal(policy.items.length, 13);
+  assert.equal(new Set(policy.items.map(i => i.id)).size, 13);
   for (const item of policy.items) {
     assert.ok(item.id && item.title && item.summary && item.slate_impact);
     assert.ok(['confirmed', 'developing'].includes(item.confidence));
@@ -128,6 +128,46 @@ test('policy radar brief merges baseline and delta items by id on Fall 2027 cont
   assert.match(cpt.slate_impact, /DSO authorization still applies/);
   assert.match(cpt.slate_impact, /MSF\/MFE\/quant/);
   assert.ok(cpt.sources.includes('https://www.ice.gov/doclib/sevis/pdf/bcm261103.pdf'));
+  for (const id of [
+    'opt-fees-nprm-2026-10',
+    'baseline-sevis-visa-opt-fees',
+    'visa-wait-times-2026-09',
+    'yale-oiss-opt-alert',
+    'isss-opt-nprm-wave-2026-10',
+    'isss-opt-nprm-opposing-comments',
+    'i-765-opt-paper-filing-location-2026-10-07',
+    'ead-auto-ext-final-2026-10',
+    'deference-nprm-2026-10',
+    'sevp-cpt-broadcasts-stayed',
+    'dos-fixed-admission-enjoined',
+  ]) assert.ok(byId.has(id), id);
+  const eo = byId.get('eo-14442-visa-screening');
+  assert.equal(eo.confidence, 'developing');
+  assert.equal(eo.school_specific, false);
+  assert.equal(typeof eo.school_specific, 'boolean');
+  assert.match(eo.summary, /Executive Order 14442/);
+  assert.match(eo.summary, /signed Dec 9, 2026/);
+  assert.match(eo.summary, /published in the Federal Register on Dec 15, 2026 \(91 FR 82959\)/);
+  assert.match(eo.summary, /Section 3\(a\)/);
+  assert.match(eo.summary, /visas to enter the United States/);
+  assert.match(eo.summary, /Section 3\(b\).*applies only to immigrant visas/);
+  assert.match(eo.summary, /no implementation date/);
+  assert.match(eo.summary, /does not itself create a new ground of ineligibility/);
+  assert.match(eo.summary, /A Dec 16 secondary report \(The PIE News\) says State confirmed F-1, M-1 and J-1 visas are affected and expects longer processing\. That statement was not independently verified/);
+  assert.match(eo.summary, /Not legal advice\./);
+  assert.ok(eo.sources.includes('https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism'));
+  assert.match(eo.slate_impact, /unknown until State issues operational guidance/);
+  const pp = byId.get('uscis-premium-processing-timeframe-nprm');
+  assert.equal(pp.confidence, 'confirmed');
+  assert.equal(pp.school_specific, false);
+  assert.equal(typeof pp.school_specific, 'boolean');
+  assert.match(pp.summary, /proposed rule/);
+  assert.match(pp.summary, /FR Doc\. 2026-25482, 91 FR 82691/);
+  assert.match(pp.summary, /Comments are due Feb 16, 2027/);
+  assert.match(pp.summary, /Form I-765 premium processing for F-1 OPT and STEM OPT/);
+  assert.match(pp.summary, /Nothing changes unless a final rule is issued\. Not legal advice\./);
+  assert.match(pp.slate_impact, /proposal only/);
+  assert.ok(pp.sources.includes('https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe'));
 });
 test('shared scholarship records retain eligibility and expiry limits', () => {
   assert.equal(scholarships.find(s=>s.id==='SCH-002').state,'2027 application closed');
