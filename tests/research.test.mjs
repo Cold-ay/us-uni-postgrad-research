@@ -291,6 +291,30 @@ test('SCH-070 CSC outstanding self-financed window is CLOSED as of 2026-12-07 wi
   assert.match(note.body, new RegExp(amount.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
 });
 
+test('SCH-074 P.E.O. IPS 2027–28 Eligibility Form window is CLOSED as of 2026-12-21 with amount and eligibility unchanged', () => {
+  const sch = scholarships.find(s => s.id === 'SCH-074');
+  const amount = 'Maximum USD 12,500; lesser amounts by need (verbatim IPS page)';
+  const state = 'CLOSED · 2027–28 Eligibility Form window ended Dec 15, 2026; completed apps from filers due Feb 1 (enrolled) / Mar 15, 2027 (not yet enrolled)';
+  const deadline = '2027–28 term: Eligibility Forms accepted Sep 15–Dec 15, 2026 (closed; no extension notice). Completed application materials from Eligibility Form filers due Feb 1, 2027 (already enrolled) or Mar 15, 2027 (not yet enrolled). Awards notified May 2027; acceptance by June 1, 2027.';
+  assert.equal(sch.state, state);
+  assert.equal(sch.tone, 'red');
+  assert.equal(sch.asOf, '2026-12-21');
+  assert.equal(sch.amount, amount);
+  assert.equal(sch.deadline, deadline);
+  assert.equal(sch.intlEligible, 'yes');
+  assert.equal(sch.hkEligible, 'yes');
+  assert.equal(sch.twEligible, 'yes');
+  assert.equal(sch.prcEligible, 'yes');
+  assert.equal(sch.url, 'https://www.peointernational.org/educational-support/international-peace-scholarship-fund/eligibility-and-application-process/');
+  assert.equal(awardIsClosed(sch), true);
+  assert.match(sch.state, /CLOSED/);
+  assert.match(sch.state, /Dec 15, 2026/);
+  assert.match(sch.deadline, /Dec 15, 2026/);
+  assert.match(sch.deadline, /Feb 1, 2027/);
+  assert.match(sch.deadline, /Mar 15, 2027/);
+  assert.match(sch.deadline, /Eligibility Form filers/);
+});
+
 test('each researched field has comparable programs, official sources and a single shared DSAI dossier', () => {
   for (const area of ['Electrical engineering','Mechanical engineering','Bioengineering','Data science','AI & machine learning']) {
     const rows = filterPrograms('',area);
